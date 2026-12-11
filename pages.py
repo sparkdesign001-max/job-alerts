@@ -80,9 +80,35 @@ h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);mar
 .hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
 .desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
 .tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
 a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
 table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+"""
+
+
+SET_HTML = """<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>"""
+
+SET_JS = r"""
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
 """
 
 
@@ -101,10 +127,8 @@ def job_page(job):
     prompt = build_prompt(job, job.get("desc", ""))
     intern = '<span class="tag">Internship</span>' if job.get("intern") else ""
     posted = time.strftime("%b %d, %Y", time.gmtime(job["alerted_at"]))
-    project = C.CLAUDE_PROJECT_URL.strip()
-    data = json.dumps({"prompt": prompt, "project": project, "quick": claude_new_url(job)}).replace("</", "<\\/")
-    tailor_hint = ("Copies the prompt and opens her Claude project. Paste it there (Ctrl+V or Cmd+V) and send."
-                   if project else "Opens Claude with the prompt filled in. Attach her resume if Claude asks for it.")
+    data = json.dumps({"prompt": prompt, "quick": claude_new_url(job)}).replace("</", "<\\/")
+    default_project = json.dumps(C.CLAUDE_PROJECT_URL.strip())
     return head(f"{job['title']} at {job['company']}") + f"""
 <a class="back" href="../index.html">&larr; All recent jobs</a>
 <div class="card">
@@ -115,21 +139,28 @@ def job_page(job):
 <a class="btn secondary" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(job['source'].title())}</a>
 <button class="btn ghost" id="copy">Copy prompt</button>
 </div>
-<p class="hint" id="hint">{esc(tailor_hint)}</p>
+<p class="hint" id="hint"></p>
 <div class="desc">{esc(job.get('desc') or 'No description was found. Open the job posting with the Apply button.')}</div>
+__SET__
 </div>
 <script>
 const D = {data};
+const DEFAULT_PROJECT = {default_project};
+__SETJS__
 const hint = document.getElementById('hint');
 async function copy() {{
   try {{ await navigator.clipboard.writeText(D.prompt); return true; }} catch (e) {{ return false; }}
 }}
+hint.textContent = getProject()
+  ? 'Copies the prompt and opens your Claude project. Paste it there (Ctrl+V or Cmd+V) and send.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
 document.getElementById('tailor').onclick = async () => {{
-  if (D.project) {{
+  const project = getProject();
+  if (project) {{
     const ok = await copy();
     hint.textContent = ok ? 'Prompt copied. Paste it into a new chat in her Claude project and send.'
                           : 'Could not copy automatically. Use Copy prompt, then paste in Claude.';
-    window.open(D.project, '_blank', 'noopener');
+    window.open(project, '_blank', 'noopener');
   }} else {{
     copy();
     window.open(D.quick, '_blank', 'noopener');
@@ -139,7 +170,7 @@ document.getElementById('copy').onclick = async () => {{
   hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
 }};
 </script>
-</main></body></html>"""
+</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS)
 
 
 def index_page(entries):
@@ -154,7 +185,9 @@ def index_page(entries):
     return head("Recent job matches") + f"""
 <div class="card"><h1>Recent job matches</h1>
 <p class="meta">Newest first, last {KEEP_DAYS} days. Open a job to tailor her resume or apply.</p>
-<table>{body}</table></div></main></body></html>"""
+<table>{body}</table>__SET__</div>
+<script>const DEFAULT_PROJECT = {json.dumps(C.CLAUDE_PROJECT_URL.strip())};__SETJS__</script>
+</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS)
 
 
 def publish(jobs):

@@ -106,7 +106,7 @@ FORGET_AFTER_DAYS = 90
 
 # ---- Job pages (GitHub Pages) and Claude
 PAGES_BASE_URL = "https://sparkdesign001-max.github.io/job-alerts"
-# Paste her Claude Project link here (e.g. https://claude.ai/project/...) so "Tailor resume"
-# copies the prompt and opens that project, where her resume is saved. If empty, it opens
-# a new Claude chat with the prompt filled in instead.
+# Each browser saves its own Claude project link on the page ("Set my Claude project"),
+# so Thejas's laptop opens his Claude and Aiswarya's opens hers. This is only a fallback
+# for browsers with nothing saved; if empty, they get a new Claude chat with the prompt filled in.
 CLAUDE_PROJECT_URL = ""
