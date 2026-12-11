@@ -112,6 +112,53 @@ def linkedin_description(j):
     return re.sub(r"\n\s*\n+", "\n", strip_tags(text))
 
 
+def phenom_ddo(page):
+    m = re.search(r"phApp\.ddo\s*=\s*(\{.*?\});\s*phApp", page, re.S)
+    if not m:
+        raise ValueError("not a Phenom career site (no phApp.ddo)")
+    return json.loads(m.group(1))
+
+
+def custom_site(entry):
+    """A company career-site search URL. Supports Phenom sites (careers.lilly.com and many
+    other large employers) and Greenhouse/Lever/Ashby board links."""
+    company, url = entry
+    host = urllib.parse.urlparse(url).netloc
+    path = [x for x in urllib.parse.urlparse(url).path.split("/") if x]
+    if "greenhouse.io" in host:
+        return greenhouse(path[0] if path else host.split(".")[0])
+    if "lever.co" in host:
+        return lever(path[0])
+    if "ashbyhq.com" in host:
+        return ashby(path[0])
+    base = re.match(r"(https://[^/]+/[a-z]{2}/[a-z]{2})", url)
+    base = base.group(1) if base else "https://" + host
+    sep = "&" if "?" in url else "?"
+    out = {}
+    for n in range(C.CUSTOM_SITE_PAGES):
+        if n:
+            time.sleep(1)
+        d = phenom_ddo(http(url + (f"{sep}from={10 * n}" if n else ""), headers={"Accept": "text/html"}))
+        jobs = (d.get("eagerLoadRefineSearch") or {}).get("data", {}).get("jobs", [])
+        for j in jobs:
+            jid = j.get("jobId") or j.get("reqId")
+            if not jid:
+                continue
+            locs = j.get("multi_location") or [j.get("location", "")]
+            out[jid] = job("phenom", f"{host}:{jid}", j.get("title", ""), company, "; ".join(locs),
+                           f"{base}/job/{jid}", j.get("postedDate", ""), "")
+        if len(jobs) < 10:
+            break
+    return list(out.values())
+
+
+def phenom_description(j):
+    d = phenom_ddo(http(j["url"], headers={"Accept": "text/html"}))
+    text = ((d.get("jobDetail") or {}).get("data") or {}).get("job", {}).get("description", "")
+    text = re.sub(r"<br\s*/?>|</p>|</li>|</h\d>", "\n", text)
+    return re.sub(r"\n\s*\n+", "\n", strip_tags(text))
+
+
 def greenhouse(token):
     d = json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"))
     name = token
@@ -187,11 +234,12 @@ def run_sources():
     tasks += [("lever", t, lever) for t in C.LEVER]
     tasks += [("ashby", t, ashby) for t in C.ASHBY]
     tasks += [("workday", w[0], lambda w=w: workday(w)) for w in C.WORKDAY]
+    tasks += [("custom", f"{c[0]} {c[1]}", lambda c=c: custom_site(c)) for c in C.CUSTOM_SITES]
 
     def go(t):
         kind, name, fn = t
         try:
-            res = fn(name) if kind != "workday" else fn()
+            res = fn(name) if kind not in ("workday", "custom") else fn()
             return kind, name, res, None
         except Exception as e:  # noqa: BLE001
             return kind, name, [], f"{type(e).__name__}: {e}"
@@ -250,7 +298,7 @@ def score(j):
             return None, f"excluded:{bad}"
     strong = [k for k in C.TITLE_STRONG if norm(k) in t]
     generic = [k for k in C.TITLE_GENERIC if norm(k) in t]
-    health_co = j["source"] in ("greenhouse", "lever", "ashby", "workday") or any(
+    health_co = j["source"] in ("greenhouse", "lever", "ashby", "workday", "phenom") or any(
         norm(h) in comp for h in C.HEALTH_COMPANY_HINTS)
     if strong:
         s = 10 + 2 * len(strong)
@@ -316,11 +364,11 @@ def ntfy(title, message, click=None, tags=None, priority=3, actions=None):
 def fetch_descriptions(jobs):
     """LinkedIn search cards have no description, so fetch each one (slowly, to avoid 429s)."""
     for i, j in enumerate(jobs):
-        if j["source"] == "linkedin" and not j.get("desc"):
+        if j["source"] in ("linkedin", "phenom") and not j.get("desc"):
             if i:
                 time.sleep(2)
             try:
-                j["desc"] = linkedin_description(j)
+                j["desc"] = linkedin_description(j) if j["source"] == "linkedin" else phenom_description(j)
             except Exception as e:  # noqa: BLE001
                 log(f"description failed for {j['url']}: {e}")
 
@@ -340,8 +388,9 @@ def queue(kind, **kw):
 
 
 def job_alert_payload(j, page):
+    from pages import source_label
     title = j["title"] + (" (internship)" if j.get("intern") else "")
-    return {"title": title, "message": f"{j['company']}\n{j['location']}\nvia {j['source'].title()}",
+    return {"title": title, "message": f"{j['company']}\n{j['location']}\nvia {source_label(j)}",
             "click": page, "apply": j["url"]}
 
 

@@ -114,6 +114,12 @@ function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
 """
 
 
+def source_label(j):
+    if j["source"] == "phenom":
+        return f"{j['company']} careers"
+    return {"linkedin": "LinkedIn"}.get(j["source"], j["source"].title())
+
+
 def esc(s):
     return html.escape(s or "", quote=True)
 
@@ -135,10 +141,10 @@ def job_page(job):
 <a class="back" href="../index.html">&larr; All recent jobs</a>
 <div class="card">
 <h1>{esc(job['title'])}{intern}</h1>
-<p class="meta">{esc(job['company'])} &middot; {esc(job['location'])} &middot; via {esc(job['source'].title())} &middot; alerted {posted}</p>
+<p class="meta">{esc(job['company'])} &middot; {esc(job['location'])} &middot; via {esc(source_label(job))} &middot; alerted {posted}</p>
 <div class="btns">
 <button class="btn primary" id="tailor">Tailor resume in Claude</button>
-<a class="btn secondary" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(job['source'].title())}</a>
+<a class="btn secondary" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(source_label(job))}</a>
 <button class="btn ghost" id="copy">Copy prompt</button>
 </div>
 <p class="hint" id="hint"></p>
