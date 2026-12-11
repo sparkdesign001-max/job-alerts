@@ -103,15 +103,25 @@ def linkedin(query):
     return out
 
 
+def linkedin_description(j):
+    jid = j["id"].split(":", 1)[1]
+    page = http(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}", headers={"Accept": "text/html"})
+    m = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', page, re.S)
+    text = m.group(1) if m else ""
+    text = re.sub(r"<br\s*/?>|</p>|</li>", "\n", text)
+    return re.sub(r"\n\s*\n+", "\n", strip_tags(text))
+
+
 def greenhouse(token):
-    d = json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs"))
+    d = json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"))
     name = token
     out = []
     for j in d.get("jobs", []):
         name = j.get("company_name") or name
         out.append(job("greenhouse", j["id"], j["title"], name,
                        (j.get("location") or {}).get("name", ""), j["absolute_url"],
-                       j.get("first_published") or j.get("updated_at", "")))
+                       j.get("first_published") or j.get("updated_at", ""),
+                       strip_tags(html.unescape(j.get("content", "")))))
     return out
 
 
@@ -124,8 +134,10 @@ def lever(token):
         loc = "; ".join(x for x in locs if x)
         if j.get("workplaceType") == "remote" and "remote" not in loc.lower():
             loc = (loc + "; Remote").strip("; ")
+        desc = j.get("descriptionPlain", "") + "\n" + "\n".join(
+            x.get("text", "") + "\n" + strip_tags(x.get("content", "")) for x in j.get("lists") or [])
         out.append(job("lever", j["id"], j["text"], token, loc, j["hostedUrl"],
-                       str(j.get("createdAt", ""))))
+                       str(j.get("createdAt", "")), desc + "\n" + (j.get("additionalPlain") or "")))
     return out
 
 
@@ -139,7 +151,7 @@ def ashby(token):
         extra = [x.get("location", "") for x in j.get("secondaryLocations") or []]
         loc = "; ".join([loc] + extra)
         out.append(job("ashby", j["id"], j["title"], token, loc, j.get("jobUrl", ""),
-                       j.get("publishedAt", "")))
+                       j.get("publishedAt", ""), j.get("descriptionPlain", "")))
     return out
 
 
@@ -301,6 +313,70 @@ def ntfy(title, message, click=None, tags=None, priority=3):
     http(server, data=payload, headers={"Accept": "application/json"})
 
 
+def can_tailor():
+    return bool(os.environ.get("ANTHROPIC_API_KEY")) and os.path.exists(
+        os.environ.get("RESUME_PATH", "/tmp/resume.docx"))
+
+
+def prepare_tailored(jobs, st):
+    """Tailor resumes for these jobs in parallel, within the daily cap. Returns {id: (path, fit, score)}."""
+    if not jobs or not can_tailor():
+        return {}
+    import tailor  # needs anthropic + python-docx, installed in the workflow
+    today = time.strftime("%Y-%m-%d")
+    used = st.get("tailored_day") == today and st.get("tailored_count", 0) or 0
+    budget = max(0, C.MAX_TAILORED_PER_DAY - used)
+    picked = jobs[:budget]
+
+    def one(j):
+        try:
+            if j["source"] == "linkedin" and not j.get("desc"):
+                j["desc"] = linkedin_description(j)
+            if len(j.get("desc", "")) < 200:
+                return j["id"], None
+            return j["id"], tailor.tailor(j, "/tmp/tailored")
+        except Exception as e:  # noqa: BLE001
+            print(f"    tailoring failed for {j['title']!r}: {type(e).__name__}: {e}")
+            return j["id"], None
+
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        res = dict(ex.map(one, picked))
+    st["tailored_day"] = today
+    st["tailored_count"] = used + sum(1 for v in res.values() if v)
+    return {k: v for k, v in res.items() if v}
+
+
+def send_job_alert(j, tailored):
+    intern = " (internship)" if re.search(r"intern|co-?op", j["title"], re.I) else ""
+    title = f"{j['title']}{intern}"
+    body = f"{j['company']}\n{j['location']}\nvia {j['source'].title()}"
+    if not tailored:
+        ntfy(title, body, click=j["url"], tags=["briefcase"], priority=4)
+        return
+    path, fit, score = tailored
+    if fit:
+        body += f"\n\nFit {score}/10: {fit}"
+    body += "\n\nTailored resume attached (download it, the link expires in a few hours)."
+    ntfy_attach(path, title, body, j["url"])
+
+
+def ntfy_attach(path, title, message, click):
+    topic = os.environ.get("NTFY_TOPIC", "")
+    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    q = {"title": title[:250], "message": message[:3500], "click": click, "tags": "briefcase,page_facing_up",
+         "priority": "4", "filename": os.path.basename(path),
+         "actions": f"view, Open job, {click}"}
+    if DRY or not topic:
+        print("NTFY ATTACH>", path, json.dumps(q, ensure_ascii=False))
+        return
+    with open(path, "rb") as f:
+        data = f.read()
+    req = urllib.request.Request(f"{server}/{topic}?" + urllib.parse.urlencode(q), data=data, method="PUT",
+                                 headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        r.read()
+
+
 def main():
     st = load_state()
     first_run = st is None
@@ -331,13 +407,11 @@ def main():
         # Still surface the best few from the last day so the first run is useful.
         new = [j for j in new if j["source"] == "linkedin"][:C.FIRST_RUN_SEND]
 
-    sent = 0
-    for j in new[:C.MAX_ALERTS_PER_RUN]:
-        intern = " (internship)" if re.search(r"intern|co-?op", j["title"], re.I) else ""
-        ntfy(f"{j['title']}{intern}",
-             f"{j['company']}\n{j['location']}\nvia {j['source'].title()}",
-             click=j["url"], tags=["briefcase"], priority=4)
-        sent += 1
+    to_send = new[:C.MAX_ALERTS_PER_RUN]
+    sent = len(to_send)
+    tailored = prepare_tailored(to_send, st)
+    for j in to_send:
+        send_job_alert(j, tailored.get(j["id"]))
     extra = len(new) - sent
     if extra > 0:
         ntfy(f"+{extra} more new job matches",

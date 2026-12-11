@@ -103,3 +103,7 @@ NON_US_HINTS = ["canada", "toronto", "vancouver", "india", "bangalore", "bengalu
 MAX_ALERTS_PER_RUN = 12     # beyond this, one summary notification
 FIRST_RUN_SEND = 5          # on the very first run, send the top N fresh LinkedIn matches
 FORGET_AFTER_DAYS = 90
+
+# ---- Tailored resumes (needs ANTHROPIC_API_KEY and RESUME_KEY secrets)
+TAILOR_MODEL = "claude-opus-5-5"
+MAX_TAILORED_PER_DAY = 25   # cost cap; alerts beyond this still go out, just without a resume

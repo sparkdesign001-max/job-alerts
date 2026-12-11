@@ -16,12 +16,24 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Install tailoring tools
+        run: pip install -q anthropic python-docx
+      - name: Unlock resume
+        env:
+          RESUME_KEY: ${{ secrets.RESUME_KEY }}
+        run: |
+          if [ -n "$RESUME_KEY" ]; then
+            printf '%s' "$RESUME_KEY" > /tmp/k
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in private/resume.docx.enc -out /tmp/resume.docx -pass file:/tmp/k
+            rm /tmp/k
+          fi
       - name: Scan and notify
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DEBUG: ${{ inputs.debug && '1' || '0' }}
         run: python3 scanner.py
       - name: Save seen jobs
