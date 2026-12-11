@@ -18,16 +18,18 @@ INDEX_JSON = os.path.join(ROOT, "jobs.json")
 KEEP_DAYS = 30
 MAX_Q_URL = 14000  # keep claude.ai/new?q= links well under URL length limits
 
-PROMPT = """Tailor my resume to the job below. My resume is in this project's files (if you can't see it, ask me to attach it).
+PROMPT = """Tailor my resume to the job below. My resume is the .docx in this project's files (if you can't see it, ask me to attach it).
 
 Rules:
 - Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.
 - Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.
-- Keep my section order and roughly the same length (one to two pages).
+- Keep my section order and the same length, so it still fits the same number of pages.
 
-Give me:
-1. The full tailored resume, ready to paste into Word.
-2. A short list of the job's key requirements I meet, and any I'm missing.
+Output:
+- Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.
+- Also give me the edited .docx.
+- Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.
+- Then list the job's key requirements I meet, and any I'm missing.
 
 Job: {title}
 Company: {company}
