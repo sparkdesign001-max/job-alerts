@@ -19,23 +19,21 @@ LINKEDIN_QUERIES = [
     "clinical data scientist",
     "clinical quality analyst",
 ]
-LINKEDIN_QUERIES_PER_RUN = 6          # rotates through the list, so each query runs every ~30 min
+LINKEDIN_QUERIES_PER_RUN = 5          # rotates through the list, so each query runs about every 30 min
 LINKEDIN_WINDOW_SECONDS = 4 * 3600    # only postings from the last 4 hours
 
 # ---- Company career boards (health tech, payers, pharma, health systems)
 GREENHOUSE = [
-    "flatironhealth", "tempus", "komodohealth", "oscar", "cityblockhealth", "devoted",
-    "truveta", "datavant", "aledade", "includedhealth", "omadahealth", "hingehealth",
-    "headway", "zocdoc", "carbonhealth", "verily", "innovaccer", "healthgorilla",
-    "clarifyhealth", "arcadia", "lunajoint", "springhealth66", "ro", "maven",
-    "garnerhealth", "particlehealth", "healthverity", "tebra", "evolenthealth",
-    "modernhealth", "nomihealth", "signifyhealth", "sword", "pathai", "abcellera",
-    "28andme", "23andme", "color", "natera", "guardanthealth", "grail",
+    "flatironhealth", "komodohealth", "oscar",
+    "truveta", "omadahealth",
+    "zocdoc",
+    "garnerhealth", "healthverity", "tebra",
+    "modernhealth", "pathai", "abcellera",
+    "natera",
 ]
-LEVER = ["veeva", "nuvation", "lyrahealth", "wellframe", "nference", "ciitizen",
-         "Owkin", "medable", "huma", "spring-health"]
-ASHBY = ["commure", "abridge", "ambience", "nabla", "hippocratic-ai", "cohere-health",
-         "tennr", "elation-health", "hims-and-hers", "candid-health", "zus-health", "medplum"]
+LEVER = ["veeva", "lyrahealth"]
+ASHBY = ["commure", "abridge", "nabla",
+         "tennr", "hims-and-hers", "zus-health"]
 
 # (Display name, Workday host, tenant, site)
 WORKDAY = [
@@ -82,7 +80,7 @@ TITLE_EXCLUDE = [
     "senior", "sr", "lead", "principal", "staff", "manager", "director", "head of", "vp",
     "vice president", "chief", "architect", "iii", "iv", "registered nurse", "rn", "lpn",
     "physician", "pharmacist", "clearance", "ts sci", "phd required", "postdoc", "postdoctoral",
-    "sales", "account executive", "recruiter", "faculty", "professor",
+    "sales", "leader", "strategy", "marketing", "account executive", "recruiter", "faculty", "professor",
 ]
 HEALTH_COMPANY_HINTS = [
     "health", "medical", "medicine", "clinic", "hospital", "pharma", "bio", "care", "therapeut",
@@ -109,7 +107,11 @@ NON_US_HINTS = ["canada", "toronto", "vancouver", "india", "bangalore", "bengalu
                 "pune", "london", "united kingdom", "uk", "ireland", "germany", "berlin", "france",
                 "paris", "spain", "netherlands", "poland", "portugal", "mexico", "brazil",
                 "singapore", "australia", "sydney", "japan", "israel", "philippines", "emea",
-                "apac", "latam", "europe"]
+                "apac", "latam", "europe", "asia", "taiwan", "taipei", "china", "korea", "seoul",
+                "hong kong", "vietnam", "malaysia", "thailand", "indonesia", "switzerland", "sweden",
+                "denmark", "italy", "belgium", "austria", "argentina", "colombia", "chile", "costa rica",
+                "dubai", "uae", "saudi", "south africa", "new zealand", "barcelona", "madrid", "munich",
+                "amsterdam", "dublin", "warsaw", "lisbon", "tokyo", "montreal", "ontario", "quebec"]
 
 MAX_ALERTS_PER_RUN = 12     # beyond this, one summary notification
 FIRST_RUN_SEND = 5          # on the very first run, send the top N fresh LinkedIn matches

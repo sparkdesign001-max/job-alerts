@@ -28,6 +28,7 @@ jobs:
         run: |
           git config user.name "job-scan-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f state/seen.json ] || exit 0
           git add state/seen.json
           git diff --cached --quiet || git commit -m "Update seen jobs [skip ci]"
           git pull --rebase -X theirs -q || true

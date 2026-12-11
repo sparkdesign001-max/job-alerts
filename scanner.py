@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -34,16 +35,24 @@ def log(*a):
         print(msg, flush=True)
 
 
-def http(url, data=None, headers=None, timeout=20):
-    h = {"User-Agent": UA, "Accept": "application/json, text/html;q=0.9"}
+def http(url, data=None, headers=None, timeout=20, retries=2):
+    h = {"User-Agent": UA, "Accept": "application/json, text/html;q=0.9",
+         "Accept-Language": "en-US,en;q=0.9"}
     h.update(headers or {})
     body = None
     if data is not None:
         body = json.dumps(data).encode()
         h["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=body, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, data=body, headers=h)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < retries:
+                time.sleep(4 * (attempt + 1))
+                continue
+            raise
 
 
 def strip_tags(s):
@@ -175,13 +184,28 @@ def run_sources():
         except Exception as e:  # noqa: BLE001
             return kind, name, [], f"{type(e).__name__}: {e}"
 
+    def sequential(ts):
+        # LinkedIn and Workday rate-limit bursts, so call them one at a time.
+        out = []
+        for i, t in enumerate(ts):
+            if i:
+                time.sleep(2.5)
+            out.append(go(t))
+        return out
+
+    seq_li = [t for t in tasks if t[0] == "linkedin"]
+    seq_wd = [t for t in tasks if t[0] == "workday"]
+    par = [t for t in tasks if t[0] not in ("linkedin", "workday")]
     jobs, errors = [], []
-    with ThreadPoolExecutor(max_workers=12) as ex:
-        for kind, name, res, err in ex.map(go, tasks):
-            log(f"[{kind}] {name}: {len(res)} jobs" + (f"  ERROR {err}" if err else ""))
-            if err:
-                errors.append(f"{kind}:{name}: {err}")
-            jobs += res
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        f_li = ex.submit(sequential, seq_li)
+        f_wd = ex.submit(sequential, seq_wd)
+        results = list(ex.map(go, par)) + f_li.result() + f_wd.result()
+    for kind, name, res, err in results:
+        log(f"[{kind}] {name}: {len(res)} jobs" + (f"  ERROR {err}" if err else ""))
+        if err:
+            errors.append(f"{kind}:{name}: {err}")
+        jobs += res
     return jobs, errors
 
 
@@ -323,7 +347,7 @@ def main():
         print("NTFY_TOPIC secret is not set yet: nothing sent, state not saved.")
         return
     save_state(st)
-    if len(errors) > len(C.GREENHOUSE) // 2 + 5:
+    if errors:
         print("Many sources failed:\n" + "\n".join(errors))
 
 
