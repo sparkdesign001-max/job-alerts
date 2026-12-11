@@ -8,6 +8,10 @@ on:
         description: "Print per-source counts"
         type: boolean
         default: false
+      test:
+        description: "Send a test alert for the best current match"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -22,6 +26,7 @@ jobs:
       - name: Scan for new matches and build job pages
         env:
           DEBUG: ${{ inputs.debug && '1' || '0' }}
+          TEST_ALERT: ${{ inputs.test && '1' || '0' }}
         run: python3 scanner.py
       - name: Save seen jobs and job pages
         run: |

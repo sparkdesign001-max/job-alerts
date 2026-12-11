@@ -392,6 +392,8 @@ def main():
               tags=["white_check_mark"])
         new = [j for j in new if j["source"] == "linkedin"][:C.FIRST_RUN_SEND]
 
+    if os.environ.get("TEST_ALERT") == "1" and not new and matched:
+        new = [dict(matched[0], title="[Test] " + matched[0]["title"])]
     to_send = new[:C.MAX_ALERTS_PER_RUN]
     for j in new:
         j["intern"] = bool(re.search(r"intern|co-?op", j["title"], re.I))
