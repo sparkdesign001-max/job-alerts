@@ -299,85 +299,74 @@ def dedupe_key(j):
     return "tc:" + norm(j["title"]).strip() + "|" + norm(j["company"]).strip()
 
 
-def ntfy(title, message, click=None, tags=None, priority=3):
+def ntfy(title, message, click=None, tags=None, priority=3, actions=None):
     topic = os.environ.get("NTFY_TOPIC", "")
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     payload = {"topic": topic, "title": title[:250], "message": message[:3500],
                "tags": tags or [], "priority": priority}
     if click:
         payload["click"] = click
-        payload["actions"] = [{"action": "view", "label": "Open job", "url": click}]
+        payload["actions"] = actions or [{"action": "view", "label": "Open job", "url": click}]
     if DRY or not topic:
         print("NTFY>", json.dumps(payload, ensure_ascii=False))
         return
     http(server, data=payload, headers={"Accept": "application/json"})
 
 
-def can_tailor():
-    return bool(os.environ.get("ANTHROPIC_API_KEY")) and os.path.exists(
-        os.environ.get("RESUME_PATH", "/tmp/resume.docx"))
-
-
-def prepare_tailored(jobs, st):
-    """Tailor resumes for these jobs in parallel, within the daily cap. Returns {id: (path, fit, score)}."""
-    if not jobs or not can_tailor():
-        return {}
-    import tailor  # needs anthropic + python-docx, installed in the workflow
-    today = time.strftime("%Y-%m-%d")
-    used = st.get("tailored_day") == today and st.get("tailored_count", 0) or 0
-    budget = max(0, C.MAX_TAILORED_PER_DAY - used)
-    picked = jobs[:budget]
-
-    def one(j):
-        try:
-            if j["source"] == "linkedin" and not j.get("desc"):
+def fetch_descriptions(jobs):
+    """LinkedIn search cards have no description, so fetch each one (slowly, to avoid 429s)."""
+    for i, j in enumerate(jobs):
+        if j["source"] == "linkedin" and not j.get("desc"):
+            if i:
+                time.sleep(2)
+            try:
                 j["desc"] = linkedin_description(j)
-            if len(j.get("desc", "")) < 200:
-                return j["id"], None
-            return j["id"], tailor.tailor(j, "/tmp/tailored")
-        except Exception as e:  # noqa: BLE001
-            print(f"    tailoring failed for {j['title']!r}: {type(e).__name__}: {e}")
-            return j["id"], None
-
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        res = dict(ex.map(one, picked))
-    st["tailored_day"] = today
-    st["tailored_count"] = used + sum(1 for v in res.values() if v)
-    return {k: v for k, v in res.items() if v}
+            except Exception as e:  # noqa: BLE001
+                log(f"description failed for {j['url']}: {e}")
 
 
-def send_job_alert(j, tailored):
-    intern = " (internship)" if re.search(r"intern|co-?op", j["title"], re.I) else ""
-    title = f"{j['title']}{intern}"
-    body = f"{j['company']}\n{j['location']}\nvia {j['source'].title()}"
-    if not tailored:
-        ntfy(title, body, click=j["url"], tags=["briefcase"], priority=4)
+OUTBOX = os.environ.get("OUTBOX", "/tmp/outbox.json")
+
+
+def queue(kind, **kw):
+    try:
+        with open(OUTBOX) as f:
+            box = json.load(f)
+    except FileNotFoundError:
+        box = []
+    box.append(dict(kind=kind, **kw))
+    with open(OUTBOX, "w") as f:
+        json.dump(box, f)
+
+
+def job_alert_payload(j, page):
+    title = j["title"] + (" (internship)" if j.get("intern") else "")
+    return {"title": title, "message": f"{j['company']}\n{j['location']}\nvia {j['source'].title()}",
+            "click": page, "apply": j["url"]}
+
+
+def notify():
+    """Send queued alerts. Runs after the job pages are pushed and deployed."""
+    try:
+        with open(OUTBOX) as f:
+            box = json.load(f)
+    except FileNotFoundError:
+        print("nothing to send")
         return
-    path, fit, score = tailored
-    if fit:
-        body += f"\n\nFit {score}/10: {fit}"
-    body += "\n\nTailored resume attached (download it, the link expires in a few hours)."
-    ntfy_attach(path, title, body, j["url"])
-
-
-def ntfy_attach(path, title, message, click):
-    topic = os.environ.get("NTFY_TOPIC", "")
-    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
-    q = {"title": title[:250], "message": message[:3500], "click": click, "tags": "briefcase,page_facing_up",
-         "priority": "4", "filename": os.path.basename(path),
-         "actions": f"view, Open job, {click}"}
-    if DRY or not topic:
-        print("NTFY ATTACH>", path, json.dumps(q, ensure_ascii=False))
-        return
-    with open(path, "rb") as f:
-        data = f.read()
-    req = urllib.request.Request(f"{server}/{topic}?" + urllib.parse.urlencode(q), data=data, method="PUT",
-                                 headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        r.read()
+    for m in box:
+        if m["kind"] == "job":
+            ntfy(m["title"], m["message"], click=m["click"], tags=["briefcase"], priority=4,
+                 actions=[{"action": "view", "label": "Tailor resume", "url": m["click"]},
+                          {"action": "view", "label": "Apply", "url": m["apply"]}])
+        else:
+            ntfy(m["title"], m["message"], click=m.get("click"), tags=m.get("tags", ["briefcase"]))
+    print(f"sent {len(box)} notifications")
 
 
 def main():
+    if sys.argv[1:] == ["notify"]:
+        return notify()
+    import pages
     st = load_state()
     first_run = st is None
     st = st or {"seen": {}}
@@ -396,33 +385,29 @@ def main():
     print(f"fetched={len(jobs)} matched={len(matched)} new={len(new)} errors={len(errors)} first_run={first_run}")
     for j in new:
         print(f"  NEW [{j['score']}] {j['title']} | {j['company']} | {j['location']} | {j['url']}")
-
-    if not os.environ.get("NTFY_TOPIC") and not DRY:
-        new = new[:20]
     if first_run:
-        ntfy("Job alerts are live",
-             f"Watching {len(matched)} matching jobs that are already open. "
-             "You'll get a notification for each new match from now on.",
-             tags=["white_check_mark"])
-        # Still surface the best few from the last day so the first run is useful.
+        queue("note", title="Job alerts are live",
+              message=f"Watching {len(matched)} matching jobs that are already open. "
+                      "You'll get a notification for each new match from now on.",
+              tags=["white_check_mark"])
         new = [j for j in new if j["source"] == "linkedin"][:C.FIRST_RUN_SEND]
 
     to_send = new[:C.MAX_ALERTS_PER_RUN]
-    sent = len(to_send)
-    tailored = prepare_tailored(to_send, st)
+    for j in new:
+        j["intern"] = bool(re.search(r"intern|co-?op", j["title"], re.I))
+    fetch_descriptions(to_send)
+    # Every new match gets a page (and shows on the list), even past the per-run alert limit.
+    urls = pages.publish(new)
     for j in to_send:
-        send_job_alert(j, tailored.get(j["id"]))
-    extra = len(new) - sent
+        queue("job", **job_alert_payload(j, urls[j["id"]]))
+    extra = len(new) - len(to_send)
     if extra > 0:
-        ntfy(f"+{extra} more new job matches",
-             "\n".join(f"• {j['title']} at {j['company']}" for j in new[sent:sent + 15]),
-             tags=["briefcase"])
-    if not os.environ.get("NTFY_TOPIC") and not DRY:
-        print("NTFY_TOPIC secret is not set yet: nothing sent, state not saved.")
-        return
+        queue("note", title=f"+{extra} more new job matches",
+              message="\n".join(f"• {j['title']} at {j['company']}" for j in new[len(to_send):len(to_send) + 15]),
+              click=pages.base_url() + "/index.html")
     save_state(st)
     if errors:
-        print("Many sources failed:\n" + "\n".join(errors))
+        print("Some sources failed:\n" + "\n".join(errors))
 
 
 if __name__ == "__main__":

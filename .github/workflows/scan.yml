@@ -16,32 +16,32 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Install tailoring tools
-        run: pip install -q anthropic python-docx
-      - name: Unlock resume
+      - name: Scan for new matches and build job pages
         env:
-          RESUME_KEY: ${{ secrets.RESUME_KEY }}
-        run: |
-          if [ -n "$RESUME_KEY" ]; then
-            printf '%s' "$RESUME_KEY" > /tmp/k
-            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in private/resume.docx.enc -out /tmp/resume.docx -pass file:/tmp/k
-            rm /tmp/k
-          fi
-      - name: Scan and notify
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DEBUG: ${{ inputs.debug && '1' || '0' }}
         run: python3 scanner.py
-      - name: Save seen jobs
+      - name: Save seen jobs and job pages
         run: |
           git config user.name "job-scan-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          [ -f state/seen.json ] || exit 0
-          git add state/seen.json
-          git diff --cached --quiet || git commit -m "Update seen jobs [skip ci]"
-          git pull --rebase -X theirs -q || true
-          git push -q
+          git add state docs
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Update seen jobs and job pages [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      - name: Wait for job pages to go live
+        run: |
+          [ -f /tmp/outbox.json ] || exit 0
+          url=$(python3 -c "import json;b=json.load(open('/tmp/outbox.json'));print(next((m['click'] for m in b if m['kind']=='job'),''))")
+          [ -n "$url" ] || exit 0
+          for i in $(seq 1 30); do
+            [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ] && echo "live after $((i*5))s" && exit 0
+            sleep 5
+          done
+          echo "page not live yet, sending anyway"
+      - name: Send alerts
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scanner.py notify

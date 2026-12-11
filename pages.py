@@ -1,0 +1,192 @@
+"""Static job pages for GitHub Pages: one page per alerted job plus a list of recent jobs.
+
+Each job page shows the description and two buttons:
+  Tailor resume  -> opens Claude with a tailoring prompt and the job description
+  Apply          -> opens the real job posting / application page
+"""
+import hashlib
+import html
+import json
+import os
+import time
+import urllib.parse
+
+import config as C
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
+INDEX_JSON = os.path.join(ROOT, "jobs.json")
+KEEP_DAYS = 30
+MAX_Q_URL = 14000  # keep claude.ai/new?q= links well under URL length limits
+
+PROMPT = """Tailor my resume to the job below. My resume is in this project's files (if you can't see it, ask me to attach it).
+
+Rules:
+- Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.
+- Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.
+- Keep my section order and roughly the same length (one to two pages).
+
+Give me:
+1. The full tailored resume, ready to paste into Word.
+2. A short list of the job's key requirements I meet, and any I'm missing.
+
+Job: {title}
+Company: {company}
+Location: {location}
+Link: {url}
+
+Job description:
+{desc}"""
+
+
+def page_id(job):
+    return hashlib.sha1(job["id"].encode()).hexdigest()[:12]
+
+
+def base_url():
+    return C.PAGES_BASE_URL.rstrip("/")
+
+
+def page_url(job):
+    return f"{base_url()}/j/{page_id(job)}.html"
+
+
+def build_prompt(job, desc):
+    return PROMPT.format(title=job["title"], company=job["company"], location=job["location"],
+                         url=job["url"], desc=desc.strip() or "(No description found. Please read it at the link above.)")
+
+
+def claude_new_url(job):
+    """claude.ai/new?q=... with the description shortened until the link fits."""
+    desc = job.get("desc", "")
+    note = "\n\n[Description shortened. The full text is at the link above.]"
+    cut = len(desc)
+    while True:
+        d = desc if cut >= len(desc) else desc[:cut].rsplit(" ", 1)[0] + note
+        url = "https://claude.ai/new?q=" + urllib.parse.quote(build_prompt(job, d))
+        if len(url) <= MAX_Q_URL or cut <= 0:
+            return url
+        cut -= 500
+
+
+CSS = """
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+"""
+
+
+def esc(s):
+    return html.escape(s or "", quote=True)
+
+
+def head(title):
+    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta name="robots" content="noindex,nofollow"><title>{esc(title)}</title>'
+            f'<style>{CSS}</style></head><body><main>')
+
+
+def job_page(job):
+    prompt = build_prompt(job, job.get("desc", ""))
+    intern = '<span class="tag">Internship</span>' if job.get("intern") else ""
+    posted = time.strftime("%b %d, %Y", time.gmtime(job["alerted_at"]))
+    project = C.CLAUDE_PROJECT_URL.strip()
+    data = json.dumps({"prompt": prompt, "project": project, "quick": claude_new_url(job)}).replace("</", "<\\/")
+    tailor_hint = ("Copies the prompt and opens her Claude project. Paste it there (Ctrl+V or Cmd+V) and send."
+                   if project else "Opens Claude with the prompt filled in. Attach her resume if Claude asks for it.")
+    return head(f"{job['title']} at {job['company']}") + f"""
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>{esc(job['title'])}{intern}</h1>
+<p class="meta">{esc(job['company'])} &middot; {esc(job['location'])} &middot; via {esc(job['source'].title())} &middot; alerted {posted}</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(job['source'].title())}</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+</div>
+<p class="hint" id="hint">{esc(tailor_hint)}</p>
+<div class="desc">{esc(job.get('desc') or 'No description was found. Open the job posting with the Apply button.')}</div>
+</div>
+<script>
+const D = {data};
+const hint = document.getElementById('hint');
+async function copy() {{
+  try {{ await navigator.clipboard.writeText(D.prompt); return true; }} catch (e) {{ return false; }}
+}}
+document.getElementById('tailor').onclick = async () => {{
+  if (D.project) {{
+    const ok = await copy();
+    hint.textContent = ok ? 'Prompt copied. Paste it into a new chat in her Claude project and send.'
+                          : 'Could not copy automatically. Use Copy prompt, then paste in Claude.';
+    window.open(D.project, '_blank', 'noopener');
+  }} else {{
+    copy();
+    window.open(D.quick, '_blank', 'noopener');
+  }}
+}};
+document.getElementById('copy').onclick = async () => {{
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+}};
+</script>
+</main></body></html>"""
+
+
+def index_page(entries):
+    rows = []
+    for e in entries:
+        when = time.strftime("%b %d, %H:%M UTC", time.gmtime(e["alerted_at"]))
+        tag = ' <span class="tag">Internship</span>' if e.get("intern") else ""
+        rows.append(f'<tr><td><a href="j/{e["pid"]}.html">{esc(e["title"])}</a>{tag}<br>'
+                    f'<span class="small">{esc(e["company"])} &middot; {esc(e["location"])}</span></td>'
+                    f'<td class="small" style="white-space:nowrap">{when}</td></tr>')
+    body = "".join(rows) or '<tr><td class="small">No jobs yet.</td></tr>'
+    return head("Recent job matches") + f"""
+<div class="card"><h1>Recent job matches</h1>
+<p class="meta">Newest first, last {KEEP_DAYS} days. Open a job to tailor her resume or apply.</p>
+<table>{body}</table></div></main></body></html>"""
+
+
+def publish(jobs):
+    """Write pages for these jobs and refresh the index. Returns {job id: page url}."""
+    os.makedirs(os.path.join(ROOT, "j"), exist_ok=True)
+    try:
+        with open(INDEX_JSON) as f:
+            entries = json.load(f)
+    except FileNotFoundError:
+        entries = []
+    now = time.time()
+    urls = {}
+    for j in jobs:
+        j["alerted_at"] = now
+        pid = page_id(j)
+        with open(os.path.join(ROOT, "j", f"{pid}.html"), "w") as f:
+            f.write(job_page(j))
+        entries.insert(0, {"pid": pid, "title": j["title"], "company": j["company"],
+                           "location": j["location"], "intern": j.get("intern", False), "alerted_at": now})
+        urls[j["id"]] = page_url(j)
+    cutoff = now - KEEP_DAYS * 86400
+    keep = [e for e in entries if e["alerted_at"] >= cutoff]
+    keep_ids = {e["pid"] for e in keep}
+    for name in os.listdir(os.path.join(ROOT, "j")):
+        if name.endswith(".html") and name[:-5] not in keep_ids:
+            os.remove(os.path.join(ROOT, "j", name))
+    with open(INDEX_JSON, "w") as f:
+        json.dump(keep, f, indent=0)
+    with open(os.path.join(ROOT, "index.html"), "w") as f:
+        f.write(index_page(keep))
+    with open(os.path.join(ROOT, "robots.txt"), "w") as f:
+        f.write("User-agent: *\nDisallow: /\n")
+    with open(os.path.join(ROOT, ".nojekyll"), "w") as f:
+        f.write("")
+    return urls

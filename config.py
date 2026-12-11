@@ -104,6 +104,9 @@ MAX_ALERTS_PER_RUN = 12     # beyond this, one summary notification
 FIRST_RUN_SEND = 5          # on the very first run, send the top N fresh LinkedIn matches
 FORGET_AFTER_DAYS = 90
 
-# ---- Tailored resumes (needs ANTHROPIC_API_KEY and RESUME_KEY secrets)
-TAILOR_MODEL = "claude-opus-5-5"
-MAX_TAILORED_PER_DAY = 25   # cost cap; alerts beyond this still go out, just without a resume
+# ---- Job pages (GitHub Pages) and Claude
+PAGES_BASE_URL = "https://sparkdesign001-max.github.io/job-alerts"
+# Paste her Claude Project link here (e.g. https://claude.ai/project/...) so "Tailor resume"
+# copies the prompt and opens that project, where her resume is saved. If empty, it opens
+# a new Claude chat with the prompt filled in instead.
+CLAUDE_PROJECT_URL = ""
