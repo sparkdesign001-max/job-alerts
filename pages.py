@@ -214,6 +214,43 @@ def index_page(entries):
 </main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS)
 
 
+JOB_FIELDS = ("id", "source", "title", "company", "location", "url", "desc", "intern", "alerted_at")
+
+
+def write_job(j):
+    """Write the page plus a JSON copy of the (public) job data, so pages can be rebuilt later."""
+    pid = page_id(j)
+    with open(os.path.join(ROOT, "j", f"{pid}.html"), "w") as f:
+        f.write(job_page(j))
+    with open(os.path.join(ROOT, "j", f"{pid}.json"), "w") as f:
+        json.dump({k: j.get(k) for k in JOB_FIELDS}, f)
+
+
+def rebuild(recover=None):
+    """Re-render every saved page with the current template. `recover` maps page id -> job
+    for older pages that have no JSON copy yet."""
+    os.makedirs(os.path.join(ROOT, "j"), exist_ok=True)
+    with open(INDEX_JSON) as f:
+        entries = json.load(f)
+    n = 0
+    for e in entries:
+        path = os.path.join(ROOT, "j", f"{e['pid']}.json")
+        if os.path.exists(path):
+            with open(path) as f:
+                j = json.load(f)
+        elif recover and e["pid"] in recover:
+            j = dict(recover[e["pid"]], title=e["title"], intern=e.get("intern", False),
+                     alerted_at=e["alerted_at"])
+        else:
+            print(f"  can't rebuild {e['pid']} ({e['title']}): no saved data")
+            continue
+        write_job(j)
+        n += 1
+    with open(os.path.join(ROOT, "index.html"), "w") as f:
+        f.write(index_page(entries))
+    print(f"rebuilt {n} of {len(entries)} pages")
+
+
 def publish(jobs):
     """Write pages for these jobs and refresh the index. Returns {job id: page url}."""
     os.makedirs(os.path.join(ROOT, "j"), exist_ok=True)
@@ -227,8 +264,7 @@ def publish(jobs):
     for j in jobs:
         j["alerted_at"] = now
         pid = page_id(j)
-        with open(os.path.join(ROOT, "j", f"{pid}.html"), "w") as f:
-            f.write(job_page(j))
+        write_job(j)
         entries = [e for e in entries if e["pid"] != pid]
         entries.insert(0, {"pid": pid, "title": j["title"], "company": j["company"],
                            "location": j["location"], "intern": j.get("intern", False), "alerted_at": now})
@@ -237,7 +273,7 @@ def publish(jobs):
     keep = [e for e in entries if e["alerted_at"] >= cutoff]
     keep_ids = {e["pid"] for e in keep}
     for name in os.listdir(os.path.join(ROOT, "j")):
-        if name.endswith(".html") and name[:-5] not in keep_ids:
+        if name.rsplit(".", 1)[0] not in keep_ids:
             os.remove(os.path.join(ROOT, "j", name))
     with open(INDEX_JSON, "w") as f:
         json.dump(keep, f, indent=0)

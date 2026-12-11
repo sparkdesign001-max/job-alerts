@@ -363,10 +363,29 @@ def notify():
     print(f"sent {len(box)} notifications")
 
 
+def rebuild_pages(pages):
+    """Re-render existing job pages with the current template and prompt."""
+    with open(pages.INDEX_JSON) as f:
+        entries = json.load(f)
+    missing = {e["pid"] for e in entries
+               if not os.path.exists(os.path.join(pages.ROOT, "j", f"{e['pid']}.json"))}
+    recover = {}
+    if missing:
+        jobs, _ = run_sources()
+        for j in match(jobs):
+            pid = pages.page_id(j)
+            if pid in missing and pid not in recover:
+                recover[pid] = j
+        fetch_descriptions(list(recover.values()))
+    pages.rebuild(recover)
+
+
 def main():
     if sys.argv[1:] == ["notify"]:
         return notify()
     import pages
+    if os.environ.get("REBUILD") == "1":
+        return rebuild_pages(pages)
     st = load_state()
     first_run = st is None
     st = st or {"seen": {}}
