@@ -1,5 +1,21 @@
 [
 {
+"pid": "ff405c7e9a0a",
+"title": "Integration Developer - HL7/FHIR",
+"company": "Infinite Computer Solutions",
+"location": "United States",
+"intern": false,
+"alerted_at": 1797028855.3393996
+},
+{
+"pid": "dce24227818f",
+"title": "Clinical Informatics Specialist",
+"company": "Allegheny Health Network",
+"location": "Pittsburgh, PA",
+"intern": false,
+"alerted_at": 1797028855.3393996
+},
+{
 "pid": "32cf1efc2499",
 "title": "Data Scientist",
 "company": "Massachusetts General Hospital",
