@@ -1,5 +1,29 @@
 [
 {
+"pid": "c7a918561d65",
+"title": "Data Analyst",
+"company": "RWJBarnabas Health",
+"location": "Toms River, NJ",
+"intern": false,
+"alerted_at": 1797031857.1232624
+},
+{
+"pid": "831c68a765c6",
+"title": "Intermediate Clinical Informaticist",
+"company": "AdventHealth",
+"location": "Hendersonville, NC",
+"intern": false,
+"alerted_at": 1797031857.1232624
+},
+{
+"pid": "4643a6f63df0",
+"title": "Nurse (Clinical Informaticist)",
+"company": "U.S. Department of Veterans Affairs",
+"location": "Boise, ID",
+"intern": false,
+"alerted_at": 1797031857.1232624
+},
+{
 "pid": "0b05f82744f0",
 "title": "Clinical Research Data Specialist",
 "company": "University of Miami",
