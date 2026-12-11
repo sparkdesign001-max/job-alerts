@@ -35,23 +35,10 @@ LEVER = ["veeva", "lyrahealth"]
 ASHBY = ["commure", "abridge", "nabla",
          "tennr", "hims-and-hers", "zus-health"]
 
-# (Display name, Workday host, tenant, site)
-WORKDAY = [
-    ("Eli Lilly", "lilly.wd5.myworkdayjobs.com", "lilly", "LLY"),
-    ("Elevance Health", "elevancehealth.wd1.myworkdayjobs.com", "elevancehealth", "ANT"),
-    ("Humana", "humana.wd5.myworkdayjobs.com", "humana", "Humana_External_Career_Site"),
-    ("CVS Health", "cvshealth.wd1.myworkdayjobs.com", "cvshealth", "CVS_Health_Careers"),
-    ("Centene", "centene.wd5.myworkdayjobs.com", "centene", "Centene_External"),
-    ("Cigna", "cigna.wd5.myworkdayjobs.com", "cigna", "cignacareers"),
-    ("Cardinal Health", "cardinalhealth.wd1.myworkdayjobs.com", "cardinalhealth", "EXT"),
-    ("Labcorp", "labcorp.wd1.myworkdayjobs.com", "labcorp", "External"),
-    ("Pfizer", "pfizer.wd1.myworkdayjobs.com", "pfizer", "PfizerCareers"),
-    ("Mass General Brigham", "massgeneralbrigham.wd1.myworkdayjobs.com", "massgeneralbrigham", "MGBExternal"),
-    ("IQVIA", "iqvia.wd1.myworkdayjobs.com", "iqvia", "IQVIA"),
-    ("Cleveland Clinic", "ccf.wd1.myworkdayjobs.com", "ccf", "ClevelandClinicCareers"),
-    ("Medtronic", "medtronic.wd1.myworkdayjobs.com", "medtronic", "MedtronicCareers"),
-    ("Indiana University", "indiana.wd5.myworkdayjobs.com", "indiana", "IU_Careers"),
-]
+# Workday career sites block GitHub's servers (HTTP 429), so they are off. These employers
+# (Lilly, Elevance, Humana, CVS, Cigna, ...) still show up through LinkedIn.
+# Format: (Display name, Workday host, tenant, site)
+WORKDAY = []
 WORKDAY_QUERIES = ["data analyst", "informatics", "intern data"]
 
 # ---- Matching (job title based)
