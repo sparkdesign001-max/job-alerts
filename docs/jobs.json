@@ -1,5 +1,21 @@
 [
 {
+"pid": "27ae46d0aaed",
+"title": "Cancer Registrar Data Analyst",
+"company": "Kaiser Permanente",
+"location": "Wailuku, HI",
+"intern": false,
+"alerted_at": 1796992741.2961383
+},
+{
+"pid": "9702ab999658",
+"title": "Clinical Research Data Specialist I - Heart Institute - Ouyang Lab",
+"company": "Cedars-Sinai",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1796992741.2961383
+},
+{
 "pid": "10e0cf88d9f0",
 "title": "Healthcare Data Analyst - Chicago",
 "company": "Midwest Express Clinic",
