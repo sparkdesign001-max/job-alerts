@@ -1,11 +1,17 @@
 name: Job scan
 on:
+  # GitHub's cron is best effort and often skips runs, so a long-running loop does the
+  # scanning every 10 minutes. This hourly schedule only restarts the loop if it stopped.
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
+      once:
+        description: "Run a single scan instead of the 10-minute loop"
+        type: boolean
+        default: false
       debug:
-        description: "Print per-source counts"
+        description: "Print per-source counts (single scan)"
         type: boolean
         default: false
       probe:
@@ -22,11 +28,37 @@ on:
         default: false
 permissions:
   contents: write
-concurrency:
-  group: job-scan
-  cancel-in-progress: false
+  actions: write
 jobs:
-  scan:
+  loop:
+    if: ${{ github.event_name == 'schedule' || (!inputs.once && !inputs.debug && !inputs.rebuild && !inputs.test && inputs.probe == '') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    concurrency:
+      group: job-scan
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan every 10 minutes
+        id: scan
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: date +%s > /tmp/loop_started && tools/loop.sh
+      - name: Start the next loop
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Only chain if this loop ran a while, so a broken setup can't restart itself nonstop.
+          started=$(cat /tmp/loop_started 2>/dev/null || date +%s)
+          if [ $(( $(date +%s) - started )) -ge 1800 ]; then
+            gh workflow run scan.yml --ref main -R ${{ github.repository }}
+          else
+            echo "loop ended early; the hourly schedule will retry"
+          fi
+
+  once:
+    if: ${{ github.event_name == 'workflow_dispatch' && (inputs.once || inputs.debug || inputs.rebuild || inputs.test || inputs.probe != '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -36,31 +68,11 @@ jobs:
         env:
           PROBE_URLS: ${{ inputs.probe }}
         run: python3 tools/probe.py $PROBE_URLS && echo "probe only" && exit 1
-      - name: Scan for new matches and build job pages
+      - name: Scan once
         env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DEBUG: ${{ inputs.debug && '1' || '0' }}
           TEST_ALERT: ${{ inputs.test && '1' || '0' }}
           REBUILD: ${{ inputs.rebuild && '1' || '0' }}
-        run: python3 scanner.py
-      - name: Save seen jobs and job pages
-        run: |
-          git config user.name "job-scan-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state docs
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Update seen jobs and job pages [skip ci]"
-          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
-      - name: Wait for job pages to go live
-        run: |
-          [ -f /tmp/outbox.json ] || exit 0
-          url=$(python3 -c "import json;b=json.load(open('/tmp/outbox.json'));print(next((m['click'] for m in b if m['kind']=='job'),''))")
-          [ -n "$url" ] || exit 0
-          for i in $(seq 1 30); do
-            [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ] && echo "live after $((i*5))s" && exit 0
-            sleep 5
-          done
-          echo "page not live yet, sending anyway"
-      - name: Send alerts
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python3 scanner.py notify
+          LOOP_MINUTES: "0"
+        run: tools/loop.sh
