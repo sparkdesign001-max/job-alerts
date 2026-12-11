@@ -1,5 +1,13 @@
 [
 {
+"pid": "abe39ff98447",
+"title": "Research Analyst",
+"company": "Cancer Research Institute (CRI)",
+"location": "New York City Metropolitan Area",
+"intern": false,
+"alerted_at": 1797023973.6209848
+},
+{
 "pid": "3ee45a3b534a",
 "title": "Biostatistician",
 "company": "Natera",
