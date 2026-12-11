@@ -1,5 +1,29 @@
 [
 {
+"pid": "fa0ebfdf9889",
+"title": "Nurse Informaticist - Operating Room",
+"company": "St. Luke's Hospital",
+"location": "Chesterfield, MO",
+"intern": false,
+"alerted_at": 1797008983.4645357
+},
+{
+"pid": "da85b2b09fdb",
+"title": "Population Health Specialist, Population Health, Full Time, Day",
+"company": "Valley Health System",
+"location": "Paramus, NJ",
+"intern": false,
+"alerted_at": 1797008983.4645357
+},
+{
+"pid": "54a3794a3cb6",
+"title": "Clinical Informatics Specialist 1",
+"company": "Baylor Scott & White Health",
+"location": "Irving, TX",
+"intern": false,
+"alerted_at": 1797008983.4645357
+},
+{
 "pid": "f6ff21811f80",
 "title": "Biostatistician - Food is Medicine Insititute",
 "company": "Tufts University",
