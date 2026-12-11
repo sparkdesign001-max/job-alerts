@@ -8,6 +8,10 @@ on:
         description: "Print per-source counts"
         type: boolean
         default: false
+      probe:
+        description: "URLs to probe (space separated), skips the scan"
+        type: string
+        default: ""
       rebuild:
         description: "Re-render existing job pages with the current template"
         type: boolean
@@ -27,6 +31,11 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Probe career sites
+        if: ${{ inputs.probe != '' }}
+        env:
+          PROBE_URLS: ${{ inputs.probe }}
+        run: python3 tools/probe.py $PROBE_URLS && echo "probe only" && exit 1
       - name: Scan for new matches and build job pages
         env:
           DEBUG: ${{ inputs.debug && '1' || '0' }}
