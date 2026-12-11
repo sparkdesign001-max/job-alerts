@@ -35,8 +35,19 @@ LEVER = ["veeva", "lyrahealth"]
 ASHBY = ["commure", "abridge", "nabla",
          "tennr", "hims-and-hers", "zus-health"]
 
+# ---- Company career sites to watch: (Company name, search results URL)
+# Paste a search URL from the company's own careers page. Works with Phenom-powered sites
+# (like careers.lilly.com) and Greenhouse / Lever / Ashby job board links.
+CUSTOM_SITES = [
+    ("Eli Lilly", "https://careers.lilly.com/us/en/search-results?keywords=clinical%20data"),
+    ("Eli Lilly", "https://careers.lilly.com/us/en/search-results?keywords=data%20analyst"),
+    ("Eli Lilly", "https://careers.lilly.com/us/en/search-results?keywords=informatics"),
+    ("Eli Lilly", "https://careers.lilly.com/us/en/search-results?keywords=intern%20data"),
+]
+CUSTOM_SITE_PAGES = 3   # 10 results per page
+
 # Workday career sites block GitHub's servers (HTTP 429), so they are off. These employers
-# (Lilly, Elevance, Humana, CVS, Cigna, ...) still show up through LinkedIn.
+# (Elevance, Humana, CVS, Cigna, ...) still show up through LinkedIn.
 # Format: (Display name, Workday host, tenant, site)
 WORKDAY = []
 WORKDAY_QUERIES = ["data analyst", "informatics", "intern data"]
