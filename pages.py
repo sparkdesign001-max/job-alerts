@@ -140,6 +140,20 @@ def job_page(job):
 <button class="btn ghost" id="copy">Copy prompt</button>
 </div>
 <p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
 <div class="desc">{esc(job.get('desc') or 'No description was found. Open the job posting with the Apply button.')}</div>
 __SET__
 </div>
@@ -152,20 +166,28 @@ async function copy() {{
   try {{ await navigator.clipboard.writeText(D.prompt); return true; }} catch (e) {{ return false; }}
 }}
 hint.textContent = getProject()
-  ? 'Copies the prompt and opens your Claude project. Paste it there (Ctrl+V or Cmd+V) and send.'
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
   : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
 document.getElementById('tailor').onclick = async () => {{
   const project = getProject();
-  if (project) {{
-    const ok = await copy();
-    hint.textContent = ok ? 'Prompt copied. Paste it into a new chat in her Claude project and send.'
-                          : 'Could not copy automatically. Use Copy prompt, then paste in Claude.';
-    window.open(project, '_blank', 'noopener');
-  }} else {{
-    copy();
-    window.open(D.quick, '_blank', 'noopener');
-  }}
+  if (!project) {{ copy(); window.open(D.quick, '_blank', 'noopener'); return; }}
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => {{ ta.focus(); ta.select(); }}, 50);
+  modal.style.display = 'flex';
 }};
+document.getElementById('goproj').onclick = () => {{
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+}};
+document.getElementById('goquick').onclick = () => {{
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+}};
+document.getElementById('closemodal').onclick = () => {{ modal.style.display = 'none'; }};
 document.getElementById('copy').onclick = async () => {{
   hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
 }};
@@ -205,6 +227,7 @@ def publish(jobs):
         pid = page_id(j)
         with open(os.path.join(ROOT, "j", f"{pid}.html"), "w") as f:
             f.write(job_page(j))
+        entries = [e for e in entries if e["pid"] != pid]
         entries.insert(0, {"pid": pid, "title": j["title"], "company": j["company"],
                            "location": j["location"], "intern": j.get("intern", False), "alerted_at": now})
         urls[j["id"]] = page_url(j)
