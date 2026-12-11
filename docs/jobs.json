@@ -1,5 +1,13 @@
 [
 {
+"pid": "0955df1d7d09",
+"title": "Clinical Informatics Analyst - Oracle Cerner Millenium",
+"company": "Midland Memorial Hospital",
+"location": "Midland, TX",
+"intern": false,
+"alerted_at": 1797029449.3571386
+},
+{
 "pid": "ff405c7e9a0a",
 "title": "Integration Developer - HL7/FHIR",
 "company": "Infinite Computer Solutions",
