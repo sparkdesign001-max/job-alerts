@@ -1,5 +1,21 @@
 [
 {
+"pid": "ba6510303a26",
+"title": "Power BI Analyst I",
+"company": "Duly Health and Care",
+"location": "Downers Grove, IL",
+"intern": false,
+"alerted_at": 1797030071.7995224
+},
+{
+"pid": "58b1da075c74",
+"title": "Data Scientist",
+"company": "Trinity Health",
+"location": "Maywood, IL",
+"intern": false,
+"alerted_at": 1797030071.7995224
+},
+{
 "pid": "0955df1d7d09",
 "title": "Clinical Informatics Analyst - Oracle Cerner Millenium",
 "company": "Midland Memorial Hospital",
