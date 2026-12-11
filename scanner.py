@@ -297,6 +297,8 @@ def main():
     for j in new:
         print(f"  NEW [{j['score']}] {j['title']} | {j['company']} | {j['location']} | {j['url']}")
 
+    if not os.environ.get("NTFY_TOPIC") and not DRY:
+        new = new[:20]
     if first_run:
         ntfy("Job alerts are live",
              f"Watching {len(matched)} matching jobs that are already open. "
@@ -317,6 +319,9 @@ def main():
         ntfy(f"+{extra} more new job matches",
              "\n".join(f"• {j['title']} at {j['company']}" for j in new[sent:sent + 15]),
              tags=["briefcase"])
+    if not os.environ.get("NTFY_TOPIC") and not DRY:
+        print("NTFY_TOPIC secret is not set yet: nothing sent, state not saved.")
+        return
     save_state(st)
     if len(errors) > len(C.GREENHOUSE) // 2 + 5:
         print("Many sources failed:\n" + "\n".join(errors))
