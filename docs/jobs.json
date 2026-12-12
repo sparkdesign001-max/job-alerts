@@ -1,5 +1,21 @@
 [
 {
+"pid": "c7a3fbb1341b",
+"title": "Clinical Informatics Systems Analyst I - Epic Cupid Analyst",
+"company": "CHRISTUS Health",
+"location": "Tyler, TX",
+"intern": false,
+"alerted_at": 1797070911.4883144
+},
+{
+"pid": "27657f4fc473",
+"title": "Clinical Informatics Analyst",
+"company": "Medpace",
+"location": "Irving, TX",
+"intern": false,
+"alerted_at": 1797070911.4883144
+},
+{
 "pid": "5375f456f42c",
 "title": "Pharmacy Data Analyst",
 "company": "Lockton",
