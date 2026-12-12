@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Analyst at Bookmark Medical</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Analyst</h1>
+<p class="meta">Bookmark Medical &middot; Nashville, TN &middot; via LinkedIn &middot; alerted Dec 12, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" href="https://www.linkedin.com/jobs/view/4493234354/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+</div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Location: Nashville, TN
+   The Opportunity 
+ We’re looking for a  Data Analyst  to join our growing team in Nashville and help turn healthcare data into meaningful business decisions.
+This role goes beyond pulling reports. You’ll partner with clinical, operational, financial, and payor leaders to understand the questions they’re trying to answer, identify and validate the right data, perform thoughtful analysis, and build scalable Tableau solutions that people can rely on.
+You’ll own analytics work from  question to insight , working primarily with  Databricks, Snowflake, SQL, and Tableau  while helping create trusted, repeatable analytics across the organization.
+  What You’ll Do    Turn Data Into Insights 
+   Perform deep-dive, trend, and root-cause analyses to answer important business questions.
+ Translate complex data into clear insights for clinical and business leaders.
+ Quantify the impact of your findings and recommend actionable next steps.
+ Deliver ad hoc analyses and data requests with clearly documented logic.
+ Identify recurring requests that can be transformed into scalable, governed Tableau dashboards.
+   Build &amp; Maintain Analytics Solutions 
+   Write, test, and document SQL using Databricks/Spark SQL and Snowflake.
+ Work with the TUVA data model and Athena Dataview to analyze healthcare and business data.
+ Design and build scalable Tableau dashboards using reusable data sources, filters, parameters, and efficient extracts.
+ Maintain and improve existing dashboards, including calculated fields, filters, formatting, and refresh schedules.
+ Consolidate or retire reporting that is no longer providing value.
+ Integrate data from multiple sources when needed, clearly documenting joins, assumptions, and limitations.
+ Use Python or R when more advanced analysis requires it.
+   Protect Data Quality &amp; Build Trust 
+   Validate data before publishing analyses or dashboards.
+ Reconcile key measures back to source-of-truth systems.
+ Clearly document metric and calculation logic, including measures such as HEDIS rates, risk scores, and patient panel size.
+ Follow enterprise metric definitions and identify gaps or inconsistencies rather than creating conflicting definitions.
+ Handle protected health information using appropriate HIPAA and minimum-necessary standards.
+   Own Your Work from Start to Finish 
+   Track analytics and dashboard requests through the team&#x27;s workflow management system, such as JIRA.
+ Maintain clear documentation of scope, priorities, timelines, blockers, assumptions, decisions, and progress.
+ Document business requirements, data sources, joins, metric logic, validation results, and known limitations.
+ Close the loop with stakeholders by documenting delivery, sign-off, and follow-up needs.
+ Create work that can be understood, maintained, and supported by another member of the team.
+   Partner Across the Business 
+   Serve as an analytics partner for assigned areas of the organization.
+ Lead requirements and intake discussions to understand the business need behind a request.
+ Set realistic expectations and communicate progress, risks, and potential delays early.
+ Help business partners become more self-sufficient through Tableau training, documentation, and office hours.
+ Collaborate with other analysts through cross-training, knowledge sharing, and team projects.
+   What You’ll Bring    Required Qualifications 
+   Bachelor’s degree in analytics, statistics, mathematics, economics, health informatics, public health, information systems, business, or another related field, or equivalent professional experience.
+ Working proficiency with SQL in a cloud data warehouse or lakehouse environment such as Databricks or Snowflake.
+ Experience developing dashboards or reports using Tableau or a comparable business intelligence platform.
+ Ability to take a business question and translate it into a thoughtful analytic approach.
+ Strong written and verbal communication skills, including the ability to explain technical findings to non-technical audiences.
+ A strong commitment to data accuracy, validation, reconciliation, and documentation.
+ Ability to manage multiple priorities and take ownership of work from initial request through final delivery.
+ Experience working with healthcare data
+  Benefits
+   Why you’ll Love Working Here  We take care of our team so they can take care of patients. Benefits include:
+   Medical, dental, and vision coverage 
+  Company funded HSA + exclusive healthcare discounts 
+  401(k) with company match 
+  Company paid life insurance 
+  Flexible time off + Vacation Exchange Program 
+  Vehicle Stipend with mileage reimbursement 
+   What We Value   Trust. Ownership (Together). Compassion. Relentless Progress . These values shape how we show up for patients — and for each other. If you’re ready to grow, make an impact, and be part of a connected care team, we’d love to connect. Bookmark Medical is committed to a workplace that supports and sustains inclusion and belonging. Bookmark Medical does not discriminate in employment opportunities or practices on the basis of race, color, religion, gender, national origin, age, physical or mental disability, pregnancy, childbirth or related medical conditions, military service obligations, citizenship, sexual orientation, genetic information, or any other characte ristic protected by applicable local, state, or federal law</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Tailor my resume to the job below. My resume is the .docx in this project's files (if you can't see it, ask me to attach it).\n\nRules:\n- Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.\n- Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.\n- Keep my section order and the same length, so it still fits the same number of pages.\n\nOutput:\n- Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.\n- Also give me the edited .docx.\n- Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.\n- Then list the job's key requirements I meet, and any I'm missing.\n\nJob: Data Analyst\nCompany: Bookmark Medical\nLocation: Nashville, TN\nLink: https://www.linkedin.com/jobs/view/4493234354/\n\nJob description:\nLocation: Nashville, TN\n   The Opportunity \n We\u2019re looking for a  Data Analyst  to join our growing team in Nashville and help turn healthcare data into meaningful business decisions.\nThis role goes beyond pulling reports. You\u2019ll partner with clinical, operational, financial, and payor leaders to understand the questions they\u2019re trying to answer, identify and validate the right data, perform thoughtful analysis, and build scalable Tableau solutions that people can rely on.\nYou\u2019ll own analytics work from  question to insight , working primarily with  Databricks, Snowflake, SQL, and Tableau  while helping create trusted, repeatable analytics across the organization.\n  What You\u2019ll Do    Turn Data Into Insights \n   Perform deep-dive, trend, and root-cause analyses to answer important business questions.\n Translate complex data into clear insights for clinical and business leaders.\n Quantify the impact of your findings and recommend actionable next steps.\n Deliver ad hoc analyses and data requests with clearly documented logic.\n Identify recurring requests that can be transformed into scalable, governed Tableau dashboards.\n   Build & Maintain Analytics Solutions \n   Write, test, and document SQL using Databricks/Spark SQL and Snowflake.\n Work with the TUVA data model and Athena Dataview to analyze healthcare and business data.\n Design and build scalable Tableau dashboards using reusable data sources, filters, parameters, and efficient extracts.\n Maintain and improve existing dashboards, including calculated fields, filters, formatting, and refresh schedules.\n Consolidate or retire reporting that is no longer providing value.\n Integrate data from multiple sources when needed, clearly documenting joins, assumptions, and limitations.\n Use Python or R when more advanced analysis requires it.\n   Protect Data Quality & Build Trust \n   Validate data before publishing analyses or dashboards.\n Reconcile key measures back to source-of-truth systems.\n Clearly document metric and calculation logic, including measures such as HEDIS rates, risk scores, and patient panel size.\n Follow enterprise metric definitions and identify gaps or inconsistencies rather than creating conflicting definitions.\n Handle protected health information using appropriate HIPAA and minimum-necessary standards.\n   Own Your Work from Start to Finish \n   Track analytics and dashboard requests through the team's workflow management system, such as JIRA.\n Maintain clear documentation of scope, priorities, timelines, blockers, assumptions, decisions, and progress.\n Document business requirements, data sources, joins, metric logic, validation results, and known limitations.\n Close the loop with stakeholders by documenting delivery, sign-off, and follow-up needs.\n Create work that can be understood, maintained, and supported by another member of the team.\n   Partner Across the Business \n   Serve as an analytics partner for assigned areas of the organization.\n Lead requirements and intake discussions to understand the business need behind a request.\n Set realistic expectations and communicate progress, risks, and potential delays early.\n Help business partners become more self-sufficient through Tableau training, documentation, and office hours.\n Collaborate with other analysts through cross-training, knowledge sharing, and team projects.\n   What You\u2019ll Bring    Required Qualifications \n   Bachelor\u2019s degree in analytics, statistics, mathematics, economics, health informatics, public health, information systems, business, or another related field, or equivalent professional experience.\n Working proficiency with SQL in a cloud data warehouse or lakehouse environment such as Databricks or Snowflake.\n Experience developing dashboards or reports using Tableau or a comparable business intelligence platform.\n Ability to take a business question and translate it into a thoughtful analytic approach.\n Strong written and verbal communication skills, including the ability to explain technical findings to non-technical audiences.\n A strong commitment to data accuracy, validation, reconciliation, and documentation.\n Ability to manage multiple priorities and take ownership of work from initial request through final delivery.\n Experience working with healthcare data\n  Benefits\n   Why you\u2019ll Love Working Here  We take care of our team so they can take care of patients. Benefits include:\n   Medical, dental, and vision coverage \n  Company funded HSA + exclusive healthcare discounts \n  401(k) with company match \n  Company paid life insurance \n  Flexible time off + Vacation Exchange Program \n  Vehicle Stipend with mileage reimbursement \n   What We Value   Trust. Ownership (Together). Compassion. Relentless Progress . These values shape how we show up for patients \u2014 and for each other. If you\u2019re ready to grow, make an impact, and be part of a connected care team, we\u2019d love to connect. Bookmark Medical is committed to a workplace that supports and sustains inclusion and belonging. Bookmark Medical does not discriminate in employment opportunities or practices on the basis of race, color, religion, gender, national origin, age, physical or mental disability, pregnancy, childbirth or related medical conditions, military service obligations, citizenship, sexual orientation, genetic information, or any other characte ristic protected by applicable local, state, or federal law", "quick": "https://claude.ai/new?q=Tailor%20my%20resume%20to%20the%20job%20below.%20My%20resume%20is%20the%20.docx%20in%20this%20project%27s%20files%20%28if%20you%20can%27t%20see%20it%2C%20ask%20me%20to%20attach%20it%29.%0A%0ARules%3A%0A-%20Only%20reword%2C%20reorder%20and%20re-emphasize%20what%20is%20already%20in%20my%20resume.%20Do%20not%20add%20any%20skill%2C%20tool%2C%20employer%2C%20metric%2C%20date%20or%20responsibility%20I%20don%27t%20already%20list.%20Keep%20every%20number%20exactly%20as%20written.%0A-%20Use%20the%20posting%27s%20wording%20where%20it%20truthfully%20describes%20the%20same%20work%2C%20and%20put%20the%20most%20relevant%20bullets%20and%20skills%20first.%0A-%20Keep%20my%20section%20order%20and%20the%20same%20length%2C%20so%20it%20still%20fits%20the%20same%20number%20of%20pages.%0A%0AOutput%3A%0A-%20Create%20the%20tailored%20resume%20as%20a%20PDF%20file%20I%20can%20download%2C%20with%20exactly%20the%20same%20formatting%20as%20my%20uploaded%20resume%3A%20same%20fonts%2C%20sizes%2C%20bold%20and%20italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20alignment%2C%20and%20section%20headings.%20Do%20this%20by%20editing%20a%20copy%20of%20my%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29%2C%20then%20convert%20that%20.docx%20to%20PDF.%20Don%27t%20rebuild%20the%20layout%20from%20scratch.%0A-%20Also%20give%20me%20the%20edited%20.docx.%0A-%20Check%20the%20PDF%20before%20sharing%20it%3A%20same%20page%20count%20as%20the%20original%2C%20nothing%20cut%20off%20or%20overlapping.%0A-%20Then%20list%20the%20job%27s%20key%20requirements%20I%20meet%2C%20and%20any%20I%27m%20missing.%0A%0AJob%3A%20Data%20Analyst%0ACompany%3A%20Bookmark%20Medical%0ALocation%3A%20Nashville%2C%20TN%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4493234354/%0A%0AJob%20description%3A%0ALocation%3A%20Nashville%2C%20TN%0A%20%20%20The%20Opportunity%20%0A%20We%E2%80%99re%20looking%20for%20a%20%20Data%20Analyst%20%20to%20join%20our%20growing%20team%20in%20Nashville%20and%20help%20turn%20healthcare%20data%20into%20meaningful%20business%20decisions.%0AThis%20role%20goes%20beyond%20pulling%20reports.%20You%E2%80%99ll%20partner%20with%20clinical%2C%20operational%2C%20financial%2C%20and%20payor%20leaders%20to%20understand%20the%20questions%20they%E2%80%99re%20trying%20to%20answer%2C%20identify%20and%20validate%20the%20right%20data%2C%20perform%20thoughtful%20analysis%2C%20and%20build%20scalable%20Tableau%20solutions%20that%20people%20can%20rely%20on.%0AYou%E2%80%99ll%20own%20analytics%20work%20from%20%20question%20to%20insight%20%2C%20working%20primarily%20with%20%20Databricks%2C%20Snowflake%2C%20SQL%2C%20and%20Tableau%20%20while%20helping%20create%20trusted%2C%20repeatable%20analytics%20across%20the%20organization.%0A%20%20What%20You%E2%80%99ll%20Do%20%20%20%20Turn%20Data%20Into%20Insights%20%0A%20%20%20Perform%20deep-dive%2C%20trend%2C%20and%20root-cause%20analyses%20to%20answer%20important%20business%20questions.%0A%20Translate%20complex%20data%20into%20clear%20insights%20for%20clinical%20and%20business%20leaders.%0A%20Quantify%20the%20impact%20of%20your%20findings%20and%20recommend%20actionable%20next%20steps.%0A%20Deliver%20ad%20hoc%20analyses%20and%20data%20requests%20with%20clearly%20documented%20logic.%0A%20Identify%20recurring%20requests%20that%20can%20be%20transformed%20into%20scalable%2C%20governed%20Tableau%20dashboards.%0A%20%20%20Build%20%26%20Maintain%20Analytics%20Solutions%20%0A%20%20%20Write%2C%20test%2C%20and%20document%20SQL%20using%20Databricks/Spark%20SQL%20and%20Snowflake.%0A%20Work%20with%20the%20TUVA%20data%20model%20and%20Athena%20Dataview%20to%20analyze%20healthcare%20and%20business%20data.%0A%20Design%20and%20build%20scalable%20Tableau%20dashboards%20using%20reusable%20data%20sources%2C%20filters%2C%20parameters%2C%20and%20efficient%20extracts.%0A%20Maintain%20and%20improve%20existing%20dashboards%2C%20including%20calculated%20fields%2C%20filters%2C%20formatting%2C%20and%20refresh%20schedules.%0A%20Consolidate%20or%20retire%20reporting%20that%20is%20no%20longer%20providing%20value.%0A%20Integrate%20data%20from%20multiple%20sources%20when%20needed%2C%20clearly%20documenting%20joins%2C%20assumptions%2C%20and%20limitations.%0A%20Use%20Python%20or%20R%20when%20more%20advanced%20analysis%20requires%20it.%0A%20%20%20Protect%20Data%20Quality%20%26%20Build%20Trust%20%0A%20%20%20Validate%20data%20before%20publishing%20analyses%20or%20dashboards.%0A%20Reconcile%20key%20measures%20back%20to%20source-of-truth%20systems.%0A%20Clearly%20document%20metric%20and%20calculation%20logic%2C%20including%20measures%20such%20as%20HEDIS%20rates%2C%20risk%20scores%2C%20and%20patient%20panel%20size.%0A%20Follow%20enterprise%20metric%20definitions%20and%20identify%20gaps%20or%20inconsistencies%20rather%20than%20creating%20conflicting%20definitions.%0A%20Handle%20protected%20health%20information%20using%20appropriate%20HIPAA%20and%20minimum-necessary%20standards.%0A%20%20%20Own%20Your%20Work%20from%20Start%20to%20Finish%20%0A%20%20%20Track%20analytics%20and%20dashboard%20requests%20through%20the%20team%27s%20workflow%20management%20system%2C%20such%20as%20JIRA.%0A%20Maintain%20clear%20documentation%20of%20scope%2C%20priorities%2C%20timelines%2C%20blockers%2C%20assumptions%2C%20decisions%2C%20and%20progress.%0A%20Document%20business%20requirements%2C%20data%20sources%2C%20joins%2C%20metric%20logic%2C%20validation%20results%2C%20and%20known%20limitations.%0A%20Close%20the%20loop%20with%20stakeholders%20by%20documenting%20delivery%2C%20sign-off%2C%20and%20follow-up%20needs.%0A%20Create%20work%20that%20can%20be%20understood%2C%20maintained%2C%20and%20supported%20by%20another%20member%20of%20the%20team.%0A%20%20%20Partner%20Across%20the%20Business%20%0A%20%20%20Serve%20as%20an%20analytics%20partner%20for%20assigned%20areas%20of%20the%20organization.%0A%20Lead%20requirements%20and%20intake%20discussions%20to%20understand%20the%20business%20need%20behind%20a%20request.%0A%20Set%20realistic%20expectations%20and%20communicate%20progress%2C%20risks%2C%20and%20potential%20delays%20early.%0A%20Help%20business%20partners%20become%20more%20self-sufficient%20through%20Tableau%20training%2C%20documentation%2C%20and%20office%20hours.%0A%20Collaborate%20with%20other%20analysts%20through%20cross-training%2C%20knowledge%20sharing%2C%20and%20team%20projects.%0A%20%20%20What%20You%E2%80%99ll%20Bring%20%20%20%20Required%20Qualifications%20%0A%20%20%20Bachelor%E2%80%99s%20degree%20in%20analytics%2C%20statistics%2C%20mathematics%2C%20economics%2C%20health%20informatics%2C%20public%20health%2C%20information%20systems%2C%20business%2C%20or%20another%20related%20field%2C%20or%20equivalent%20professional%20experience.%0A%20Working%20proficiency%20with%20SQL%20in%20a%20cloud%20data%20warehouse%20or%20lakehouse%20environment%20such%20as%20Databricks%20or%20Snowflake.%0A%20Experience%20developing%20dashboards%20or%20reports%20using%20Tableau%20or%20a%20comparable%20business%20intelligence%20platform.%0A%20Ability%20to%20take%20a%20business%20question%20and%20translate%20it%20into%20a%20thoughtful%20analytic%20approach.%0A%20Strong%20written%20and%20verbal%20communication%20skills%2C%20including%20the%20ability%20to%20explain%20technical%20findings%20to%20non-technical%20audiences.%0A%20A%20strong%20commitment%20to%20data%20accuracy%2C%20validation%2C%20reconciliation%2C%20and%20documentation.%0A%20Ability%20to%20manage%20multiple%20priorities%20and%20take%20ownership%20of%20work%20from%20initial%20request%20through%20final%20delivery.%0A%20Experience%20working%20with%20healthcare%20data%0A%20%20Benefits%0A%20%20%20Why%20you%E2%80%99ll%20Love%20Working%20Here%20%20We%20take%20care%20of%20our%20team%20so%20they%20can%20take%20care%20of%20patients.%20Benefits%20include%3A%0A%20%20%20Medical%2C%20dental%2C%20and%20vision%20coverage%20%0A%20%20Company%20funded%20HSA%20%2B%20exclusive%20healthcare%20discounts%20%0A%20%20401%28k%29%20with%20company%20match%20%0A%20%20Company%20paid%20life%20insurance%20%0A%20%20Flexible%20time%20off%20%2B%20Vacation%20Exchange%20Program%20%0A%20%20Vehicle%20Stipend%20with%20mileage%20reimbursement%20%0A%20%20%20What%20We%20Value%20%20%20Trust.%20Ownership%20%28Together%29.%20Compassion.%20Relentless%20Progress%20.%20These%20values%20shape%20how%20we%20show%20up%20for%20patients%20%E2%80%94%20and%20for%20each%20other.%20If%20you%E2%80%99re%20ready%20to%20grow%2C%20make%20an%20impact%2C%20and%20be%20part%20of%20a%20connected%20care%20team%2C%20we%E2%80%99d%20love%20to%20connect.%20Bookmark%20Medical%20is%20committed%20to%20a%20workplace%20that%20supports%20and%20sustains%20inclusion%20and%20belonging.%20Bookmark%20Medical%20does%20not%20discriminate%20in%20employment%20opportunities%20or%20practices%20on%20the%20basis%20of%20race%2C%20color%2C%20religion%2C%20gender%2C%20national%20origin%2C%20age%2C%20physical%20or%20mental%20disability%2C%20pregnancy%2C%20childbirth%20or%20related%20medical%20conditions%2C%20military%20service%20obligations%2C%20citizenship%2C%20sexual%20orientation%2C%20genetic%20information%2C%20or%20any%20other%20characte%20ristic%20protected%20by%20applicable%20local%2C%20state%2C%20or%20federal%20law"};
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
