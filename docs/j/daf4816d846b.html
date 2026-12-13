@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Analyst - Healthcare Encounters at SafeRide Health</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Analyst - Healthcare Encounters</h1>
+<p class="meta">SafeRide Health &middot; United States &middot; via LinkedIn &middot; alerted Dec 13, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" href="https://www.linkedin.com/jobs/view/4476833850/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+</div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">SafeRide Health is a technology and services company committed to eliminating transportation barriers to healthcare. By combining our proprietary tech platform with a nationwide network of vetted transportation providers, we empower payers and health systems to deliver smarter, more reliable non-emergency medical transportation.
+Our platform supports the nation’s largest Medicare Advantage, Medicaid, and provider programs - improving health outcomes and patient experiences at scale.
+To support this mission, we are seeking a Data Analyst to help ensure accurate, timely encounter data and actionable insights for our clients.
+ About The Role
+ SafeRide Health is seeking a Data Analyst with a high degree of ownership, customer focus, and follow-through to own encounter operations and stakeholder management for a portfolio of Medicaid and Medicare Advantage clients.
+This role sits at the intersection of data, healthcare operations, and client service - working with clients and internal teams to turn complex requirements and encounter data into clear action.
+The work helps clients receive accurate, timely encounter submissions, identify operational issues, and improve the reliability of healthcare data that supports their programs.
+You’ll manage the end-to-end encounter workflow for approximately 6–8 clients, gather requirements, and serve as the bridge between clients, business teams, and engineers to ensure effective collaboration and delivery.
+Your work will directly impact the accuracy, reliability, and timeliness of encounter reporting for our Medicaid and Medicare Advantage clients. By identifying the root causes of data issues, driving sustainable improvements, and ensuring successful encounter submissions, you&#x27;ll help strengthen client confidence, support regulatory compliance, and build scalable processes as SafeRide Health grows.
+ What Success Looks Like
+   Own end-to-end encounter-management performance for approximately 6–8 clients, driving toward 100% encounter acceptance and accuracy rates while meeting agreed client submission and response-management SLAs
+ Ensure accurate, timely generation and submission of 837 healthcare encounter files to client destinations (typically SFTP), tracking response files and identifying submission issues
+ Build and maintain reporting architecture that accurately tracks encounter performance and SLA metrics, translating encounter data into clear, actionable business decisions for leadership, while building and curating at least 5 certified data products (e.g., datasets, dashboards, context libraries) within the first quarter
+ Analyze encounter rejections to identify upstream operational breaks and root causes, partnering with engineering and internal teams to implement system fixes that reduce recurring rejections and improve encounter acceptance and accuracy rates
+  Required Qualifications
+   Excellent communication skills and strong stakeholder and client-management skills across technical and nontechnical audiences
+ Proven experience writing complex SQL queries to analyze business and data operations, identify operational blockers, investigate root causes, uncover data-quality issues or process leakage, etc.
+ Demonstrated data-analysis skills using Excel, Tableau, QuickSight, or comparable tools to identify trends, measure performance, and inform business decisions
+ Deep project management capability with a history of owning multi-step operational workflows, investigating root causes, and driving cross-functional teams (including engineers) through resolution
+ Structured problem-solving and process-management experience
+  Preferred Qualifications
+   Domain expertise in healthcare logistics, Medicaid/Medicare Advantage, EDI (specifically 837 encounter files, response files, and rejection management), or related health-plan operations
+ Formal certification in structured problem-solving (Six Sigma, Scrum, Kanban)
+  Benefits
+   Competitive salary and annual bonus opportunities
+ Remote with flexible hours
+ Comprehensive health, dental, and vision insurance
+ 401(k) with company match
+ Generous PTO, 10 paid company holidays, and paid parental leave
+ Career growth opportunities in a mission-driven organization</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Tailor my resume to the job below. My resume is the .docx in this project's files (if you can't see it, ask me to attach it).\n\nRules:\n- Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.\n- Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.\n- Keep my section order and the same length, so it still fits the same number of pages.\n\nOutput:\n- Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.\n- Also give me the edited .docx.\n- Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.\n- Then list the job's key requirements I meet, and any I'm missing.\n\nJob: Data Analyst - Healthcare Encounters\nCompany: SafeRide Health\nLocation: United States\nLink: https://www.linkedin.com/jobs/view/4476833850/\n\nJob description:\nSafeRide Health is a technology and services company committed to eliminating transportation barriers to healthcare. By combining our proprietary tech platform with a nationwide network of vetted transportation providers, we empower payers and health systems to deliver smarter, more reliable non-emergency medical transportation.\nOur platform supports the nation\u2019s largest Medicare Advantage, Medicaid, and provider programs - improving health outcomes and patient experiences at scale.\nTo support this mission, we are seeking a Data Analyst to help ensure accurate, timely encounter data and actionable insights for our clients.\n About The Role\n SafeRide Health is seeking a Data Analyst with a high degree of ownership, customer focus, and follow-through to own encounter operations and stakeholder management for a portfolio of Medicaid and Medicare Advantage clients.\nThis role sits at the intersection of data, healthcare operations, and client service - working with clients and internal teams to turn complex requirements and encounter data into clear action.\nThe work helps clients receive accurate, timely encounter submissions, identify operational issues, and improve the reliability of healthcare data that supports their programs.\nYou\u2019ll manage the end-to-end encounter workflow for approximately 6\u20138 clients, gather requirements, and serve as the bridge between clients, business teams, and engineers to ensure effective collaboration and delivery.\nYour work will directly impact the accuracy, reliability, and timeliness of encounter reporting for our Medicaid and Medicare Advantage clients. By identifying the root causes of data issues, driving sustainable improvements, and ensuring successful encounter submissions, you'll help strengthen client confidence, support regulatory compliance, and build scalable processes as SafeRide Health grows.\n What Success Looks Like\n   Own end-to-end encounter-management performance for approximately 6\u20138 clients, driving toward 100% encounter acceptance and accuracy rates while meeting agreed client submission and response-management SLAs\n Ensure accurate, timely generation and submission of 837 healthcare encounter files to client destinations (typically SFTP), tracking response files and identifying submission issues\n Build and maintain reporting architecture that accurately tracks encounter performance and SLA metrics, translating encounter data into clear, actionable business decisions for leadership, while building and curating at least 5 certified data products (e.g., datasets, dashboards, context libraries) within the first quarter\n Analyze encounter rejections to identify upstream operational breaks and root causes, partnering with engineering and internal teams to implement system fixes that reduce recurring rejections and improve encounter acceptance and accuracy rates\n  Required Qualifications\n   Excellent communication skills and strong stakeholder and client-management skills across technical and nontechnical audiences\n Proven experience writing complex SQL queries to analyze business and data operations, identify operational blockers, investigate root causes, uncover data-quality issues or process leakage, etc.\n Demonstrated data-analysis skills using Excel, Tableau, QuickSight, or comparable tools to identify trends, measure performance, and inform business decisions\n Deep project management capability with a history of owning multi-step operational workflows, investigating root causes, and driving cross-functional teams (including engineers) through resolution\n Structured problem-solving and process-management experience\n  Preferred Qualifications\n   Domain expertise in healthcare logistics, Medicaid/Medicare Advantage, EDI (specifically 837 encounter files, response files, and rejection management), or related health-plan operations\n Formal certification in structured problem-solving (Six Sigma, Scrum, Kanban)\n  Benefits\n   Competitive salary and annual bonus opportunities\n Remote with flexible hours\n Comprehensive health, dental, and vision insurance\n 401(k) with company match\n Generous PTO, 10 paid company holidays, and paid parental leave\n Career growth opportunities in a mission-driven organization", "quick": "https://claude.ai/new?q=Tailor%20my%20resume%20to%20the%20job%20below.%20My%20resume%20is%20the%20.docx%20in%20this%20project%27s%20files%20%28if%20you%20can%27t%20see%20it%2C%20ask%20me%20to%20attach%20it%29.%0A%0ARules%3A%0A-%20Only%20reword%2C%20reorder%20and%20re-emphasize%20what%20is%20already%20in%20my%20resume.%20Do%20not%20add%20any%20skill%2C%20tool%2C%20employer%2C%20metric%2C%20date%20or%20responsibility%20I%20don%27t%20already%20list.%20Keep%20every%20number%20exactly%20as%20written.%0A-%20Use%20the%20posting%27s%20wording%20where%20it%20truthfully%20describes%20the%20same%20work%2C%20and%20put%20the%20most%20relevant%20bullets%20and%20skills%20first.%0A-%20Keep%20my%20section%20order%20and%20the%20same%20length%2C%20so%20it%20still%20fits%20the%20same%20number%20of%20pages.%0A%0AOutput%3A%0A-%20Create%20the%20tailored%20resume%20as%20a%20PDF%20file%20I%20can%20download%2C%20with%20exactly%20the%20same%20formatting%20as%20my%20uploaded%20resume%3A%20same%20fonts%2C%20sizes%2C%20bold%20and%20italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20alignment%2C%20and%20section%20headings.%20Do%20this%20by%20editing%20a%20copy%20of%20my%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29%2C%20then%20convert%20that%20.docx%20to%20PDF.%20Don%27t%20rebuild%20the%20layout%20from%20scratch.%0A-%20Also%20give%20me%20the%20edited%20.docx.%0A-%20Check%20the%20PDF%20before%20sharing%20it%3A%20same%20page%20count%20as%20the%20original%2C%20nothing%20cut%20off%20or%20overlapping.%0A-%20Then%20list%20the%20job%27s%20key%20requirements%20I%20meet%2C%20and%20any%20I%27m%20missing.%0A%0AJob%3A%20Data%20Analyst%20-%20Healthcare%20Encounters%0ACompany%3A%20SafeRide%20Health%0ALocation%3A%20United%20States%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4476833850/%0A%0AJob%20description%3A%0ASafeRide%20Health%20is%20a%20technology%20and%20services%20company%20committed%20to%20eliminating%20transportation%20barriers%20to%20healthcare.%20By%20combining%20our%20proprietary%20tech%20platform%20with%20a%20nationwide%20network%20of%20vetted%20transportation%20providers%2C%20we%20empower%20payers%20and%20health%20systems%20to%20deliver%20smarter%2C%20more%20reliable%20non-emergency%20medical%20transportation.%0AOur%20platform%20supports%20the%20nation%E2%80%99s%20largest%20Medicare%20Advantage%2C%20Medicaid%2C%20and%20provider%20programs%20-%20improving%20health%20outcomes%20and%20patient%20experiences%20at%20scale.%0ATo%20support%20this%20mission%2C%20we%20are%20seeking%20a%20Data%20Analyst%20to%20help%20ensure%20accurate%2C%20timely%20encounter%20data%20and%20actionable%20insights%20for%20our%20clients.%0A%20About%20The%20Role%0A%20SafeRide%20Health%20is%20seeking%20a%20Data%20Analyst%20with%20a%20high%20degree%20of%20ownership%2C%20customer%20focus%2C%20and%20follow-through%20to%20own%20encounter%20operations%20and%20stakeholder%20management%20for%20a%20portfolio%20of%20Medicaid%20and%20Medicare%20Advantage%20clients.%0AThis%20role%20sits%20at%20the%20intersection%20of%20data%2C%20healthcare%20operations%2C%20and%20client%20service%20-%20working%20with%20clients%20and%20internal%20teams%20to%20turn%20complex%20requirements%20and%20encounter%20data%20into%20clear%20action.%0AThe%20work%20helps%20clients%20receive%20accurate%2C%20timely%20encounter%20submissions%2C%20identify%20operational%20issues%2C%20and%20improve%20the%20reliability%20of%20healthcare%20data%20that%20supports%20their%20programs.%0AYou%E2%80%99ll%20manage%20the%20end-to-end%20encounter%20workflow%20for%20approximately%206%E2%80%938%20clients%2C%20gather%20requirements%2C%20and%20serve%20as%20the%20bridge%20between%20clients%2C%20business%20teams%2C%20and%20engineers%20to%20ensure%20effective%20collaboration%20and%20delivery.%0AYour%20work%20will%20directly%20impact%20the%20accuracy%2C%20reliability%2C%20and%20timeliness%20of%20encounter%20reporting%20for%20our%20Medicaid%20and%20Medicare%20Advantage%20clients.%20By%20identifying%20the%20root%20causes%20of%20data%20issues%2C%20driving%20sustainable%20improvements%2C%20and%20ensuring%20successful%20encounter%20submissions%2C%20you%27ll%20help%20strengthen%20client%20confidence%2C%20support%20regulatory%20compliance%2C%20and%20build%20scalable%20processes%20as%20SafeRide%20Health%20grows.%0A%20What%20Success%20Looks%20Like%0A%20%20%20Own%20end-to-end%20encounter-management%20performance%20for%20approximately%206%E2%80%938%20clients%2C%20driving%20toward%20100%25%20encounter%20acceptance%20and%20accuracy%20rates%20while%20meeting%20agreed%20client%20submission%20and%20response-management%20SLAs%0A%20Ensure%20accurate%2C%20timely%20generation%20and%20submission%20of%20837%20healthcare%20encounter%20files%20to%20client%20destinations%20%28typically%20SFTP%29%2C%20tracking%20response%20files%20and%20identifying%20submission%20issues%0A%20Build%20and%20maintain%20reporting%20architecture%20that%20accurately%20tracks%20encounter%20performance%20and%20SLA%20metrics%2C%20translating%20encounter%20data%20into%20clear%2C%20actionable%20business%20decisions%20for%20leadership%2C%20while%20building%20and%20curating%20at%20least%205%20certified%20data%20products%20%28e.g.%2C%20datasets%2C%20dashboards%2C%20context%20libraries%29%20within%20the%20first%20quarter%0A%20Analyze%20encounter%20rejections%20to%20identify%20upstream%20operational%20breaks%20and%20root%20causes%2C%20partnering%20with%20engineering%20and%20internal%20teams%20to%20implement%20system%20fixes%20that%20reduce%20recurring%20rejections%20and%20improve%20encounter%20acceptance%20and%20accuracy%20rates%0A%20%20Required%20Qualifications%0A%20%20%20Excellent%20communication%20skills%20and%20strong%20stakeholder%20and%20client-management%20skills%20across%20technical%20and%20nontechnical%20audiences%0A%20Proven%20experience%20writing%20complex%20SQL%20queries%20to%20analyze%20business%20and%20data%20operations%2C%20identify%20operational%20blockers%2C%20investigate%20root%20causes%2C%20uncover%20data-quality%20issues%20or%20process%20leakage%2C%20etc.%0A%20Demonstrated%20data-analysis%20skills%20using%20Excel%2C%20Tableau%2C%20QuickSight%2C%20or%20comparable%20tools%20to%20identify%20trends%2C%20measure%20performance%2C%20and%20inform%20business%20decisions%0A%20Deep%20project%20management%20capability%20with%20a%20history%20of%20owning%20multi-step%20operational%20workflows%2C%20investigating%20root%20causes%2C%20and%20driving%20cross-functional%20teams%20%28including%20engineers%29%20through%20resolution%0A%20Structured%20problem-solving%20and%20process-management%20experience%0A%20%20Preferred%20Qualifications%0A%20%20%20Domain%20expertise%20in%20healthcare%20logistics%2C%20Medicaid/Medicare%20Advantage%2C%20EDI%20%28specifically%20837%20encounter%20files%2C%20response%20files%2C%20and%20rejection%20management%29%2C%20or%20related%20health-plan%20operations%0A%20Formal%20certification%20in%20structured%20problem-solving%20%28Six%20Sigma%2C%20Scrum%2C%20Kanban%29%0A%20%20Benefits%0A%20%20%20Competitive%20salary%20and%20annual%20bonus%20opportunities%0A%20Remote%20with%20flexible%20hours%0A%20Comprehensive%20health%2C%20dental%2C%20and%20vision%20insurance%0A%20401%28k%29%20with%20company%20match%0A%20Generous%20PTO%2C%2010%20paid%20company%20holidays%2C%20and%20paid%20parental%20leave%0A%20Career%20growth%20opportunities%20in%20a%20mission-driven%20organization"};
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
