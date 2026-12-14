@@ -1,5 +1,21 @@
 [
 {
+"pid": "aae35031ca2f",
+"title": "IT Clinical Informaticist",
+"company": "SouthEast Alaska Regional Health Consortium (SEARHC)",
+"location": "Juneau, AK",
+"intern": false,
+"alerted_at": 1797289132.9170983
+},
+{
+"pid": "8010cbaef2fe",
+"title": "Nurse Informaticist Specialist UVACH",
+"company": "UVA Community Health",
+"location": "Manassas, VA",
+"intern": false,
+"alerted_at": 1797289132.9170983
+},
+{
 "pid": "d43d05c224a8",
 "title": "Statistical Analyst - Division of Biostatistics",
 "company": "University of Pennsylvania",
