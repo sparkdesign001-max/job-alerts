@@ -1,5 +1,21 @@
 [
 {
+"pid": "653e73143db9",
+"title": "Clinical Informatics Spec - NE",
+"company": "LifeBridge Health",
+"location": "Baltimore, MD",
+"intern": false,
+"alerted_at": 1797243399.6520317
+},
+{
+"pid": "40e79e265b36",
+"title": "Clinical Informatics Nurse - Quincy (5032)",
+"company": "SIU Medicine",
+"location": "Quincy, IL",
+"intern": false,
+"alerted_at": 1797243399.6520317
+},
+{
 "pid": "7e2f0fa7bf69",
 "title": "Decision Analytics Consultant - Real World Evidence",
 "company": "ZS",
