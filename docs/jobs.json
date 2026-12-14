@@ -1,5 +1,21 @@
 [
 {
+"pid": "9f3794472371",
+"title": "Imaging Informatics Analyst I",
+"company": "Cincinnati Children's",
+"location": "Cincinnati, OH",
+"intern": false,
+"alerted_at": 1797291553.2034893
+},
+{
+"pid": "435d9b6c8e97",
+"title": "Clinical Informatics Analyst",
+"company": "Doctors Hospital of Augusta",
+"location": "Augusta, GA",
+"intern": false,
+"alerted_at": 1797291553.2034893
+},
+{
 "pid": "51e4f4a77c70",
 "title": "Patient Access Center Data Analyst I - Kelsey Seybold Clinic - Remote",
 "company": "Optum",
