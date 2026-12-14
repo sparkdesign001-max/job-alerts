@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Clinical Data Management &amp; Analysis SME at Biorce</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Clinical Data Management &amp; Analysis SME</h1>
+<p class="meta">Biorce &middot; Austin, TX &middot; via LinkedIn &middot; alerted Dec 14, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" href="https://www.linkedin.com/jobs/view/4457242218/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+</div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">About the company    Biorce is a pioneering Healthtech company dedicated to revolutionizing drug development through the power of AI. We are passionate about accelerating medical advancements and improving patient outcomes. 
+  Our team comprises seasoned clinical research professionals, data scientists, and AI experts, working collaboratively to bridge the gap between cutting-edge technology and real-world clinical needs. 
+  With an unwavering commitment to revolutionize healthcare, we envision a world where all patients benefit from accelerated and cost-effective access to treatments. Biorce is poised to redefine the landscape of healthcare, shaping a future where innovation and accessibility converge for the betterment of humanity. 
+ About the role    Following our successful expansion into the U.S. and continued growth across Europe, we are seeking a Clinical Data Management and Data Standards SME to help drive our Data function from our Austin hub. This person will play a critical role in making sure every dataset Aika touches is mapped correctly to industry-standard formats, so outputs are trustworthy and submission-ready from day one. 
+  Who We&#x27;re Looking For: 
+  A true standards specialist - someone whose career has been built around SDTM/ADaM mapping, UMLS concepts and clinical data standards governance, not just someone who&#x27;s touched them occasionally. This person should be able to make Biorce&#x27;s data submission-ready by design, not by clean-up. 
+  Key Responsibilities: 
+  Own SDTM and ADaM mapping specifications for data flowing through Aika
+ Define and maintain clinical data standards governance across the data team
+ Review and validate that data structures are submission-ready and audit-defensible
+ Partner with Data Engineering and Architecture to embed standards into pipelines from by design across varying patient data sources (example different EDC platforms)
+ Stay current on CDISC updates and regulatory expectations (FDA/EMA)
+ Train and support other team members on standards application
+  Requirements 
+  ✅ Must-haves 
+  5+ years as a dedicated CDISC/SDTM/ADaM specialist (standards programming, mapping, or governance)
+ Deep, hands-on knowledge of SDTM and ADaM implementation guides
+ Experience ensuring submission-readiness for regulatory-facing clinical data
+ Excellent attention to detail and documentation discipline
+ Excellent written and verbal communication skills in English
+  ✨ Nice-to-Haves 
+  CDISC certification
+ Experience with USDM or protocol digitalisation standards
+ Exposure to AI/ML teams translating standards into automated pipelines
+  Why Join Us? 
+  A dynamic work environment with an international team, where collaboration and diversity thrive.
+ Work alongside top talent, united by a shared purpose and committed to making a real impact.
+ Get equipped with a MacBook to enhance your productivity and work experience.
+ Benefits package designed to support you and your family&#x27;s overall well-being.
+ Comprehensive medical, dental, and vision insurance options, effective from your start date or shortly thereafter depending on location.
+ Hybrid work model offering flexibility to balance your professional and personal life.
+ Company events to celebrate achievements and enjoy time together.
+ Our office is pet-friendly! You&#x27;ll likely be greeted by a few wagging tails upon arrival.
+  -- 
+   By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Tailor my resume to the job below. My resume is the .docx in this project's files (if you can't see it, ask me to attach it).\n\nRules:\n- Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.\n- Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.\n- Keep my section order and the same length, so it still fits the same number of pages.\n\nOutput:\n- Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.\n- Also give me the edited .docx.\n- Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.\n- Then list the job's key requirements I meet, and any I'm missing.\n\nJob: Clinical Data Management & Analysis SME\nCompany: Biorce\nLocation: Austin, TX\nLink: https://www.linkedin.com/jobs/view/4457242218/\n\nJob description:\nAbout the company    Biorce is a pioneering Healthtech company dedicated to revolutionizing drug development through the power of AI. We are passionate about accelerating medical advancements and improving patient outcomes. \n  Our team comprises seasoned clinical research professionals, data scientists, and AI experts, working collaboratively to bridge the gap between cutting-edge technology and real-world clinical needs. \n  With an unwavering commitment to revolutionize healthcare, we envision a world where all patients benefit from accelerated and cost-effective access to treatments. Biorce is poised to redefine the landscape of healthcare, shaping a future where innovation and accessibility converge for the betterment of humanity. \n About the role    Following our successful expansion into the U.S. and continued growth across Europe, we are seeking a Clinical Data Management and Data Standards SME to help drive our Data function from our Austin hub. This person will play a critical role in making sure every dataset Aika touches is mapped correctly to industry-standard formats, so outputs are trustworthy and submission-ready from day one. \n  Who We're Looking For: \n  A true standards specialist - someone whose career has been built around SDTM/ADaM mapping, UMLS concepts and clinical data standards governance, not just someone who's touched them occasionally. This person should be able to make Biorce's data submission-ready by design, not by clean-up. \n  Key Responsibilities: \n  Own SDTM and ADaM mapping specifications for data flowing through Aika\n Define and maintain clinical data standards governance across the data team\n Review and validate that data structures are submission-ready and audit-defensible\n Partner with Data Engineering and Architecture to embed standards into pipelines from by design across varying patient data sources (example different EDC platforms)\n Stay current on CDISC updates and regulatory expectations (FDA/EMA)\n Train and support other team members on standards application\n  Requirements \n  \u2705 Must-haves \n  5+ years as a dedicated CDISC/SDTM/ADaM specialist (standards programming, mapping, or governance)\n Deep, hands-on knowledge of SDTM and ADaM implementation guides\n Experience ensuring submission-readiness for regulatory-facing clinical data\n Excellent attention to detail and documentation discipline\n Excellent written and verbal communication skills in English\n  \u2728 Nice-to-Haves \n  CDISC certification\n Experience with USDM or protocol digitalisation standards\n Exposure to AI/ML teams translating standards into automated pipelines\n  Why Join Us? \n  A dynamic work environment with an international team, where collaboration and diversity thrive.\n Work alongside top talent, united by a shared purpose and committed to making a real impact.\n Get equipped with a MacBook to enhance your productivity and work experience.\n Benefits package designed to support you and your family's overall well-being.\n Comprehensive medical, dental, and vision insurance options, effective from your start date or shortly thereafter depending on location.\n Hybrid work model offering flexibility to balance your professional and personal life.\n Company events to celebrate achievements and enjoy time together.\n Our office is pet-friendly! You'll likely be greeted by a few wagging tails upon arrival.\n  -- \n   By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.", "quick": "https://claude.ai/new?q=Tailor%20my%20resume%20to%20the%20job%20below.%20My%20resume%20is%20the%20.docx%20in%20this%20project%27s%20files%20%28if%20you%20can%27t%20see%20it%2C%20ask%20me%20to%20attach%20it%29.%0A%0ARules%3A%0A-%20Only%20reword%2C%20reorder%20and%20re-emphasize%20what%20is%20already%20in%20my%20resume.%20Do%20not%20add%20any%20skill%2C%20tool%2C%20employer%2C%20metric%2C%20date%20or%20responsibility%20I%20don%27t%20already%20list.%20Keep%20every%20number%20exactly%20as%20written.%0A-%20Use%20the%20posting%27s%20wording%20where%20it%20truthfully%20describes%20the%20same%20work%2C%20and%20put%20the%20most%20relevant%20bullets%20and%20skills%20first.%0A-%20Keep%20my%20section%20order%20and%20the%20same%20length%2C%20so%20it%20still%20fits%20the%20same%20number%20of%20pages.%0A%0AOutput%3A%0A-%20Create%20the%20tailored%20resume%20as%20a%20PDF%20file%20I%20can%20download%2C%20with%20exactly%20the%20same%20formatting%20as%20my%20uploaded%20resume%3A%20same%20fonts%2C%20sizes%2C%20bold%20and%20italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20alignment%2C%20and%20section%20headings.%20Do%20this%20by%20editing%20a%20copy%20of%20my%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29%2C%20then%20convert%20that%20.docx%20to%20PDF.%20Don%27t%20rebuild%20the%20layout%20from%20scratch.%0A-%20Also%20give%20me%20the%20edited%20.docx.%0A-%20Check%20the%20PDF%20before%20sharing%20it%3A%20same%20page%20count%20as%20the%20original%2C%20nothing%20cut%20off%20or%20overlapping.%0A-%20Then%20list%20the%20job%27s%20key%20requirements%20I%20meet%2C%20and%20any%20I%27m%20missing.%0A%0AJob%3A%20Clinical%20Data%20Management%20%26%20Analysis%20SME%0ACompany%3A%20Biorce%0ALocation%3A%20Austin%2C%20TX%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4457242218/%0A%0AJob%20description%3A%0AAbout%20the%20company%20%20%20%20Biorce%20is%20a%20pioneering%20Healthtech%20company%20dedicated%20to%20revolutionizing%20drug%20development%20through%20the%20power%20of%20AI.%20We%20are%20passionate%20about%20accelerating%20medical%20advancements%20and%20improving%20patient%20outcomes.%20%0A%20%20Our%20team%20comprises%20seasoned%20clinical%20research%20professionals%2C%20data%20scientists%2C%20and%20AI%20experts%2C%20working%20collaboratively%20to%20bridge%20the%20gap%20between%20cutting-edge%20technology%20and%20real-world%20clinical%20needs.%20%0A%20%20With%20an%20unwavering%20commitment%20to%20revolutionize%20healthcare%2C%20we%20envision%20a%20world%20where%20all%20patients%20benefit%20from%20accelerated%20and%20cost-effective%20access%20to%20treatments.%20Biorce%20is%20poised%20to%20redefine%20the%20landscape%20of%20healthcare%2C%20shaping%20a%20future%20where%20innovation%20and%20accessibility%20converge%20for%20the%20betterment%20of%20humanity.%20%0A%20About%20the%20role%20%20%20%20Following%20our%20successful%20expansion%20into%20the%20U.S.%20and%20continued%20growth%20across%20Europe%2C%20we%20are%20seeking%20a%20Clinical%20Data%20Management%20and%20Data%20Standards%20SME%20to%20help%20drive%20our%20Data%20function%20from%20our%20Austin%20hub.%20This%20person%20will%20play%20a%20critical%20role%20in%20making%20sure%20every%20dataset%20Aika%20touches%20is%20mapped%20correctly%20to%20industry-standard%20formats%2C%20so%20outputs%20are%20trustworthy%20and%20submission-ready%20from%20day%20one.%20%0A%20%20Who%20We%27re%20Looking%20For%3A%20%0A%20%20A%20true%20standards%20specialist%20-%20someone%20whose%20career%20has%20been%20built%20around%20SDTM/ADaM%20mapping%2C%20UMLS%20concepts%20and%20clinical%20data%20standards%20governance%2C%20not%20just%20someone%20who%27s%20touched%20them%20occasionally.%20This%20person%20should%20be%20able%20to%20make%20Biorce%27s%20data%20submission-ready%20by%20design%2C%20not%20by%20clean-up.%20%0A%20%20Key%20Responsibilities%3A%20%0A%20%20Own%20SDTM%20and%20ADaM%20mapping%20specifications%20for%20data%20flowing%20through%20Aika%0A%20Define%20and%20maintain%20clinical%20data%20standards%20governance%20across%20the%20data%20team%0A%20Review%20and%20validate%20that%20data%20structures%20are%20submission-ready%20and%20audit-defensible%0A%20Partner%20with%20Data%20Engineering%20and%20Architecture%20to%20embed%20standards%20into%20pipelines%20from%20by%20design%20across%20varying%20patient%20data%20sources%20%28example%20different%20EDC%20platforms%29%0A%20Stay%20current%20on%20CDISC%20updates%20and%20regulatory%20expectations%20%28FDA/EMA%29%0A%20Train%20and%20support%20other%20team%20members%20on%20standards%20application%0A%20%20Requirements%20%0A%20%20%E2%9C%85%20Must-haves%20%0A%20%205%2B%20years%20as%20a%20dedicated%20CDISC/SDTM/ADaM%20specialist%20%28standards%20programming%2C%20mapping%2C%20or%20governance%29%0A%20Deep%2C%20hands-on%20knowledge%20of%20SDTM%20and%20ADaM%20implementation%20guides%0A%20Experience%20ensuring%20submission-readiness%20for%20regulatory-facing%20clinical%20data%0A%20Excellent%20attention%20to%20detail%20and%20documentation%20discipline%0A%20Excellent%20written%20and%20verbal%20communication%20skills%20in%20English%0A%20%20%E2%9C%A8%20Nice-to-Haves%20%0A%20%20CDISC%20certification%0A%20Experience%20with%20USDM%20or%20protocol%20digitalisation%20standards%0A%20Exposure%20to%20AI/ML%20teams%20translating%20standards%20into%20automated%20pipelines%0A%20%20Why%20Join%20Us%3F%20%0A%20%20A%20dynamic%20work%20environment%20with%20an%20international%20team%2C%20where%20collaboration%20and%20diversity%20thrive.%0A%20Work%20alongside%20top%20talent%2C%20united%20by%20a%20shared%20purpose%20and%20committed%20to%20making%20a%20real%20impact.%0A%20Get%20equipped%20with%20a%20MacBook%20to%20enhance%20your%20productivity%20and%20work%20experience.%0A%20Benefits%20package%20designed%20to%20support%20you%20and%20your%20family%27s%20overall%20well-being.%0A%20Comprehensive%20medical%2C%20dental%2C%20and%20vision%20insurance%20options%2C%20effective%20from%20your%20start%20date%20or%20shortly%20thereafter%20depending%20on%20location.%0A%20Hybrid%20work%20model%20offering%20flexibility%20to%20balance%20your%20professional%20and%20personal%20life.%0A%20Company%20events%20to%20celebrate%20achievements%20and%20enjoy%20time%20together.%0A%20Our%20office%20is%20pet-friendly%21%20You%27ll%20likely%20be%20greeted%20by%20a%20few%20wagging%20tails%20upon%20arrival.%0A%20%20--%20%0A%20%20%20By%20submitting%20this%20application%2C%20I%20agree%20that%20my%20personal%20data%20will%20be%20collected%2C%20processed%2C%20and%20retained%20by%20the%20company%20solely%20for%20the%20purposes%20of%20managing%20and%20assessing%20my%20candidacy."};
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
