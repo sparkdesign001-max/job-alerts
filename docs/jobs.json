@@ -1,5 +1,21 @@
 [
 {
+"pid": "e0a9b031cde7",
+"title": "Data Analyst",
+"company": "Trinity Health",
+"location": "Maywood, IL",
+"intern": false,
+"alerted_at": 1797374030.178915
+},
+{
+"pid": "e9ef124bc193",
+"title": "RWD Data Extract Analyst",
+"company": "Norstella",
+"location": "United States",
+"intern": false,
+"alerted_at": 1797374030.178915
+},
+{
 "pid": "9d03193e647e",
 "title": "Research Specialist in Healthcare Data Science and AI",
 "company": "Brigham and Women's Hospital",
