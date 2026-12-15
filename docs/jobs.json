@@ -1,5 +1,21 @@
 [
 {
+"pid": "168a20339282",
+"title": "Clinical Research Data Specialist I",
+"company": "Engineering Management Student Association (EMSA)",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1797309632.3002703
+},
+{
+"pid": "4c9b4053ef70",
+"title": "Public Health and Clinical Data Science, Modeling, and Decision Analysis \u2013 Assistant, Associate, or Full Specialist",
+"company": "University of California, San Francisco",
+"location": "San Francisco, CA",
+"intern": false,
+"alerted_at": 1797309632.3002703
+},
+{
 "pid": "3775aa9b5db9",
 "title": "Data Analyst II - Cardiovascular Service Line",
 "company": "Mount Sinai Health System",
