@@ -94,6 +94,10 @@ h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);mar
 .setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
 a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
 table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
 td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
 """
 
@@ -120,6 +124,17 @@ function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
   document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
   show();
 })();
+"""
+
+
+APPLIED_JS = r"""
+const AKEY = 'appliedJobs';
+function getApplied() { try { return JSON.parse(localStorage.getItem(AKEY)) || {}; } catch (e) { return {}; } }
+function setApplied(pid, on) {
+  const a = getApplied(); if (on) a[pid] = Date.now(); else delete a[pid];
+  localStorage.setItem(AKEY, JSON.stringify(a));
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
 """
 
 
@@ -153,9 +168,12 @@ def job_page(job):
 <p class="meta">{esc(job['company'])} &middot; {esc(job['location'])} &middot; via {esc(source_label(job))} &middot; alerted {posted}</p>
 <div class="btns">
 <button class="btn primary" id="tailor">Tailor resume in Claude</button>
-<a class="btn secondary" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(source_label(job))}</a>
+<a class="btn secondary" id="apply" href="{esc(job['url'])}" target="_blank" rel="noopener">Apply on {esc(source_label(job))}</a>
 <button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
 </div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
 <p class="hint" id="hint"></p>
 <div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
 <div class="card" style="max-width:520px;width:100%">
@@ -176,8 +194,20 @@ __SET__
 </div>
 <script>
 const D = {data};
+const PID = {json.dumps(page_id(job))};
 const DEFAULT_PROJECT = {default_project};
 __SETJS__
+__APPLIEDJS__
+function showApplied() {{
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '\u2713 Applied on ' + appliedDate(ts) + ' (saved in this browser)';
+}}
+document.getElementById('apply').addEventListener('click', () => {{ if (!getApplied()[PID]) setApplied(PID, true); showApplied(); }});
+document.getElementById('markapplied').onclick = () => {{ setApplied(PID, true); showApplied(); }};
+document.getElementById('undoapplied').onclick = () => {{ setApplied(PID, false); showApplied(); }};
+showApplied();
 const hint = document.getElementById('hint');
 async function copy() {{
   try {{ await navigator.clipboard.writeText(D.prompt); return true; }} catch (e) {{ return false; }}
@@ -209,7 +239,7 @@ document.getElementById('copy').onclick = async () => {{
   hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
 }};
 </script>
-</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS)
+</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS).replace("__APPLIEDJS__", APPLIED_JS)
 
 
 def index_page(entries):
@@ -217,16 +247,35 @@ def index_page(entries):
     for e in entries:
         when = time.strftime("%b %d, %H:%M UTC", time.gmtime(e["alerted_at"]))
         tag = ' <span class="tag">Internship</span>' if e.get("intern") else ""
-        rows.append(f'<tr><td><a href="j/{e["pid"]}.html">{esc(e["title"])}</a>{tag}<br>'
+        rows.append(f'<tr data-pid="{e["pid"]}"><td><a href="j/{e["pid"]}.html">{esc(e["title"])}</a>{tag}<br>'
                     f'<span class="small">{esc(e["company"])} &middot; {esc(e["location"])}</span></td>'
                     f'<td class="small" style="white-space:nowrap">{when}</td></tr>')
     body = "".join(rows) or '<tr><td class="small">No jobs yet.</td></tr>'
     return head("Recent job matches") + f"""
 <div class="card"><h1>Recent job matches</h1>
 <p class="meta">Newest first, last {KEEP_DAYS} days. Open a job to tailor her resume or apply.</p>
+<p class="small" id="appliedsum" style="display:none;margin:-8px 0 12px"><span id="appliedcount"></span> &middot;
+<label><input type="checkbox" id="hideapplied"> Hide applied jobs</label></p>
 <table>{body}</table>__SET__</div>
-<script>const DEFAULT_PROJECT = {json.dumps(C.CLAUDE_PROJECT_URL.strip())};__SETJS__</script>
-</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS)
+<script>const DEFAULT_PROJECT = {json.dumps(C.CLAUDE_PROJECT_URL.strip())};__SETJS__
+__APPLIEDJS__
+(function () {{
+  const a = getApplied(), rows = document.querySelectorAll('tr[data-pid]'), hide = document.getElementById('hideapplied');
+  let n = 0;
+  rows.forEach(r => {{
+    const ts = a[r.dataset.pid]; if (!ts) return; n++;
+    r.classList.add('isapplied');
+    const t = document.createElement('span'); t.className = 'tag applied';
+    t.textContent = 'Applied ' + appliedDate(ts); r.querySelector('a').after(t);
+  }});
+  if (n) {{ document.getElementById('appliedsum').style.display = 'block';
+    document.getElementById('appliedcount').textContent = n + ' applied (saved in this browser)'; }}
+  hide.checked = localStorage.getItem('hideApplied') === '1';
+  const apply = () => {{ localStorage.setItem('hideApplied', hide.checked ? '1' : '0');
+    rows.forEach(r => {{ if (r.classList.contains('isapplied')) r.style.display = hide.checked ? 'none' : ''; }}); }};
+  hide.onchange = apply; apply();
+}})();</script>
+</main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS).replace("__APPLIEDJS__", APPLIED_JS)
 
 
 JOB_FIELDS = ("id", "source", "title", "company", "location", "url", "desc", "intern", "alerted_at")
