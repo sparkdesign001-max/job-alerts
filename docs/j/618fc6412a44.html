@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op at Merck</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op<span class="tag">Internship</span></h1>
+<p class="meta">Merck &middot; Rahway, NJ &middot; via LinkedIn &middot; alerted Dec 16, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4503033207/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Description
+ The Future Talent Program features a cooperative education (Co-Op) position that lasts up to 6 months and will include one or more projects. These opportunities in our Research Labs can provide you with great development and a chance to see if we are the right company for your long-term goals.
+The co-op position is tailored to support our Company’s oncology product portfolio in lung cancer. The intern will gain experience with designing and executing real world studies, conducting literature reviews, and getting introduced to health economic modeling, and reimbursement/health technology assessment requirements. Those seeking a career in outcomes research, epidemiology, health economics, and health policy are strongly encouraged to apply.
+ Required Education And Experience
+   Candidates must be currently pursuing a PhD in outcomes research, epidemiology, health economics, pharmacy, medicine, health policy, public health, or a related field.
+ Candidates must have completed at least one year of doctoral study by January 2027.
+ Candidates must be available to work full-time for 4-6 months during calendar year 2027; start dates are flexible and can be negotiated.
+ Candidates must have quantitative research and analytical experience, including knowledge of statistical methods.
+  Preferred Experience And Skills
+   Understanding value, access, affordability, and reimbursement considerations within US and global healthcare systems.
+ Experience and/or interest in health economics and outcomes research (HEOR).
+ Scientific writing experience, including manuscript, abstract, or research report development.
+ Research experience and/or interest in oncology.
+ Experience working with real-world data, observational research, or epidemiologic study methods is desirable.
+ Experience using or evaluating AI-enabled tools to support evidence generation activities, such as literature reviews, evidence synthesis, study design, protocol development, and scientific communications.
+  Please note that this position may be closed before the posted end date or may remain open longer, at the discretion of the company.
+  Salary Range
+ The salary range for this role is $39,908 - $111,111 USD.
+FTP2027
+RL2027
+ Required Skills
+ Academic Writing, Clinical Research, Data Science, Data Visualization, Detail-Oriented, Epidemiological Research, Epidemiologic Methods, Health Care, Health Economic Modeling, Health Economics, Health Policies, Health Technology Assessment (HTA), Oncology, Outcomes Research, Project Management, Public Health, Quantitative Research, Research Reporting
+ Preferred Skills
+ Current Employees apply HERE
+Current Contingent Workers apply HERE
+ US And Puerto Rico Residents Only
+ Our company is committed to inclusion, ensuring that candidates can engage in a hiring process that exhibits their true capabilities. Please click here if you need an accommodation during the application or hiring process.
+ Requirements
+ As an Equal Employment Opportunity Employer, we provide equal opportunities to all employees and applicants for employment and prohibit discrimination on the basis of race, color, age, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability status, or other applicable legally protected characteristics. As a federal contractor, we comply with all affirmative action requirements for protected veterans and individuals with disabilities. For more information about personal rights under the U.S. Equal Opportunity Employment laws, visit:
+EEOC Know Your Rights
+EEOC GINA Supplement 
+We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds. The fastest way to breakthrough innovation is when people with diverse ideas, broad experiences, backgrounds, and skills come together in an inclusive environment. We encourage our colleagues to respectfully challenge one another’s thinking and approach problems collectively.
+Learn more about your rights, including under California, Colorado and other US State Acts
+ San Francisco Residents Only:  We will consider qualified applicants with arrest and conviction records for employment in compliance with the San Francisco Fair Chance Ordinance
+ Los Angeles Residents Only:  We will consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance
+ Search Firm Representatives Please Read Carefully 
+ Merck &amp; Co., Inc., Rahway, NJ, USA, also known as Merck Sharp &amp; Dohme LLC, Rahway, NJ, USA, does not accept unsolicited assistance from search firms for employment opportunities. All CVs / resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company. No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. Where agency agreements are in place, introductions are position specific. Please, no phone calls or emails.
+ Employee Status
+ Intern/Co-op (Fixed Term)
+ Relocation:
+ No relocation
+ VISA Sponsorship
+ No
+ Travel Requirements
+ No Travel Required
+ Flexible Work Arrangements
+ Hybrid
+ Shift
+ Not Indicated
+ Valid Driving License
+ No
+ Hazardous Material(s)
+ n/a
+ Job Posting End Date
+ 01/29/2027
+  A job posting is effective until 11:59:59PM on the day BEFORE the listed job posting end date. Please ensure you apply to a job posting no later than the day BEFORE the job posting end date. 
+  Requisition ID: R426937</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: 2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op\nCompany: Merck\nLocation: Rahway, NJ\nLink: https://www.linkedin.com/jobs/view/4503033207/\n\nJob description:\nJob Description\n The Future Talent Program features a cooperative education (Co-Op) position that lasts up to 6 months and will include one or more projects. These opportunities in our Research Labs can provide you with great development and a chance to see if we are the right company for your long-term goals.\nThe co-op position is tailored to support our Company\u2019s oncology product portfolio in lung cancer. The intern will gain experience with designing and executing real world studies, conducting literature reviews, and getting introduced to health economic modeling, and reimbursement/health technology assessment requirements. Those seeking a career in outcomes research, epidemiology, health economics, and health policy are strongly encouraged to apply.\n Required Education And Experience\n   Candidates must be currently pursuing a PhD in outcomes research, epidemiology, health economics, pharmacy, medicine, health policy, public health, or a related field.\n Candidates must have completed at least one year of doctoral study by January 2027.\n Candidates must be available to work full-time for 4-6 months during calendar year 2027; start dates are flexible and can be negotiated.\n Candidates must have quantitative research and analytical experience, including knowledge of statistical methods.\n  Preferred Experience And Skills\n   Understanding value, access, affordability, and reimbursement considerations within US and global healthcare systems.\n Experience and/or interest in health economics and outcomes research (HEOR).\n Scientific writing experience, including manuscript, abstract, or research report development.\n Research experience and/or interest in oncology.\n Experience working with real-world data, observational research, or epidemiologic study methods is desirable.\n Experience using or evaluating AI-enabled tools to support evidence generation activities, such as literature reviews, evidence synthesis, study design, protocol development, and scientific communications.\n  Please note that this position may be closed before the posted end date or may remain open longer, at the discretion of the company.\n  Salary Range\n The salary range for this role is $39,908 - $111,111 USD.\nFTP2027\nRL2027\n Required Skills\n Academic Writing, Clinical Research, Data Science, Data Visualization, Detail-Oriented, Epidemiological Research, Epidemiologic Methods, Health Care, Health Economic Modeling, Health Economics, Health Policies, Health Technology Assessment (HTA), Oncology, Outcomes Research, Project Management, Public Health, Quantitative Research, Research Reporting\n Preferred Skills\n Current Employees apply HERE\nCurrent Contingent Workers apply HERE\n US And Puerto Rico Residents Only\n Our company is committed to inclusion, ensuring that candidates can engage in a hiring process that exhibits their true capabilities. Please click here if you need an accommodation during the application or hiring process.\n Requirements\n As an Equal Employment Opportunity Employer, we provide equal opportunities to all employees and applicants for employment and prohibit discrimination on the basis of race, color, age, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability status, or other applicable legally protected characteristics. As a federal contractor, we comply with all affirmative action requirements for protected veterans and individuals with disabilities. For more information about personal rights under the U.S. Equal Opportunity Employment laws, visit:\nEEOC Know Your Rights\nEEOC GINA Supplement \nWe are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds. The fastest way to breakthrough innovation is when people with diverse ideas, broad experiences, backgrounds, and skills come together in an inclusive environment. We encourage our colleagues to respectfully challenge one another\u2019s thinking and approach problems collectively.\nLearn more about your rights, including under California, Colorado and other US State Acts\n San Francisco Residents Only:  We will consider qualified applicants with arrest and conviction records for employment in compliance with the San Francisco Fair Chance Ordinance\n Los Angeles Residents Only:  We will consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the City of Los Angeles\u2019 Fair Chance Initiative for Hiring Ordinance\n Search Firm Representatives Please Read Carefully \n Merck & Co., Inc., Rahway, NJ, USA, also known as Merck Sharp & Dohme LLC, Rahway, NJ, USA, does not accept unsolicited assistance from search firms for employment opportunities. All CVs / resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company. No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. Where agency agreements are in place, introductions are position specific. Please, no phone calls or emails.\n Employee Status\n Intern/Co-op (Fixed Term)\n Relocation:\n No relocation\n VISA Sponsorship\n No\n Travel Requirements\n No Travel Required\n Flexible Work Arrangements\n Hybrid\n Shift\n Not Indicated\n Valid Driving License\n No\n Hazardous Material(s)\n n/a\n Job Posting End Date\n 01/29/2027\n  A job posting is effective until 11:59:59PM on the day BEFORE the listed job posting end date. Please ensure you apply to a job posting no later than the day BEFORE the job posting end date. \n  Requisition ID: R426937", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%202027%20Future%20Talent%20Program%20-%20Value%20and%20Implementation%20Outcomes%20Research%20Oncology%20-%20Co-op%0ACompany%3A%20Merck%0ALocation%3A%20Rahway%2C%20NJ%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4503033207/%0A%0AJob%20description%3A%0AJob%20Description%0A%20The%20Future%20Talent%20Program%20features%20a%20cooperative%20education%20%28Co-Op%29%20position%20that%20lasts%20up%20to%206%20months%20and%20will%20include%20one%20or%20more%20projects.%20These%20opportunities%20in%20our%20Research%20Labs%20can%20provide%20you%20with%20great%20development%20and%20a%20chance%20to%20see%20if%20we%20are%20the%20right%20company%20for%20your%20long-term%20goals.%0AThe%20co-op%20position%20is%20tailored%20to%20support%20our%20Company%E2%80%99s%20oncology%20product%20portfolio%20in%20lung%20cancer.%20The%20intern%20will%20gain%20experience%20with%20designing%20and%20executing%20real%20world%20studies%2C%20conducting%20literature%20reviews%2C%20and%20getting%20introduced%20to%20health%20economic%20modeling%2C%20and%20reimbursement/health%20technology%20assessment%20requirements.%20Those%20seeking%20a%20career%20in%20outcomes%20research%2C%20epidemiology%2C%20health%20economics%2C%20and%20health%20policy%20are%20strongly%20encouraged%20to%20apply.%0A%20Required%20Education%20And%20Experience%0A%20%20%20Candidates%20must%20be%20currently%20pursuing%20a%20PhD%20in%20outcomes%20research%2C%20epidemiology%2C%20health%20economics%2C%20pharmacy%2C%20medicine%2C%20health%20policy%2C%20public%20health%2C%20or%20a%20related%20field.%0A%20Candidates%20must%20have%20completed%20at%20least%20one%20year%20of%20doctoral%20study%20by%20January%202027.%0A%20Candidates%20must%20be%20available%20to%20work%20full-time%20for%204-6%20months%20during%20calendar%20year%202027%3B%20start%20dates%20are%20flexible%20and%20can%20be%20negotiated.%0A%20Candidates%20must%20have%20quantitative%20research%20and%20analytical%20experience%2C%20including%20knowledge%20of%20statistical%20methods.%0A%20%20Preferred%20Experience%20And%20Skills%0A%20%20%20Understanding%20value%2C%20access%2C%20affordability%2C%20and%20reimbursement%20considerations%20within%20US%20and%20global%20healthcare%20systems.%0A%20Experience%20and/or%20interest%20in%20health%20economics%20and%20outcomes%20research%20%28HEOR%29.%0A%20Scientific%20writing%20experience%2C%20including%20manuscript%2C%20abstract%2C%20or%20research%20report%20development.%0A%20Research%20experience%20and/or%20interest%20in%20oncology.%0A%20Experience%20working%20with%20real-world%20data%2C%20observational%20research%2C%20or%20epidemiologic%20study%20methods%20is%20desirable.%0A%20Experience%20using%20or%20evaluating%20AI-enabled%20tools%20to%20support%20evidence%20generation%20activities%2C%20such%20as%20literature%20reviews%2C%20evidence%20synthesis%2C%20study%20design%2C%20protocol%20development%2C%20and%20scientific%20communications.%0A%20%20Please%20note%20that%20this%20position%20may%20be%20closed%20before%20the%20posted%20end%20date%20or%20may%20remain%20open%20longer%2C%20at%20the%20discretion%20of%20the%20company.%0A%20%20Salary%20Range%0A%20The%20salary%20range%20for%20this%20role%20is%20%2439%2C908%20-%20%24111%2C111%20USD.%0AFTP2027%0ARL2027%0A%20Required%20Skills%0A%20Academic%20Writing%2C%20Clinical%20Research%2C%20Data%20Science%2C%20Data%20Visualization%2C%20Detail-Oriented%2C%20Epidemiological%20Research%2C%20Epidemiologic%20Methods%2C%20Health%20Care%2C%20Health%20Economic%20Modeling%2C%20Health%20Economics%2C%20Health%20Policies%2C%20Health%20Technology%20Assessment%20%28HTA%29%2C%20Oncology%2C%20Outcomes%20Research%2C%20Project%20Management%2C%20Public%20Health%2C%20Quantitative%20Research%2C%20Research%20Reporting%0A%20Preferred%20Skills%0A%20Current%20Employees%20apply%20HERE%0ACurrent%20Contingent%20Workers%20apply%20HERE%0A%20US%20And%20Puerto%20Rico%20Residents%20Only%0A%20Our%20company%20is%20committed%20to%20inclusion%2C%20ensuring%20that%20candidates%20can%20engage%20in%20a%20hiring%20process%20that%20exhibits%20their%20true%20capabilities.%20Please%20click%20here%20if%20you%20need%20an%20accommodation%20during%20the%20application%20or%20hiring%20process.%0A%20Requirements%0A%20As%20an%20Equal%20Employment%20Opportunity%20Employer%2C%20we%20provide%20equal%20opportunities%20to%20all%20employees%20and%20applicants%20for%20employment%20and%20prohibit%20discrimination%20on%20the%20basis%20of%20race%2C%20color%2C%20age%2C%20religion%2C%20sex%2C%20sexual%20orientation%2C%20gender%20identity%2C%20national%20origin%2C%20protected%20veteran%20status%2C%20disability%20status%2C%20or%20other%20applicable%20legally%20protected%20characteristics.%20As%20a%20federal%20contractor%2C%20we%20comply%20with%20all%20affirmative%20action%20requirements%20for%20protected%20veterans%20and%20individuals%20with%20disabilities.%20For%20more%20information%20about%20personal%20rights%20under%20the%20U.S.%20Equal%20Opportunity%20Employment%20laws%2C%20visit%3A%0AEEOC%20Know%20Your%20Rights%0AEEOC%20GINA%20Supplement%20%0AWe%20are%20proud%20to%20be%20a%20company%20that%20embraces%20the%20value%20of%20bringing%20together%2C%20talented%2C%20and%20committed%20people%20with%20diverse%20experiences%2C%20perspectives%2C%20skills%20and%20backgrounds.%20The%20fastest%20way%20to%20breakthrough%20innovation%20is%20when%20people%20with%20diverse%20ideas%2C%20broad%20experiences%2C%20backgrounds%2C%20and%20skills%20come%20together%20in%20an%20inclusive%20environment.%20We%20encourage%20our%20colleagues%20to%20respectfully%20challenge%20one%20another%E2%80%99s%20thinking%20and%20approach%20problems%20collectively.%0ALearn%20more%20about%20your%20rights%2C%20including%20under%20California%2C%20Colorado%20and%20other%20US%20State%20Acts%0A%20San%20Francisco%20Residents%20Only%3A%20%20We%20will%20consider%20qualified%20applicants%20with%20arrest%20and%20conviction%20records%20for%20employment%20in%20compliance%20with%20the%20San%20Francisco%20Fair%20Chance%20Ordinance%0A%20Los%20Angeles%20Residents%20Only%3A%20%20We%20will%20consider%20for%20employment%20all%20qualified%20applicants%2C%20including%20those%20with%20criminal%20histories%2C%20in%20a%20manner%20consistent%20with%20the%20requirements%20of%20applicable%20state%20and%20local%20laws%2C%20including%20the%20City%20of%20Los%20Angeles%E2%80%99%20Fair%20Chance%20Initiative%20for%20Hiring%20Ordinance%0A%20Search%20Firm%20Representatives%20Please%20Read%20Carefully%20%0A%20Merck%20%26%20Co.%2C%20Inc.%2C%20Rahway%2C%20NJ%2C%20USA%2C%20also%20known%20as%20Merck%20Sharp%20%26%20Dohme%20LLC%2C%20Rahway%2C%20NJ%2C%20USA%2C%20does%20not%20accept%20unsolicited%20assistance%20from%20search%20firms%20for%20employment%20opportunities.%20All%20CVs%20/%20resumes%20submitted%20by%20search%20firms%20to%20any%20employee%20at%20our%20company%20without%20a%20valid%20written%20search%20agreement%20in%20place%20for%20this%20position%20will%20be%20deemed%20the%20sole%20property%20of%20our%20company.%20No%20fee%20will%20be%20paid%20in%20the%20event%20a%20candidate%20is%20hired%20by%20our%20company%20as%20a%20result%20of%20an%20agency%20referral%20where%20no%20pre-existing%20agreement%20is%20in%20place.%20Where%20agency%20agreements%20are%20in%20place%2C%20introductions%20are%20position%20specific.%20Please%2C%20no%20phone%20calls%20or%20emails.%0A%20Employee%20Status%0A%20Intern/Co-op%20%28Fixed%20Term%29%0A%20Relocation%3A%0A%20No%20relocation%0A%20VISA%20Sponsorship%0A%20No%0A%20Travel%20Requirements%0A%20No%20Travel%20Required%0A%20Flexible%20Work%20Arrangements%0A%20Hybrid%0A%20Shift%0A%20Not%20Indicated%0A%20Valid%20Driving%20License%0A%20No%0A%20Hazardous%20Material%28s%29%0A%20n/a%0A%20Job%20Posting%20End%20Date%0A%2001/29/2027%0A%20%20A%20job%20posting%20is%20effective%20until%2011%3A59%3A59PM%20on%20the%20day%20BEFORE%20the%20listed%20job%20posting%20end%20date.%20Please%20ensure%20you%20apply%20to%20a%20job%20posting%20no%20later%20than%20the%20day%20BEFORE%20the%20job%20posting%20end%20date.%20%0A%20%20Requisition%20ID%3A%20R426937"};
+const PID = "618fc6412a44";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
