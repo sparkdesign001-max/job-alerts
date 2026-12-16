@@ -81,7 +81,7 @@ def linkedin(query):
         "location": "United States",
         "geoId": "103644278",
         "f_TPR": f"r{C.LINKEDIN_WINDOW_SECONDS}",
-        "f_E": "1,2,3",
+        "f_E": C.LINKEDIN_EXPERIENCE,
         "sortBy": "DD",
         "start": "0",
     }

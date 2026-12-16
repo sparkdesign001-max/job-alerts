@@ -1,6 +1,8 @@
 """What to search and what counts as a match. Edit freely."""
 
 # ---- LinkedIn (public search, all US, entry/associate/internship levels)
+# LinkedIn levels: 1 internship, 2 entry, 3 associate, 4 mid-senior
+LINKEDIN_EXPERIENCE = "1,2,3,4"
 LINKEDIN_QUERIES = [
     "clinical data analyst",
     "health informatics",
@@ -75,8 +77,9 @@ TITLE_GENERIC = [
     "analytics engineer", "research assistant", "research associate",
 ]
 TITLE_EXCLUDE = [
-    "senior", "sr", "lead", "principal", "staff", "manager", "director", "head of", "vp",
-    "vice president", "chief", "architect", "iii", "iv", "registered nurse", "rn", "lpn",
+    # Senior/Sr and level III titles are allowed (Thejas asked for senior roles, 2026-12-16).
+    "lead", "principal", "staff", "manager", "director", "head of", "vp",
+    "vice president", "chief", "architect", "iv", "registered nurse", "rn", "lpn",
     "physician", "pharmacist", "clearance", "ts sci", "phd required", "postdoc", "postdoctoral",
     "sales", "leader", "strategy", "marketing", "account executive", "recruiter", "faculty", "professor",
 ]
