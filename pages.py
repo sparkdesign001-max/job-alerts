@@ -18,27 +18,40 @@ INDEX_JSON = os.path.join(ROOT, "jobs.json")
 KEEP_DAYS = 30
 MAX_Q_URL = 14000  # keep claude.ai/new?q= links well under URL length limits
 
-PROMPT = """Tailor my resume to the job below. My resume is the .docx in this project's files (if you can't see it, ask me to attach it).
+PROMPT = """Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.
 
-Rules:
-- Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.
-- Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.
-- Keep my section order and the same length, so it still fits the same number of pages.
-- Job titles: you may make small tweaks to my job titles when it makes sense, such as aligning the wording with the posting or adding an accurate descriptor (for example "Research Assistant, Health Informatics"). The title must still truthfully describe my actual role and level: no seniority bumps (no "Senior", "Lead" or "Manager" unless I already have it) and no new or different role.
+Source: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.
 
-Steps:
-1. Keyword pass first: pull the 10-15 most important skills, tools and phrases from the job description. Wherever my resume truthfully covers one of them, use the posting's exact words (for applicant tracking systems that match exact terms). Don't add any keyword I can't back up.
-2. Summary: rewrite my summary for this job in 2-3 lines, built around the job title and its top requirements, using only facts already in my resume.
-3. Reorder within sections: put matching skills first in my skills list, and put the most relevant bullet first under each role. Keep the section order itself unchanged.
-4. Apply the rules above to everything else.
+1. Truthfulness (most important)
+My resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.
 
-Output:
-- Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.
-- Also give me the edited .docx.
-- Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.
-- Keyword match score: list the 10-15 keywords, mark which ones my original resume matched and which the tailored one matches, and give the coverage before and after (for example "6/14 before, 11/14 after"). Note any keyword I can't truthfully claim.
-- Then list the job's key requirements I meet, and any I'm missing.
-- Job titles changed: list every job title you changed, original next to new, so I can confirm each one. If none changed, say so.
+2. Analyze the job first
+From the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.
+
+3. Align with the role and the organization
+Make the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.
+
+4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.
+
+5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. "Research Assistant, Health Informatics"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.
+
+6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.
+
+7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.
+
+8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.
+
+9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.
+
+10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.
+
+Deliver, in this order:
+1. Tailored resume as a downloadable PDF.
+2. The edited .docx.
+3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. "6/15 before, 11/15 after"), plus important keywords I still can't claim. Be honest.
+4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.
+5. Job titles changed: each original next to its new version, so I can confirm. Say "none" if none changed.
+6. Results of the checks above.
 
 Job: {title}
 Company: {company}
