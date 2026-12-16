@@ -1,5 +1,133 @@
 [
 {
+"pid": "3e0f812e3d08",
+"title": "Sr. Data Scientist - AI Research",
+"company": "lyrahealth",
+"location": "United States; Remote",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "c053753611fb",
+"title": "Senior Data Scientist",
+"company": "veeva",
+"location": "New York - New York City; Remote",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "17f6868a14c6",
+"title": "Sr Research Associate",
+"company": "Natera",
+"location": "Austin, TX",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "9c7861d60884",
+"title": "Senior Biostatistician (Oncology Clinical Studies)",
+"company": "Natera",
+"location": "US Remote",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "66156f6d5c1e",
+"title": "Senior Clinical Research Associate",
+"company": "AbCellera",
+"location": "California",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "611b8922ffb2",
+"title": "Senior Data Analyst, Reporting",
+"company": "Garner Health",
+"location": "New York City, New York",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "0d6eac81cb5a",
+"title": "Senior Data Analyst, Business Insights",
+"company": "Garner Health",
+"location": "New York City, New York",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "4e57cc6124e3",
+"title": "Senior Privacy Biostatistician - Risk Analytics",
+"company": "Truveta",
+"location": "Seattle, WA",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "fa618a0710c3",
+"title": "Senior Data Scientist, Risk Adjustment",
+"company": "Oscar Health",
+"location": "New York, New York, United States",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "3e16e372a4fe",
+"title": "Senior Data Scientist, Pharmacy",
+"company": "Oscar Health",
+"location": "New York, New York, United States",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "6ce490711b39",
+"title": "Senior Data Scientist, Oswell",
+"company": "Oscar Health",
+"location": "New York, New York, United States",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "d814e244a56e",
+"title": "Senior Data Scientist, Lucie",
+"company": "Oscar Health",
+"location": "New York, New York, United States",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "068fe3d0e78e",
+"title": "Senior Data Scientist II, Fraud",
+"company": "Oscar Health",
+"location": "New York, New York, United States",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "208f1c6ed114",
+"title": "Senior Data Analytics Engineer",
+"company": "Flatiron Health",
+"location": "NY office",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "a6ce54bed9de",
+"title": "Senior Migration Consultant - Clinical Data Programming",
+"company": "veeva",
+"location": "Hungary - Budapest; Remote",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
+"pid": "3ed7c5b63379",
+"title": "Senior Consultant - Clinical Data Programming",
+"company": "veeva",
+"location": "North Carolina - Raleigh; Remote",
+"intern": false,
+"alerted_at": 1797463666.657853
+},
+{
 "pid": "12b4d1f7101f",
 "title": "Data Analyst II",
 "company": "Centene Corporation",
