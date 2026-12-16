@@ -1,5 +1,13 @@
 [
 {
+"pid": "129d7dd098ff",
+"title": "EMR Analyst II - Epic Trainer- Inpatient Orders",
+"company": "Cincinnati Children's",
+"location": "Cincinnati, OH",
+"intern": false,
+"alerted_at": 1797427539.1868565
+},
+{
 "pid": "2bbb89a5f9cb",
 "title": "Healthcare Interface Developer (Rhapsody, HL7, FHIR)",
 "company": "EITACIES Inc.",
