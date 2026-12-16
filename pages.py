@@ -24,12 +24,21 @@ Rules:
 - Only reword, reorder and re-emphasize what is already in my resume. Do not add any skill, tool, employer, metric, date or responsibility I don't already list. Keep every number exactly as written.
 - Use the posting's wording where it truthfully describes the same work, and put the most relevant bullets and skills first.
 - Keep my section order and the same length, so it still fits the same number of pages.
+- Job titles: you may make small tweaks to my job titles when it makes sense, such as aligning the wording with the posting or adding an accurate descriptor (for example "Research Assistant, Health Informatics"). The title must still truthfully describe my actual role and level: no seniority bumps (no "Senior", "Lead" or "Manager" unless I already have it) and no new or different role.
+
+Steps:
+1. Keyword pass first: pull the 10-15 most important skills, tools and phrases from the job description. Wherever my resume truthfully covers one of them, use the posting's exact words (for applicant tracking systems that match exact terms). Don't add any keyword I can't back up.
+2. Summary: rewrite my summary for this job in 2-3 lines, built around the job title and its top requirements, using only facts already in my resume.
+3. Reorder within sections: put matching skills first in my skills list, and put the most relevant bullet first under each role. Keep the section order itself unchanged.
+4. Apply the rules above to everything else.
 
 Output:
 - Create the tailored resume as a PDF file I can download, with exactly the same formatting as my uploaded resume: same fonts, sizes, bold and italics, margins, spacing, bullets, alignment, and section headings. Do this by editing a copy of my .docx itself (change only the text inside the existing paragraphs and runs), then convert that .docx to PDF. Don't rebuild the layout from scratch.
 - Also give me the edited .docx.
 - Check the PDF before sharing it: same page count as the original, nothing cut off or overlapping.
+- Keyword match score: list the 10-15 keywords, mark which ones my original resume matched and which the tailored one matches, and give the coverage before and after (for example "6/14 before, 11/14 after"). Note any keyword I can't truthfully claim.
 - Then list the job's key requirements I meet, and any I'm missing.
+- Job titles changed: list every job title you changed, original next to new, so I can confirm each one. If none changed, say so.
 
 Job: {title}
 Company: {company}
