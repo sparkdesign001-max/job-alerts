@@ -27,7 +27,13 @@ td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(
 <p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
 <input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
 <div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
-<p class="hint" id="projmsg"></p></details></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details></div>
 <script>const DEFAULT_PROJECT = "";
 const KEY = 'claudeProjectUrl';
 function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
@@ -46,28 +52,96 @@ function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
 })();
 
 
-const AKEY = 'appliedJobs';
-function getApplied() { try { return JSON.parse(localStorage.getItem(AKEY)) || {}; } catch (e) { return {}; } }
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
 function setApplied(pid, on) {
-  const a = getApplied(); if (on) a[pid] = Date.now(); else delete a[pid];
-  localStorage.setItem(AKEY, JSON.stringify(a));
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
 }
 function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
 
 (function () {
-  const a = getApplied(), rows = document.querySelectorAll('tr[data-pid]'), hide = document.getElementById('hideapplied');
-  let n = 0;
-  rows.forEach(r => {
-    const ts = a[r.dataset.pid]; if (!ts) return; n++;
-    r.classList.add('isapplied');
-    const t = document.createElement('span'); t.className = 'tag applied';
-    t.textContent = 'Applied ' + appliedDate(ts); r.querySelector('a').after(t);
-  });
-  if (n) { document.getElementById('appliedsum').style.display = 'block';
-    document.getElementById('appliedcount').textContent = n + ' applied (saved in this browser)'; }
+  const rows = document.querySelectorAll('tr[data-pid]'), hide = document.getElementById('hideapplied');
+  const render = () => {
+    const a = getApplied(); let n = 0;
+    rows.forEach(r => {
+      const old = r.querySelector('.tag.applied'); if (old) old.remove();
+      const ts = a[r.dataset.pid]; r.classList.toggle('isapplied', !!ts); if (!ts) return; n++;
+      const t = document.createElement('span'); t.className = 'tag applied';
+      t.textContent = 'Applied ' + appliedDate(ts); r.querySelector('a').after(t);
+    });
+    document.getElementById('appliedsum').style.display = n ? 'block' : 'none';
+    document.getElementById('appliedcount').textContent = n + ' applied' + (syncOn() ? '' : ' (saved in this browser)');
+    rows.forEach(r => { r.style.display = hide.checked && r.classList.contains('isapplied') ? 'none' : ''; });
+  };
   hide.checked = localStorage.getItem('hideApplied') === '1';
-  const apply = () => { localStorage.setItem('hideApplied', hide.checked ? '1' : '0');
-    rows.forEach(r => { if (r.classList.contains('isapplied')) r.style.display = hide.checked ? 'none' : ''; }); };
-  hide.onchange = apply; apply();
+  hide.onchange = () => { localStorage.setItem('hideApplied', hide.checked ? '1' : '0'); render(); };
+  onAppliedChange = render; render(); syncApplied();
 })();</script>
 </main></body></html>
