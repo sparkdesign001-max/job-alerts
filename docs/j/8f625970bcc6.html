@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Healthcare Data Analyst (Medicaid Finance &amp; Policy) at Milliman</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Healthcare Data Analyst (Medicaid Finance &amp; Policy)</h1>
+<p class="meta">Milliman &middot; Seattle, WA &middot; via LinkedIn &middot; alerted Dec 16, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4501624512/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Milliman’s Medicaid Finance and Policy Practice is seeking individuals to assist in providing analytical support for healthcare-related provider payment transformation engagements. Typical projects will include reimbursement methodology design, rate setting, and program funding strategies for all types of provider services, including hospital, physician and other practitioner, nursing facility, behavioral health, and home and community-based services. Related experience in healthcare is required.
+  Who We Are
+  Milliman’s Medicaid Finance and Policy Practice serves state Medicaid agencies and a wide variety of organizations significantly impacted by Medicaid reimbursement and funding, including hospital associations and safety net hospital systems. The practice is affiliated with the broader Milliman Medicaid Consulting Group consisting of 600+ professionals, including actuaries, healthcare consultants, attorneys, and statisticians.
+  Responsibilities   
+  Analyzing healthcare data, including:
+  Claims datasets including services such as hospital, physician, and other medical services
+ Service-related trend data
+ Provider cost data
+ Other publicly available data from sources such as the Bureau of Labor Statistics (BLS)
+  Designing, developing, and using data models.
+ Reviewing, evaluating, and summarizing data model output.
+ Assisting with Medicaid policy research and analysis.
+ Drafting technical documentation of work performed and related client reports and PowerPoint presentations.
+ Reviewing the work of others to support Milliman’s quality control processes.
+ This position is designed for someone who wants to develop strong technical depth while keeping the door open to broader leadership opportunities. While the role will not initially include client-facing responsibilities, successful team members may have opportunities over time to manage projects, work directly with clients, mentor or manage colleagues, or pursue a combination of these paths.
+  Qualifications    
+  Bachelor’s Degree or higher.
+ Minimum of 5 years of experience analyzing large data sets.
+ Experience using database management and statistical programming tools, including SAS, SQL, or Python:
+  Ability to write or learn SAS code without point-and-click user interfaces is required.
+ Experience with SQL, Python, and/or Databricks is strongly preferred.
+  Interest and aptitude for performing detail-oriented analytical work.
+ Ability to effectively communicate technical information and concepts, both verbally and in writing.
+ Ability to conduct and summarize research.
+ Ability to use advanced Excel skills to perform data analysis is required. (Note that data visualization, such as creating PivotTables, is not a significant part of this role.) This may include the use of formulas or tools such as:
+  SumIfs
+ Index/match combinations
+ Nested if statements
+ Macro use and development (up to full VBA coding)
+  Experience in a healthcare-related field, specifically analyzing Medicaid claims, is required.
+ Experience providing consulting services to state Medicaid or other health and human services agencies, or other types of public or private healthcare-related entities, is a plus.
+ Strong problem-solving skills, including the ability to troubleshoot code, identify root causes, and resolve issues independently, is required.
+ Individual(s) must be legally authorized to work in the United States without the need for immigration support or sponsorship from Milliman now or in the future.
+ Location
+ This position is remote, although being located in Seattle or Chicago is a plus. The job posting is anticipated to close on January 15, 2027.
+  Compensation
+  The overall salary range for this role is $73,134 - $134,543. For candidates residing in:
+  Alaska, California, Connecticut, Illinois, Maryland, Massachusetts, New Jersey, New York City, Pennsylvania, Virginia, Washington, or the District of Columbia the salary range is: $84,104 - $134,543.
+ All other locations the salary range is $73,134 - $116,994.
+ A combination of factors will be considered, including but not limited to: education, relevant work experience, qualifications, skills, certifications, etc.
+  Benefits
+  We offer a comprehensive benefits package designed to support employees’ health, financial security, and well-being. Benefits include:
+  Medical, Dental and Vision – Coverage for employees, dependents, and domestic partners.
+ Employee Assistance Program (EAP) – Confidential support for personal and work-related challenges.
+ 401(k) Plan – Includes a company matching program and profit-sharing contributions.
+ Discretionary Bonus Program – Recognizing employee contributions.
+ Flexible Spending Accounts (FSA) – Pre-tax savings for dependent care, transportation, and eligible medical expenses.
+ Paid Time Off (PTO) – Begins accruing on the first day of work. Full-time employees accrue 15 days per year, and employees working less than full-time accrue PTO on a prorated basis.
+ Holidays – A minimum of 10 observed holidays per year.
+ Family Building Benefits – Includes adoption and fertility assistance.
+ Paid Parental Leave – Up to 11 weeks of paid leave for employees who meet eligibility criteria.
+ Life Insurance &amp; AD&amp;D – 100% of premiums covered by Milliman.
+ Short-Term and Long-Term Disability – Fully paid by Milliman.
+   Who We Are
+  Independent for over 75 years, Milliman delivers market-leading services and solutions to clients worldwide. Today, we are helping companies take on some of the world’s most critical and complex issues, including retirement funding and healthcare financing, risk management and regulatory compliance, data analytics and business transformation.
+Milliman invests in skills training and career development, and gives all employees access to a variety of learning and mentoring opportunities. Our growing number of Milliman Employee Resource Groups (ERG’s) are employee-led communities that influence policy decisions, develop future leaders, and amplify the voices of their constituents. We encourage our employees to give back to their varied professions, including leadership in professional organizations. Please visit our web site (https://www.milliman.com/en/social-impact) to learn more about Milliman’s commitments to our people, inclusion, and sustainability.
+Through a team of professionals ranging from actuaries to clinicians, technology specialists to plan administrators, we offer unparalleled expertise in employee benefits, investment consulting, healthcare, life insurance and financial services, and property and casualty insurance.
+ Equal Opportunity
+ All qualified applicants will receive consideration for employment, without regard to race, color, religion, sex, sexual orientation, national origin, disability, or status as a protected veteran.
+No recruiters please.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Healthcare Data Analyst (Medicaid Finance & Policy)\nCompany: Milliman\nLocation: Seattle, WA\nLink: https://www.linkedin.com/jobs/view/4501624512/\n\nJob description:\nMilliman\u2019s Medicaid Finance and Policy Practice is seeking individuals to assist in providing analytical support for healthcare-related provider payment transformation engagements. Typical projects will include reimbursement methodology design, rate setting, and program funding strategies for all types of provider services, including hospital, physician and other practitioner, nursing facility, behavioral health, and home and community-based services. Related experience in healthcare is required.\n  Who We Are\n  Milliman\u2019s Medicaid Finance and Policy Practice serves state Medicaid agencies and a wide variety of organizations significantly impacted by Medicaid reimbursement and funding, including hospital associations and safety net hospital systems. The practice is affiliated with the broader Milliman Medicaid Consulting Group consisting of 600+ professionals, including actuaries, healthcare consultants, attorneys, and statisticians.\n  Responsibilities   \n  Analyzing healthcare data, including:\n  Claims datasets including services such as hospital, physician, and other medical services\n Service-related trend data\n Provider cost data\n Other publicly available data from sources such as the Bureau of Labor Statistics (BLS)\n  Designing, developing, and using data models.\n Reviewing, evaluating, and summarizing data model output.\n Assisting with Medicaid policy research and analysis.\n Drafting technical documentation of work performed and related client reports and PowerPoint presentations.\n Reviewing the work of others to support Milliman\u2019s quality control processes.\n This position is designed for someone who wants to develop strong technical depth while keeping the door open to broader leadership opportunities. While the role will not initially include client-facing responsibilities, successful team members may have opportunities over time to manage projects, work directly with clients, mentor or manage colleagues, or pursue a combination of these paths.\n  Qualifications    \n  Bachelor\u2019s Degree or higher.\n Minimum of 5 years of experience analyzing large data sets.\n Experience using database management and statistical programming tools, including SAS, SQL, or Python:\n  Ability to write or learn SAS code without point-and-click user interfaces is required.\n Experience with SQL, Python, and/or Databricks is strongly preferred.\n  Interest and aptitude for performing detail-oriented analytical work.\n Ability to effectively communicate technical information and concepts, both verbally and in writing.\n Ability to conduct and summarize research.\n Ability to use advanced Excel skills to perform data analysis is required. (Note that data visualization, such as creating PivotTables, is not a significant part of this role.) This may include the use of formulas or tools such as:\n  SumIfs\n Index/match combinations\n Nested if statements\n Macro use and development (up to full VBA coding)\n  Experience in a healthcare-related field, specifically analyzing Medicaid claims, is required.\n Experience providing consulting services to state Medicaid or other health and human services agencies, or other types of public or private healthcare-related entities, is a plus.\n Strong problem-solving skills, including the ability to troubleshoot code, identify root causes, and resolve issues independently, is required.\n Individual(s) must be legally authorized to work in the United States without the need for immigration support or sponsorship from Milliman now or in the future.\n Location\n This position is remote, although being located in Seattle or Chicago is a plus. The job posting is anticipated to close on January 15, 2027.\n  Compensation\n  The overall salary range for this role is $73,134 - $134,543. For candidates residing in:\n  Alaska, California, Connecticut, Illinois, Maryland, Massachusetts, New Jersey, New York City, Pennsylvania, Virginia, Washington, or the District of Columbia the salary range is: $84,104 - $134,543.\n All other locations the salary range is $73,134 - $116,994.\n A combination of factors will be considered, including but not limited to: education, relevant work experience, qualifications, skills, certifications, etc.\n  Benefits\n  We offer a comprehensive benefits package designed to support employees\u2019 health, financial security, and well-being. Benefits include:\n  Medical, Dental and Vision \u2013 Coverage for employees, dependents, and domestic partners.\n Employee Assistance Program (EAP) \u2013 Confidential support for personal and work-related challenges.\n 401(k) Plan \u2013 Includes a company matching program and profit-sharing contributions.\n Discretionary Bonus Program \u2013 Recognizing employee contributions.\n Flexible Spending Accounts (FSA) \u2013 Pre-tax savings for dependent care, transportation, and eligible medical expenses.\n Paid Time Off (PTO) \u2013 Begins accruing on the first day of work. Full-time employees accrue 15 days per year, and employees working less than full-time accrue PTO on a prorated basis.\n Holidays \u2013 A minimum of 10 observed holidays per year.\n Family Building Benefits \u2013 Includes adoption and fertility assistance.\n Paid Parental Leave \u2013 Up to 11 weeks of paid leave for employees who meet eligibility criteria.\n Life Insurance & AD&D \u2013 100% of premiums covered by Milliman.\n Short-Term and Long-Term Disability \u2013 Fully paid by Milliman.\n   Who We Are\n  Independent for over 75 years, Milliman delivers market-leading services and solutions to clients worldwide. Today, we are helping companies take on some of the world\u2019s most critical and complex issues, including retirement funding and healthcare financing, risk management and regulatory compliance, data analytics and business transformation.\nMilliman invests in skills training and career development, and gives all employees access to a variety of learning and mentoring opportunities. Our growing number of Milliman Employee Resource Groups (ERG\u2019s) are employee-led communities that influence policy decisions, develop future leaders, and amplify the voices of their constituents. We encourage our employees to give back to their varied professions, including leadership in professional organizations. Please visit our web site (https://www.milliman.com/en/social-impact) to learn more about Milliman\u2019s commitments to our people, inclusion, and sustainability.\nThrough a team of professionals ranging from actuaries to clinicians, technology specialists to plan administrators, we offer unparalleled expertise in employee benefits, investment consulting, healthcare, life insurance and financial services, and property and casualty insurance.\n Equal Opportunity\n All qualified applicants will receive consideration for employment, without regard to race, color, religion, sex, sexual orientation, national origin, disability, or status as a protected veteran.\nNo recruiters please.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Healthcare%20Data%20Analyst%20%28Medicaid%20Finance%20%26%20Policy%29%0ACompany%3A%20Milliman%0ALocation%3A%20Seattle%2C%20WA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4501624512/%0A%0AJob%20description%3A%0AMilliman%E2%80%99s%20Medicaid%20Finance%20and%20Policy%20Practice%20is%20seeking%20individuals%20to%20assist%20in%20providing%20analytical%20support%20for%20healthcare-related%20provider%20payment%20transformation%20engagements.%20Typical%20projects%20will%20include%20reimbursement%20methodology%20design%2C%20rate%20setting%2C%20and%20program%20funding%20strategies%20for%20all%20types%20of%20provider%20services%2C%20including%20hospital%2C%20physician%20and%20other%20practitioner%2C%20nursing%20facility%2C%20behavioral%20health%2C%20and%20home%20and%20community-based%20services.%20Related%20experience%20in%20healthcare%20is%20required.%0A%20%20Who%20We%20Are%0A%20%20Milliman%E2%80%99s%20Medicaid%20Finance%20and%20Policy%20Practice%20serves%20state%20Medicaid%20agencies%20and%20a%20wide%20variety%20of%20organizations%20significantly%20impacted%20by%20Medicaid%20reimbursement%20and%20funding%2C%20including%20hospital%20associations%20and%20safety%20net%20hospital%20systems.%20The%20practice%20is%20affiliated%20with%20the%20broader%20Milliman%20Medicaid%20Consulting%20Group%20consisting%20of%20600%2B%20professionals%2C%20including%20actuaries%2C%20healthcare%20consultants%2C%20attorneys%2C%20and%20statisticians.%0A%20%20Responsibilities%20%20%20%0A%20%20Analyzing%20healthcare%20data%2C%20including%3A%0A%20%20Claims%20datasets%20including%20services%20such%20as%20hospital%2C%20physician%2C%20and%20other%20medical%20services%0A%20Service-related%20trend%20data%0A%20Provider%20cost%20data%0A%20Other%20publicly%20available%20data%20from%20sources%20such%20as%20the%20Bureau%20of%20Labor%20Statistics%20%28BLS%29%0A%20%20Designing%2C%20developing%2C%20and%20using%20data%20models.%0A%20Reviewing%2C%20evaluating%2C%20and%20summarizing%20data%20model%20output.%0A%20Assisting%20with%20Medicaid%20policy%20research%20and%20analysis.%0A%20Drafting%20technical%20documentation%20of%20work%20performed%20and%20related%20client%20reports%20and%20PowerPoint%20presentations.%0A%20Reviewing%20the%20work%20of%20others%20to%20support%20Milliman%E2%80%99s%20quality%20control%20processes.%0A%20This%20position%20is%20designed%20for%20someone%20who%20wants%20to%20develop%20strong%20technical%20depth%20while%20keeping%20the%20door%20open%20to%20broader%20leadership%20opportunities.%20While%20the%20role%20will%20not%20initially%20include%20client-facing%20responsibilities%2C%20successful%20team%20members%20may%20have%20opportunities%20over%20time%20to%20manage%20projects%2C%20work%20directly%20with%20clients%2C%20mentor%20or%20manage%20colleagues%2C%20or%20pursue%20a%20combination%20of%20these%20paths.%0A%20%20Qualifications%20%20%20%20%0A%20%20Bachelor%E2%80%99s%20Degree%20or%20higher.%0A%20Minimum%20of%205%20years%20of%20experience%20analyzing%20large%20data%20sets.%0A%20Experience%20using%20database%20management%20and%20statistical%20programming%20tools%2C%20including%20SAS%2C%20SQL%2C%20or%20Python%3A%0A%20%20Ability%20to%20write%20or%20learn%20SAS%20code%20without%20point-and-click%20user%20interfaces%20is%20required.%0A%20Experience%20with%20SQL%2C%20Python%2C%20and/or%20Databricks%20is%20strongly%20preferred.%0A%20%20Interest%20and%20aptitude%20for%20performing%20detail-oriented%20analytical%20work.%0A%20Ability%20to%20effectively%20communicate%20technical%20information%20and%20concepts%2C%20both%20verbally%20and%20in%20writing.%0A%20Ability%20to%20conduct%20and%20summarize%20research.%0A%20Ability%20to%20use%20advanced%20Excel%20skills%20to%20perform%20data%20analysis%20is%20required.%20%28Note%20that%20data%20visualization%2C%20such%20as%20creating%20PivotTables%2C%20is%20not%20a%20significant%20part%20of%20this%20role.%29%20This%20may%20include%20the%20use%20of%20formulas%20or%20tools%20such%20as%3A%0A%20%20SumIfs%0A%20Index/match%20combinations%0A%20Nested%20if%20statements%0A%20Macro%20use%20and%20development%20%28up%20to%20full%20VBA%20coding%29%0A%20%20Experience%20in%20a%20healthcare-related%20field%2C%20specifically%20analyzing%20Medicaid%20claims%2C%20is%20required.%0A%20Experience%20providing%20consulting%20services%20to%20state%20Medicaid%20or%20other%20health%20and%20human%20services%20agencies%2C%20or%20other%20types%20of%20public%20or%20private%20healthcare-related%20entities%2C%20is%20a%20plus.%0A%20Strong%20problem-solving%20skills%2C%20including%20the%20ability%20to%20troubleshoot%20code%2C%20identify%20root%20causes%2C%20and%20resolve%20issues%20independently%2C%20is%20required.%0A%20Individual%28s%29%20must%20be%20legally%20authorized%20to%20work%20in%20the%20United%20States%20without%20the%20need%20for%20immigration%20support%20or%20sponsorship%20from%20Milliman%20now%20or%20in%20the%20future.%0A%20Location%0A%20This%20position%20is%20remote%2C%20although%20being%20located%20in%20Seattle%20or%20Chicago%20is%20a%20plus.%20The%20job%20posting%20is%20anticipated%20to%20close%20on%20January%2015%2C%202027.%0A%20%20Compensation%0A%20%20The%20overall%20salary%20range%20for%20this%20role%20is%20%2473%2C134%20-%20%24134%2C543.%20For%20candidates%20residing%20in%3A%0A%20%20Alaska%2C%20California%2C%20Connecticut%2C%20Illinois%2C%20Maryland%2C%20Massachusetts%2C%20New%20Jersey%2C%20New%20York%20City%2C%20Pennsylvania%2C%20Virginia%2C%20Washington%2C%20or%20the%20District%20of%20Columbia%20the%20salary%20range%20is%3A%20%2484%2C104%20-%20%24134%2C543.%0A%20All%20other%20locations%20the%20salary%20range%20is%20%2473%2C134%20-%20%24116%2C994.%0A%20A%20combination%20of%20factors%20will%20be%20considered%2C%20including%20but%20not%20limited%20to%3A%20education%2C%20relevant%20work%20experience%2C%20qualifications%2C%20skills%2C%20certifications%2C%20etc.%0A%20%20Benefits%0A%20%20We%20offer%20a%20comprehensive%20benefits%20package%20designed%20to%20support%20employees%E2%80%99%20health%2C%20financial%20security%2C%20and%20well-being.%20Benefits%20include%3A%0A%20%20Medical%2C%20Dental%20and%20Vision%20%E2%80%93%20Coverage%20for%20employees%2C%20dependents%2C%20and%20domestic%20partners.%0A%20Employee%20Assistance%20Program%20%28EAP%29%20%E2%80%93%20Confidential%20support%20for%20personal%20and%20work-related%20challenges.%0A%20401%28k%29%20Plan%20%E2%80%93%20Includes%20a%20company%20matching%20program%20and%20profit-sharing%20contributions.%0A%20Discretionary%20Bonus%20Program%20%E2%80%93%20Recognizing%20employee%20contributions.%0A%20Flexible%20Spending%20Accounts%20%28FSA%29%20%E2%80%93%20Pre-tax%20savings%20for%20dependent%20care%2C%20transportation%2C%20and%20eligible%20medical%20expenses.%0A%20Paid%20Time%20Off%20%28PTO%29%20%E2%80%93%20Begins%20accruing%20on%20the%20first%20day%20of%20work.%20Full-time%20employees%20accrue%2015%20days%20per%20year%2C%20and%20employees%20working%20less%20than%20full-time%20accrue%20PTO%20on%20a%20prorated%20basis.%0A%20Holidays%20%E2%80%93%20A%20minimum%20of%2010%20observed%20holidays%20per%20year.%0A%20Family%20Building%20Benefits%20%E2%80%93%20Includes%20adoption%20and%20fertility%20assistance.%0A%20Paid%20Parental%20Leave%20%E2%80%93%20Up%20to%2011%20weeks%20of%20paid%20leave%20for%20employees%20who%20meet%20eligibility%20criteria.%0A%20Life%20Insurance%20%26%20AD%26D%20%E2%80%93%20100%25%20of%20premiums%20covered%20by%20Milliman.%0A%20Short-Term%20and%20Long-Term%20Disability%20%E2%80%93%20Fully%20paid%20by%20Milliman.%0A%20%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "8f625970bcc6";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
