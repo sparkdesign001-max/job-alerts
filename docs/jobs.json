@@ -1,5 +1,29 @@
 [
 {
+"pid": "d6f725d4f16f",
+"title": "Credentialed Trainer II - Health Informatics",
+"company": "CHRISTUS Health",
+"location": "Santa Fe, NM",
+"intern": false,
+"alerted_at": 1797404128.315425
+},
+{
+"pid": "2f8d2e3756d8",
+"title": "Assoc Dir Clinical Data Science",
+"company": "Syneos Health",
+"location": "Marion County, IN",
+"intern": false,
+"alerted_at": 1797404128.315425
+},
+{
+"pid": "41fc9fed77a1",
+"title": "Clinical Informatics Specialist - Hybrid",
+"company": "Providence",
+"location": "Spokane, WA",
+"intern": false,
+"alerted_at": 1797404128.315425
+},
+{
 "pid": "b01d643cb360",
 "title": "Data Analyst and Reporting Coordinator",
 "company": "Partnership Health Center",
