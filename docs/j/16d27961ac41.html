@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Senior Healthcare Data Analyst at Bluestone</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Senior Healthcare Data Analyst</h1>
+<p class="meta">Bluestone &middot; Stillwater, MN &middot; via LinkedIn &middot; alerted Dec 17, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4503422793/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Bluestone delivers great outcomes by bringing exceptional care to patients living with complex, chronic conditions and disabilities. Our unique, robust model of care goes beyond primary care services — our multidisciplinary care teams collaborate with patients, their families and other healthcare providers to deliver care that is preventative, proactive and tailored to their unique needs.
+Using an evidence-based approach focused on quality care management and data-driven medical decisions, Bluestone care teams collaborate to manage patients&#x27; chronic conditions, address social determinants of health, manage transitions to and from inpatient settings, provide behavioral health support and more. Under our model of care, Bluestone patients experienced 21% fewer ER visits, 36% fewer hospitalizations and 41% fewer hospital readmissions compared to patients with similar conditions and complexities over the same time period.
+Our care teams travel directly to patients who reside in Assisted Living, Memory Care and Group Home communities throughout Minnesota, Wisconsin and Florida and are supported by clinical operations and administrative colleagues who work remotely or at our corporate offices in Stillwater, Minnesota, and Tampa, Florida.
+Our success is only possible through the hard work of our employees who bring our core values of Dedication, Excellence, Collaboration and Caring to life every day.   Bluestone has been named to the Star Tribune&#x27;s Top Workplace list for the 14th year in a row! Bluestone also achieved Top Workplace USA 2021-2026!   In 2022, Bluestone Accountable Care Organization (ACO) was the best performing ACO in the country as measured by the overall savings per Medicare beneficiary.
+ Position Overview:
+ The  Senior Healthcare Data Analyst  turns clinical, operational, and financial data into clear, actionable insights that support organizational decision-making across both fee-for-service and value-based care initiatives. Working alongside other senior analysts, technical teams, and operational leaders, you will use SQL, BigQuery, BI platforms (Looker, Looker Studio / Data Studio, and other reporting tools), and advanced spreadsheets (Google Sheets and Microsoft Excel) to query healthcare datasets, maintain standardized reporting, and deliver dashboards and analyses that improve patient care and business performance. Beyond fulfilling standard reporting requests, you will bring a proactive, inquisitive mindset—actively monitoring trends, spotting anomalies, and surfacing potential clinical or operational issues to stakeholders before they escalate
+ Schedule:  Full time position
+ Location:  This is a remote, work-from-home position. Candidates MUST be based in one of Bluestone&#x27;s core markets: Minnesota, Wisconsin, or Florida. Occasional travel to our downtown Stillwater, MN office may be required for key meetings.
+ Salary:  $85,000 - $95,000 base compensation plus bonus. Salary will be commensurate with experience.
+ Responsibilities  :
+  Reporting, Dashboards &amp; Performance Analytics
+    Dashboarding, Spreadsheets &amp; Visualization : Build, maintain, and enhance clear, user-friendly dashboards, automated workbooks, and standardized reports across Looker, Looker Studio (Data Studio), Google Sheets, Excel, and other reporting tools to track key clinical, operational, and financial metrics.
+  Proactive Insights &amp; Early Issue Detection : Proactively monitor data trends and explore datasets without waiting to be asked—identifying emerging bottlenecks, unusual utilization shifts, performance dips, or data anomalies early so teams can intervene before they become larger problems.
+  Hands-On Data Analysis : Write SQL queries against curated healthcare datasets and leverage spreadsheet modeling (e.g., pivot tables, complex formulas, connected sheets) to answer business questions, conduct ad-hoc analyses, and evaluate organizational initiatives and care delivery models.
+  Workflow Standardization : Streamline and document recurring reports, spreadsheet trackers, and analytical processes to improve efficiency and maintain consistent reporting across teams.
+  Clinical Quality, Utilization &amp; Population Insights
+    Quality &amp; Care Gap Reporting : Develop and maintain reporting and actionable trackers that monitor clinical quality measures, patient registries, and care gap opportunities to support front-line clinical and quality teams.
+  Utilization &amp; Cost Trends : Analyze EHR and claims data to monitor healthcare utilization, cost trends, and risk adjustment performance, surfacing early warning signs and opportunities to improve care efficiency and patient outcomes.
+  Patient Panel Analytics : Track patient panel growth, eligibility trends, and population characteristics across markets and care teams.
+  Collaboration, Data Integrity &amp; Compliance
+    Stakeholder Partnership : Partner with clinical, operational, finance, and leadership teams to understand reporting needs, define key performance indicators (KPIs), and translate data into clear takeaways and early recommendations—collaborating with data engineering/development teams when backend data updates are needed.
+  Data Validation &amp; QA : Perform routine quality assurance, reconciliation, and validation across clinical, administrative, and payer data outputs to catch discrepancies early and ensure accuracy and reliability.
+  Regulatory Compliance : Maintain compliance with HIPAA privacy standards and stay current on relevant healthcare reporting and regulatory guidelines. 
+  Qualifications  :
+  Education/Certification/Experience
+   Bachelor&#x27;s degree in Data Analytics, Health Informatics, Healthcare Administration, Statistics, Business, Computer Science, or a related field (or equivalent practical experience).
+ 5+ years of progressive experience in data analytics or business intelligence, including strong hands-on experience in a healthcare provider, primary care, health plan, or value-based care setting
+  Knowledge/Skills/Abilities
+    SQL, BI &amp; Spreadsheet Proficiency : Strong proficiency writing SQL queries to extract, join, and analyze data, paired with hands-on experience building dashboards and analytical outputs across Looker, Looker Studio (Google Data Studio), Google Sheets, Microsoft Excel (pivot tables, lookups, advanced formulas), and other reporting or BI tools (e.g., Tableau, Power BI).
+  Healthcare Data Familiarity : Working knowledge of common healthcare datasets—such as EHR clinical data, medical/pharmacy claims, quality metrics, and patient eligibility data—along with familiarity with standard medical coding concepts.
+  Proactive Curiosity &amp; Problem-Solving:  Self-starter mentality with the analytical curiosity to dig beneath surface-level numbers, spot emerging risks or opportunities unprompted, and bring actionable findings to the table early.
+  Communication &amp; Collaboration : Strong written and verbal communication skills, with the ability to work effectively with both technical teammates and non-technical clinical or operational stakeholders.
+  Attention to Detail &amp; Compl iance: Careful QA habits, high standards for data accuracy, and a solid understanding of HIPAA and healthcare data privacy standards.
+  Process Improvement (Preferred) : Experience applying process improvement or Lean Six Sigma methodologies to standardize workflows and improve reporting efficiency.
+  Bluestone Benefits  :
+   Health Insurance
+ Dental Insurance
+ Vision Materials Insurance
+ Company paid Life Insurance
+ Company paid Short and Long-term Disability
+ Health Savings Account (with employer contribution)
+ Flexible Spending Account (FSA) 
+ Retirement plan with 4% matching contributions
+ Ten (10) paid holidays
+ Three weeks (15 Days) Paid Time Off (PTO)
+ Company sponsored cell phone, laptop and computer accessories
+ Pay Transparency
+$85,000—$95,000 USD</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Senior Healthcare Data Analyst\nCompany: Bluestone\nLocation: Stillwater, MN\nLink: https://www.linkedin.com/jobs/view/4503422793/\n\nJob description:\nBluestone delivers great outcomes by bringing exceptional care to patients living with complex, chronic conditions and disabilities. Our unique, robust model of care goes beyond primary care services \u2014 our multidisciplinary care teams collaborate with patients, their families and other healthcare providers to deliver care that is preventative, proactive and tailored to their unique needs.\nUsing an evidence-based approach focused on quality care management and data-driven medical decisions, Bluestone care teams collaborate to manage patients' chronic conditions, address social determinants of health, manage transitions to and from inpatient settings, provide behavioral health support and more. Under our model of care, Bluestone patients experienced 21% fewer ER visits, 36% fewer hospitalizations and 41% fewer hospital readmissions compared to patients with similar conditions and complexities over the same time period.\nOur care teams travel directly to patients who reside in Assisted Living, Memory Care and Group Home communities throughout Minnesota, Wisconsin and Florida and are supported by clinical operations and administrative colleagues who work remotely or at our corporate offices in Stillwater, Minnesota, and Tampa, Florida.\nOur success is only possible through the hard work of our employees who bring our core values of Dedication, Excellence, Collaboration and Caring to life every day.   Bluestone has been named to the Star Tribune's Top Workplace list for the 14th year in a row! Bluestone also achieved Top Workplace USA 2021-2026!   In 2022, Bluestone Accountable Care Organization (ACO) was the best performing ACO in the country as measured by the overall savings per Medicare beneficiary.\n Position Overview:\n The  Senior Healthcare Data Analyst  turns clinical, operational, and financial data into clear, actionable insights that support organizational decision-making across both fee-for-service and value-based care initiatives. Working alongside other senior analysts, technical teams, and operational leaders, you will use SQL, BigQuery, BI platforms (Looker, Looker Studio / Data Studio, and other reporting tools), and advanced spreadsheets (Google Sheets and Microsoft Excel) to query healthcare datasets, maintain standardized reporting, and deliver dashboards and analyses that improve patient care and business performance. Beyond fulfilling standard reporting requests, you will bring a proactive, inquisitive mindset\u2014actively monitoring trends, spotting anomalies, and surfacing potential clinical or operational issues to stakeholders before they escalate\n Schedule:  Full time position\n Location:  This is a remote, work-from-home position. Candidates MUST be based in one of Bluestone's core markets: Minnesota, Wisconsin, or Florida. Occasional travel to our downtown Stillwater, MN office may be required for key meetings.\n Salary:  $85,000 - $95,000 base compensation plus bonus. Salary will be commensurate with experience.\n Responsibilities  :\n  Reporting, Dashboards & Performance Analytics\n    Dashboarding, Spreadsheets & Visualization : Build, maintain, and enhance clear, user-friendly dashboards, automated workbooks, and standardized reports across Looker, Looker Studio (Data Studio), Google Sheets, Excel, and other reporting tools to track key clinical, operational, and financial metrics.\n  Proactive Insights & Early Issue Detection : Proactively monitor data trends and explore datasets without waiting to be asked\u2014identifying emerging bottlenecks, unusual utilization shifts, performance dips, or data anomalies early so teams can intervene before they become larger problems.\n  Hands-On Data Analysis : Write SQL queries against curated healthcare datasets and leverage spreadsheet modeling (e.g., pivot tables, complex formulas, connected sheets) to answer business questions, conduct ad-hoc analyses, and evaluate organizational initiatives and care delivery models.\n  Workflow Standardization : Streamline and document recurring reports, spreadsheet trackers, and analytical processes to improve efficiency and maintain consistent reporting across teams.\n  Clinical Quality, Utilization & Population Insights\n    Quality & Care Gap Reporting : Develop and maintain reporting and actionable trackers that monitor clinical quality measures, patient registries, and care gap opportunities to support front-line clinical and quality teams.\n  Utilization & Cost Trends : Analyze EHR and claims data to monitor healthcare utilization, cost trends, and risk adjustment performance, surfacing early warning signs and opportunities to improve care efficiency and patient outcomes.\n  Patient Panel Analytics : Track patient panel growth, eligibility trends, and population characteristics across markets and care teams.\n  Collaboration, Data Integrity & Compliance\n    Stakeholder Partnership : Partner with clinical, operational, finance, and leadership teams to understand reporting needs, define key performance indicators (KPIs), and translate data into clear takeaways and early recommendations\u2014collaborating with data engineering/development teams when backend data updates are needed.\n  Data Validation & QA : Perform routine quality assurance, reconciliation, and validation across clinical, administrative, and payer data outputs to catch discrepancies early and ensure accuracy and reliability.\n  Regulatory Compliance : Maintain compliance with HIPAA privacy standards and stay current on relevant healthcare reporting and regulatory guidelines. \n  Qualifications  :\n  Education/Certification/Experience\n   Bachelor's degree in Data Analytics, Health Informatics, Healthcare Administration, Statistics, Business, Computer Science, or a related field (or equivalent practical experience).\n 5+ years of progressive experience in data analytics or business intelligence, including strong hands-on experience in a healthcare provider, primary care, health plan, or value-based care setting\n  Knowledge/Skills/Abilities\n    SQL, BI & Spreadsheet Proficiency : Strong proficiency writing SQL queries to extract, join, and analyze data, paired with hands-on experience building dashboards and analytical outputs across Looker, Looker Studio (Google Data Studio), Google Sheets, Microsoft Excel (pivot tables, lookups, advanced formulas), and other reporting or BI tools (e.g., Tableau, Power BI).\n  Healthcare Data Familiarity : Working knowledge of common healthcare datasets\u2014such as EHR clinical data, medical/pharmacy claims, quality metrics, and patient eligibility data\u2014along with familiarity with standard medical coding concepts.\n  Proactive Curiosity & Problem-Solving:  Self-starter mentality with the analytical curiosity to dig beneath surface-level numbers, spot emerging risks or opportunities unprompted, and bring actionable findings to the table early.\n  Communication & Collaboration : Strong written and verbal communication skills, with the ability to work effectively with both technical teammates and non-technical clinical or operational stakeholders.\n  Attention to Detail & Compl iance: Careful QA habits, high standards for data accuracy, and a solid understanding of HIPAA and healthcare data privacy standards.\n  Process Improvement (Preferred) : Experience applying process improvement or Lean Six Sigma methodologies to standardize workflows and improve reporting efficiency.\n  Bluestone Benefits  :\n   Health Insurance\n Dental Insurance\n Vision Materials Insurance\n Company paid Life Insurance\n Company paid Short and Long-term Disability\n Health Savings Account (with employer contribution)\n Flexible Spending Account (FSA) \n Retirement plan with 4% matching contributions\n Ten (10) paid holidays\n Three weeks (15 Days) Paid Time Off (PTO)\n Company sponsored cell phone, laptop and computer accessories\n Pay Transparency\n$85,000\u2014$95,000 USD", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Senior%20Healthcare%20Data%20Analyst%0ACompany%3A%20Bluestone%0ALocation%3A%20Stillwater%2C%20MN%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4503422793/%0A%0AJob%20description%3A%0ABluestone%20delivers%20great%20outcomes%20by%20bringing%20exceptional%20care%20to%20patients%20living%20with%20complex%2C%20chronic%20conditions%20and%20disabilities.%20Our%20unique%2C%20robust%20model%20of%20care%20goes%20beyond%20primary%20care%20services%20%E2%80%94%20our%20multidisciplinary%20care%20teams%20collaborate%20with%20patients%2C%20their%20families%20and%20other%20healthcare%20providers%20to%20deliver%20care%20that%20is%20preventative%2C%20proactive%20and%20tailored%20to%20their%20unique%20needs.%0AUsing%20an%20evidence-based%20approach%20focused%20on%20quality%20care%20management%20and%20data-driven%20medical%20decisions%2C%20Bluestone%20care%20teams%20collaborate%20to%20manage%20patients%27%20chronic%20conditions%2C%20address%20social%20determinants%20of%20health%2C%20manage%20transitions%20to%20and%20from%20inpatient%20settings%2C%20provide%20behavioral%20health%20support%20and%20more.%20Under%20our%20model%20of%20care%2C%20Bluestone%20patients%20experienced%2021%25%20fewer%20ER%20visits%2C%2036%25%20fewer%20hospitalizations%20and%2041%25%20fewer%20hospital%20readmissions%20compared%20to%20patients%20with%20similar%20conditions%20and%20complexities%20over%20the%20same%20time%20period.%0AOur%20care%20teams%20travel%20directly%20to%20patients%20who%20reside%20in%20Assisted%20Living%2C%20Memory%20Care%20and%20Group%20Home%20communities%20throughout%20Minnesota%2C%20Wisconsin%20and%20Florida%20and%20are%20supported%20by%20clinical%20operations%20and%20administrative%20colleagues%20who%20work%20remotely%20or%20at%20our%20corporate%20offices%20in%20Stillwater%2C%20Minnesota%2C%20and%20Tampa%2C%20Florida.%0AOur%20success%20is%20only%20possible%20through%20the%20hard%20work%20of%20our%20employees%20who%20bring%20our%20core%20values%20of%20Dedication%2C%20Excellence%2C%20Collaboration%20and%20Caring%20to%20life%20every%20day.%20%20%20Bluestone%20has%20been%20named%20to%20the%20Star%20Tribune%27s%20Top%20Workplace%20list%20for%20the%2014th%20year%20in%20a%20row%21%20Bluestone%20also%20achieved%20Top%20Workplace%20USA%202021-2026%21%20%20%20In%202022%2C%20Bluestone%20Accountable%20Care%20Organization%20%28ACO%29%20was%20the%20best%20performing%20ACO%20in%20the%20country%20as%20measured%20by%20the%20overall%20savings%20per%20Medicare%20beneficiary.%0A%20Position%20Overview%3A%0A%20The%20%20Senior%20Healthcare%20Data%20Analyst%20%20turns%20clinical%2C%20operational%2C%20and%20financial%20data%20into%20clear%2C%20actionable%20insights%20that%20support%20organizational%20decision-making%20across%20both%20fee-for-service%20and%20value-based%20care%20initiatives.%20Working%20alongside%20other%20senior%20analysts%2C%20technical%20teams%2C%20and%20operational%20leaders%2C%20you%20will%20use%20SQL%2C%20BigQuery%2C%20BI%20platforms%20%28Looker%2C%20Looker%20Studio%20/%20Data%20Studio%2C%20and%20other%20reporting%20tools%29%2C%20and%20advanced%20spreadsheets%20%28Google%20Sheets%20and%20Microsoft%20Excel%29%20to%20query%20healthcare%20datasets%2C%20maintain%20standardized%20reporting%2C%20and%20deliver%20dashboards%20and%20analyses%20that%20improve%20patient%20care%20and%20business%20performance.%20Beyond%20fulfilling%20standard%20reporting%20requests%2C%20you%20will%20bring%20a%20proactive%2C%20inquisitive%20mindset%E2%80%94actively%20monitoring%20trends%2C%20spotting%20anomalies%2C%20and%20surfacing%20potential%20clinical%20or%20operational%20issues%20to%20stakeholders%20before%20they%20escalate%0A%20Schedule%3A%20%20Full%20time%20position%0A%20Location%3A%20%20This%20is%20a%20remote%2C%20work-from-home%20position.%20Candidates%20MUST%20be%20based%20in%20one%20of%20Bluestone%27s%20core%20markets%3A%20Minnesota%2C%20Wisconsin%2C%20or%20Florida.%20Occasional%20travel%20to%20our%20downtown%20Stillwater%2C%20MN%20office%20may%20be%20required%20for%20key%20meetings.%0A%20Salary%3A%20%20%2485%2C000%20-%20%2495%2C000%20base%20compensation%20plus%20bonus.%20Salary%20will%20be%20commensurate%20with%20experience.%0A%20Responsibilities%20%20%3A%0A%20%20Reporting%2C%20Dashboards%20%26%20Performance%20Analytics%0A%20%20%20%20Dashboarding%2C%20Spreadsheets%20%26%20Visualization%20%3A%20Build%2C%20maintain%2C%20and%20enhance%20clear%2C%20user-friendly%20dashboards%2C%20automated%20workbooks%2C%20and%20standardized%20reports%20across%20Looker%2C%20Looker%20Studio%20%28Data%20Studio%29%2C%20Google%20Sheets%2C%20Excel%2C%20and%20other%20reporting%20tools%20to%20track%20key%20clinical%2C%20operational%2C%20and%20financial%20metrics.%0A%20%20Proactive%20Insights%20%26%20Early%20Issue%20Detection%20%3A%20Proactively%20monitor%20data%20trends%20and%20explore%20datasets%20without%20waiting%20to%20be%20asked%E2%80%94identifying%20emerging%20bottlenecks%2C%20unusual%20utilization%20shifts%2C%20performance%20dips%2C%20or%20data%20anomalies%20early%20so%20teams%20can%20intervene%20before%20they%20become%20larger%20problems.%0A%20%20Hands-On%20Data%20Analysis%20%3A%20Write%20SQL%20queries%20against%20curated%20healthcare%20datasets%20and%20leverage%20spreadsheet%20modeling%20%28e.g.%2C%20pivot%20tables%2C%20complex%20formulas%2C%20connected%20sheets%29%20to%20answer%20business%20questions%2C%20conduct%20ad-hoc%20analyses%2C%20and%20evaluate%20organizational%20initiatives%20and%20care%20delivery%20models.%0A%20%20Workflow%20Standardization%20%3A%20Streamline%20and%20document%20recurring%20reports%2C%20spreadsheet%20trackers%2C%20and%20analytical%20processes%20to%20improve%20efficiency%20and%20maintain%20consistent%20reporting%20across%20teams.%0A%20%20Clinical%20Quality%2C%20Utilization%20%26%20Population%20Insights%0A%20%20%20%20Quality%20%26%20Care%20Gap%20Reporting%20%3A%20Develop%20and%20maintain%20reporting%20and%20actionable%20trackers%20that%20monitor%20clinical%20quality%20measures%2C%20patient%20registries%2C%20and%20care%20gap%20opportunities%20to%20support%20front-line%20clinical%20and%20quality%20teams.%0A%20%20Utilization%20%26%20Cost%20Trends%20%3A%20Analyze%20EHR%20and%20claims%20data%20to%20monitor%20healthcare%20utilization%2C%20cost%20trends%2C%20and%20risk%20adjustment%20performance%2C%20surfacing%20early%20warning%20signs%20and%20opportunities%20to%20improve%20care%20efficiency%20and%20patient%20outcomes.%0A%20%20Patient%20Panel%20Analytics%20%3A%20Track%20patient%20panel%20growth%2C%20eligibility%20trends%2C%20and%20population%20characteristics%20across%20markets%20and%20care%20teams.%0A%20%20Collaboration%2C%20Data%20Integrity%20%26%20Compliance%0A%20%20%20%20Stakeholder%20Partnership%20%3A%20Partner%20with%20clinical%2C%20operational%2C%20finance%2C%20and%20leadership%20teams%20to%20understand%20reporting%20needs%2C%20define%20key%20performance%20indicators%20%28KPIs%29%2C%20and%20translate%20data%20into%20clear%20takeaways%20and%20early%20recommendations%E2%80%94collaborating%20with%20data%20engineering/development%20teams%20when%20backend%20data%20updates%20are%20needed.%0A%20%20Data%20Validation%20%26%20QA%20%3A%20Perform%20routine%20quality%20assurance%2C%20reconciliation%2C%20and%20validation%20across%20clinical%2C%20administrative%2C%20and%20payer%20data%20outputs%20to%20catch%20discrepancies%20early%20and%20ensure%20accuracy%20and%20reliability.%0A%20%20Regulatory%20Compliance%20%3A%20Maintain%20compliance%20with%20HIPAA%20privacy%20standards%20and%20stay%20current%20on%20relevant%20healthcare%20reporting%20and%20regulatory%20guidelines.%20%0A%20%20Qualifications%20%20%3A%0A%20%20Education/Certification/Experience%0A%20%20%20Bachelor%27s%20degree%20in%20Data%20Analytics%2C%20Health%20Informatics%2C%20Healthcare%20Administration%2C%20Statistics%2C%20Business%2C%20Computer%20Science%2C%20or%20a%20related%20field%20%28or%20equivalent%20practical%20experience%29.%0A%205%2B%20years%20of%20progressive%20experience%20in%20data%20analytics%20or%20business%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "16d27961ac41";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
