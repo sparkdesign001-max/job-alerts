@@ -1,5 +1,21 @@
 [
 {
+"pid": "23e642622645",
+"title": "PHSO Senior Data Analyst FQHC",
+"company": "Baptist Health",
+"location": "Little Rock, AR",
+"intern": false,
+"alerted_at": 1797504611.173168
+},
+{
+"pid": "16105febce02",
+"title": "Clinical Informatics Specialist l",
+"company": "Baylor Scott & White Health",
+"location": "Austin, TX",
+"intern": false,
+"alerted_at": 1797504611.173168
+},
+{
 "pid": "cf67979a48db",
 "title": "Clinical Informatics Executive (Referral Management)",
 "company": "Oracle",
