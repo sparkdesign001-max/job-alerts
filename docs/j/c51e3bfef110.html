@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Research Data Analyst at University of California, San Francisco</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Research Data Analyst</h1>
+<p class="meta">University of California, San Francisco &middot; San Francisco, CA &middot; via LinkedIn &middot; alerted Dec 17, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4500866437/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Description
+ JOB SUMMARY
+The  Research Data Analyst  will join a collaborative and exciting team of researchers at the F.I. Proctor Foundation studying infectious/inflammatory eye diseases in the U.S. and internationally. Researchers at the F.I. Proctor Foundation conduct clinical trials and large epidemiological studies on ocular inflammatory diseases which can cause blindness. The epidemiological studies involve large administrative databases and multicenter clinical trials involve domestic and international collaboration. This position requires an employee with excellent communication and organizational skills who can be relied upon to play an integral role in implementing research studies (including international clinical trials). The incumbent will be asked to contribute to study design from a methodological standpoint, help with database creation, management and analysis, as well as to assist in the writing of grants, progress reports, and manuscripts. The incumbent will also conduct secondary analyses using existing data sources from prior studies. Responsibilities will also include communication with and coordination of collaborating sites, training investigators and study personnel, and being responsible for regulatory approvals. Travel to study sites may also be required for study implementation and monitoring.
+The employee should show a strong interest in clinical research and a desire to contribute to the state of knowledge on the prevention, treatment and correlates of disease. The incumbent must be able to multi-task, problem-solve, and apply creative solutions to new and unexpected situations at first with substantial supervision but gradually with more and more limited supervision. The employee must be able to communicate effectively verbally and through written materials with collaborators.
+ Department Summary
+ The F.I. Proctor Foundation for Research in Ophthalmology at UCSF is committed to engaging in research activities and providing state-of-the-art patient care that address infectious and inflammatory diseases that cause blindness. The mission is the prevention of blindness worldwide through research and teaching focused on infectious and inflammatory eye disease.
+ Qualifications
+  REQUIRED QUALIFICATION:
+   Bachelor&#x27;s degree in related area and/ or equivalent experience/ training
+ Working skills in analysis and consultation.
+ Skills to communicate complex information in a clear and concise manner both verbally and in writing.
+ Skills in project management.
+ Research skills at a level to evaluate alternate solutions and develop recommendations.
+ 2 or more years of study management experience and/or practical data analysis or related work experience
+ Experience with R statistical software packages
+ Working knowledge of research function.
+ Working skills in statistical analysis, systems programming, database design and data security measures.
+  Preferred Qualification
+   MPH in epidemiology, global health, or related field
+  About Us
+  About UCSF
+ The University of California, San Francisco (UCSF) is a leading university dedicated to promoting health worldwide through advanced biomedical research, graduate-level education in the life sciences and health professions, and excellence in patient care. It is the only campus in the 10-campus UC system dedicated exclusively to the health sciences. We bring together the world’s leading experts in nearly every area of health. We are home to five Nobel laureates who have advanced the understanding of cancer, neurodegenerative diseases, aging and stem cells.
+ Pride Values
+ UCSF is a diverse community made of people with many skills and talents. We seek candidates whose work experience or community service has prepared them to contribute to our commitment to professionalism, respect, integrity, diversity and excellence – also known as our PRIDE values .
+In addition to our PRIDE values, UCSF is committed to equity – both in how we deliver care as well as our workforce. We are committed to building a broadly diverse community, nurturing a culture that is welcoming and supportive, and engaging diverse ideas for the provision of culturally competent education, discovery, and patient care. Additional information about UCSF is available here .
+Join us to find a rewarding career contributing to improving healthcare worldwide.
+ Equal Employment Opportunity
+ The University of California is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, protected veteran status, or other protected status under state or federal law.
+ Salary Information
+ The final salary and offer components are subject to additional approvals based on UC policy.
+Your placement within the salary range is dependent on a number of factors including your work experience and internal equity within this position classification at UCSF. For positions that are represented by a labor union, placement within the salary range will be guided by the rules in the collective bargaining agreement.
+To learn more about the benefits of working at UCSF, including total compensation, please visit: https://ucnet.universityofcalifornia.edu/compensation-and-benefits/index.html</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Research Data Analyst\nCompany: University of California, San Francisco\nLocation: San Francisco, CA\nLink: https://www.linkedin.com/jobs/view/4500866437/\n\nJob description:\nJob Description\n JOB SUMMARY\nThe  Research Data Analyst  will join a collaborative and exciting team of researchers at the F.I. Proctor Foundation studying infectious/inflammatory eye diseases in the U.S. and internationally. Researchers at the F.I. Proctor Foundation conduct clinical trials and large epidemiological studies on ocular inflammatory diseases which can cause blindness. The epidemiological studies involve large administrative databases and multicenter clinical trials involve domestic and international collaboration. This position requires an employee with excellent communication and organizational skills who can be relied upon to play an integral role in implementing research studies (including international clinical trials). The incumbent will be asked to contribute to study design from a methodological standpoint, help with database creation, management and analysis, as well as to assist in the writing of grants, progress reports, and manuscripts. The incumbent will also conduct secondary analyses using existing data sources from prior studies. Responsibilities will also include communication with and coordination of collaborating sites, training investigators and study personnel, and being responsible for regulatory approvals. Travel to study sites may also be required for study implementation and monitoring.\nThe employee should show a strong interest in clinical research and a desire to contribute to the state of knowledge on the prevention, treatment and correlates of disease. The incumbent must be able to multi-task, problem-solve, and apply creative solutions to new and unexpected situations at first with substantial supervision but gradually with more and more limited supervision. The employee must be able to communicate effectively verbally and through written materials with collaborators.\n Department Summary\n The F.I. Proctor Foundation for Research in Ophthalmology at UCSF is committed to engaging in research activities and providing state-of-the-art patient care that address infectious and inflammatory diseases that cause blindness. The mission is the prevention of blindness worldwide through research and teaching focused on infectious and inflammatory eye disease.\n Qualifications\n  REQUIRED QUALIFICATION:\n   Bachelor's degree in related area and/ or equivalent experience/ training\n Working skills in analysis and consultation.\n Skills to communicate complex information in a clear and concise manner both verbally and in writing.\n Skills in project management.\n Research skills at a level to evaluate alternate solutions and develop recommendations.\n 2 or more years of study management experience and/or practical data analysis or related work experience\n Experience with R statistical software packages\n Working knowledge of research function.\n Working skills in statistical analysis, systems programming, database design and data security measures.\n  Preferred Qualification\n   MPH in epidemiology, global health, or related field\n  About Us\n  About UCSF\n The University of California, San Francisco (UCSF) is a leading university dedicated to promoting health worldwide through advanced biomedical research, graduate-level education in the life sciences and health professions, and excellence in patient care. It is the only campus in the 10-campus UC system dedicated exclusively to the health sciences. We bring together the world\u2019s leading experts in nearly every area of health. We are home to five Nobel laureates who have advanced the understanding of cancer, neurodegenerative diseases, aging and stem cells.\n Pride Values\n UCSF is a diverse community made of people with many skills and talents. We seek candidates whose work experience or community service has prepared them to contribute to our commitment to professionalism, respect, integrity, diversity and excellence \u2013 also known as our PRIDE values .\nIn addition to our PRIDE values, UCSF is committed to equity \u2013 both in how we deliver care as well as our workforce. We are committed to building a broadly diverse community, nurturing a culture that is welcoming and supportive, and engaging diverse ideas for the provision of culturally competent education, discovery, and patient care. Additional information about UCSF is available here .\nJoin us to find a rewarding career contributing to improving healthcare worldwide.\n Equal Employment Opportunity\n The University of California is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, protected veteran status, or other protected status under state or federal law.\n Salary Information\n The final salary and offer components are subject to additional approvals based on UC policy.\nYour placement within the salary range is dependent on a number of factors including your work experience and internal equity within this position classification at UCSF. For positions that are represented by a labor union, placement within the salary range will be guided by the rules in the collective bargaining agreement.\nTo learn more about the benefits of working at UCSF, including total compensation, please visit: https://ucnet.universityofcalifornia.edu/compensation-and-benefits/index.html", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Research%20Data%20Analyst%0ACompany%3A%20University%20of%20California%2C%20San%20Francisco%0ALocation%3A%20San%20Francisco%2C%20CA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4500866437/%0A%0AJob%20description%3A%0AJob%20Description%0A%20JOB%20SUMMARY%0AThe%20%20Research%20Data%20Analyst%20%20will%20join%20a%20collaborative%20and%20exciting%20team%20of%20researchers%20at%20the%20F.I.%20Proctor%20Foundation%20studying%20infectious/inflammatory%20eye%20diseases%20in%20the%20U.S.%20and%20internationally.%20Researchers%20at%20the%20F.I.%20Proctor%20Foundation%20conduct%20clinical%20trials%20and%20large%20epidemiological%20studies%20on%20ocular%20inflammatory%20diseases%20which%20can%20cause%20blindness.%20The%20epidemiological%20studies%20involve%20large%20administrative%20databases%20and%20multicenter%20clinical%20trials%20involve%20domestic%20and%20international%20collaboration.%20This%20position%20requires%20an%20employee%20with%20excellent%20communication%20and%20organizational%20skills%20who%20can%20be%20relied%20upon%20to%20play%20an%20integral%20role%20in%20implementing%20research%20studies%20%28including%20international%20clinical%20trials%29.%20The%20incumbent%20will%20be%20asked%20to%20contribute%20to%20study%20design%20from%20a%20methodological%20standpoint%2C%20help%20with%20database%20creation%2C%20management%20and%20analysis%2C%20as%20well%20as%20to%20assist%20in%20the%20writing%20of%20grants%2C%20progress%20reports%2C%20and%20manuscripts.%20The%20incumbent%20will%20also%20conduct%20secondary%20analyses%20using%20existing%20data%20sources%20from%20prior%20studies.%20Responsibilities%20will%20also%20include%20communication%20with%20and%20coordination%20of%20collaborating%20sites%2C%20training%20investigators%20and%20study%20personnel%2C%20and%20being%20responsible%20for%20regulatory%20approvals.%20Travel%20to%20study%20sites%20may%20also%20be%20required%20for%20study%20implementation%20and%20monitoring.%0AThe%20employee%20should%20show%20a%20strong%20interest%20in%20clinical%20research%20and%20a%20desire%20to%20contribute%20to%20the%20state%20of%20knowledge%20on%20the%20prevention%2C%20treatment%20and%20correlates%20of%20disease.%20The%20incumbent%20must%20be%20able%20to%20multi-task%2C%20problem-solve%2C%20and%20apply%20creative%20solutions%20to%20new%20and%20unexpected%20situations%20at%20first%20with%20substantial%20supervision%20but%20gradually%20with%20more%20and%20more%20limited%20supervision.%20The%20employee%20must%20be%20able%20to%20communicate%20effectively%20verbally%20and%20through%20written%20materials%20with%20collaborators.%0A%20Department%20Summary%0A%20The%20F.I.%20Proctor%20Foundation%20for%20Research%20in%20Ophthalmology%20at%20UCSF%20is%20committed%20to%20engaging%20in%20research%20activities%20and%20providing%20state-of-the-art%20patient%20care%20that%20address%20infectious%20and%20inflammatory%20diseases%20that%20cause%20blindness.%20The%20mission%20is%20the%20prevention%20of%20blindness%20worldwide%20through%20research%20and%20teaching%20focused%20on%20infectious%20and%20inflammatory%20eye%20disease.%0A%20Qualifications%0A%20%20REQUIRED%20QUALIFICATION%3A%0A%20%20%20Bachelor%27s%20degree%20in%20related%20area%20and/%20or%20equivalent%20experience/%20training%0A%20Working%20skills%20in%20analysis%20and%20consultation.%0A%20Skills%20to%20communicate%20complex%20information%20in%20a%20clear%20and%20concise%20manner%20both%20verbally%20and%20in%20writing.%0A%20Skills%20in%20project%20management.%0A%20Research%20skills%20at%20a%20level%20to%20evaluate%20alternate%20solutions%20and%20develop%20recommendations.%0A%202%20or%20more%20years%20of%20study%20management%20experience%20and/or%20practical%20data%20analysis%20or%20related%20work%20experience%0A%20Experience%20with%20R%20statistical%20software%20packages%0A%20Working%20knowledge%20of%20research%20function.%0A%20Working%20skills%20in%20statistical%20analysis%2C%20systems%20programming%2C%20database%20design%20and%20data%20security%20measures.%0A%20%20Preferred%20Qualification%0A%20%20%20MPH%20in%20epidemiology%2C%20global%20health%2C%20or%20related%20field%0A%20%20About%20Us%0A%20%20About%20UCSF%0A%20The%20University%20of%20California%2C%20San%20Francisco%20%28UCSF%29%20is%20a%20leading%20university%20dedicated%20to%20promoting%20health%20worldwide%20through%20advanced%20biomedical%20research%2C%20graduate-level%20education%20in%20the%20life%20sciences%20and%20health%20professions%2C%20and%20excellence%20in%20patient%20care.%20It%20is%20the%20only%20campus%20in%20the%2010-campus%20UC%20system%20dedicated%20exclusively%20to%20the%20health%20sciences.%20We%20bring%20together%20the%20world%E2%80%99s%20leading%20experts%20in%20nearly%20every%20area%20of%20health.%20We%20are%20home%20to%20five%20Nobel%20laureates%20who%20have%20advanced%20the%20understanding%20of%20cancer%2C%20neurodegenerative%20diseases%2C%20aging%20and%20stem%20cells.%0A%20Pride%20Values%0A%20UCSF%20is%20a%20diverse%20community%20made%20of%20people%20with%20many%20skills%20and%20talents.%20We%20seek%20candidates%20whose%20work%20experience%20or%20community%20service%20has%20prepared%20them%20to%20contribute%20to%20our%20commitment%20to%20professionalism%2C%20respect%2C%20integrity%2C%20diversity%20and%20excellence%20%E2%80%93%20also%20known%20as%20our%20PRIDE%20values%20.%0AIn%20addition%20to%20our%20PRIDE%20values%2C%20UCSF%20is%20committed%20to%20equity%20%E2%80%93%20both%20in%20how%20we%20deliver%20care%20as%20well%20as%20our%20workforce.%20We%20are%20committed%20to%20building%20a%20broadly%20diverse%20community%2C%20nurturing%20a%20culture%20that%20is%20welcoming%20and%20supportive%2C%20and%20engaging%20diverse%20ideas%20for%20the%20provision%20of%20culturally%20competent%20education%2C%20discovery%2C%20and%20patient%20care.%20Additional%20information%20about%20UCSF%20is%20available%20here%20.%0AJoin%20us%20to%20find%20a%20rewarding%20career%20contributing%20to%20improving%20healthcare%20worldwide.%0A%20Equal%20Employment%20Opportunity%0A%20The%20University%20of%20California%20is%20an%20Equal%20Opportunity%20Employer.%20All%20qualified%20applicants%20will%20receive%20consideration%20for%20employment%20without%20regard%20to%20race%2C%20color%2C%20religion%2C%20sex%2C%20sexual%20orientation%2C%20gender%20identity%2C%20national%20origin%2C%20disability%2C%20age%2C%20protected%20veteran%20status%2C%20or%20other%20protected%20status%20under%20state%20or%20federal%20law.%0A%20Salary%20Information%0A%20The%20final%20salary%20and%20offer%20components%20are%20subject%20to%20additional%20approvals%20based%20on%20UC%20policy.%0AYour%20placement%20within%20the%20salary%20range%20is%20dependent%20on%20a%20number%20of%20factors%20including%20your%20work%20experience%20and%20internal%20equity%20within%20this%20position%20classification%20at%20UCSF.%20For%20positions%20that%20are%20represented%20by%20a%20labor%20union%2C%20placement%20within%20the%20salary%20range%20will%20be%20guided%20by%20the%20rules%20in%20the%20collective%20bargaining%20agreement.%0ATo%20learn%20more%20about%20the%20benefits%20of%20working%20at%20UCSF%2C%20including%20total%20compensation%2C%20please%20visit%3A%20https%3A//ucnet.universityofcalifornia.edu/compensation-and-benefits/index.html"};
+const PID = "c51e3bfef110";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>

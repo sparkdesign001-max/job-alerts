@@ -1,5 +1,21 @@
 [
 {
+"pid": "037b0f1ae37e",
+"title": "Statistical Analyst - Department of Epidemiology",
+"company": "VCU School of Public Health",
+"location": "Richmond, VA",
+"intern": false,
+"alerted_at": 1797530483.947954
+},
+{
+"pid": "c51e3bfef110",
+"title": "Research Data Analyst",
+"company": "University of California, San Francisco",
+"location": "San Francisco, CA",
+"intern": false,
+"alerted_at": 1797530483.947954
+},
+{
 "pid": "1e0c23a6249c",
 "title": "Genomic Data Analyst / Statistical Geneticist",
 "company": "University of Pittsburgh",
