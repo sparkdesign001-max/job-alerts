@@ -1,5 +1,29 @@
 [
 {
+"pid": "80524c368e15",
+"title": "Research Assistant",
+"company": "Weill Cornell Medicine",
+"location": "New York, NY",
+"intern": false,
+"alerted_at": 1797587640.395915
+},
+{
+"pid": "a7c3f64d4f39",
+"title": "Business Intelligence - Health Data Analyst 133-2022",
+"company": "CommunityCare HMO Inc.",
+"location": "Tulsa, OK",
+"intern": false,
+"alerted_at": 1797587640.395915
+},
+{
+"pid": "83cddd2f5eda",
+"title": "Business Intelligence - Health Data Analyst 133-2023",
+"company": "CommunityCare HMO Inc.",
+"location": "Tulsa, OK",
+"intern": false,
+"alerted_at": 1797587640.395915
+},
+{
 "pid": "e1482c754ef8",
 "title": "Epic Clinical Analyst I or II",
 "company": "The University of Kansas Health System",
