@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Biostatistician - Biostatistics Analysis Center (BAC) at University of Pennsylvania</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Biostatistician - Biostatistics Analysis Center (BAC)</h1>
+<p class="meta">University of Pennsylvania &middot; Philadelphia, PA &middot; via LinkedIn &middot; alerted Dec 18, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4504167670/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">University Overview
+ The University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News &amp; World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn’s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Forbes who named Penn one of America’s Best Large Employers in 2023.
+Penn offers a unique working environment within the city of Philadelphia. The University is situated on a beautiful urban campus, with easy access to a range of educational, cultural, and recreational activities. With its historical significance and landmarks, lively cultural offerings, and wide variety of atmospheres, Philadelphia is the perfect place to call home for work and play.
+The University offers a competitive benefits package that includes excellent healthcare and tuition benefits for employees and their families, generous retirement benefits, a wide variety of professional development opportunities, supportive work and family benefits, a wealth of health and wellness programs and resources, and much more.
+ Posted Job Title
+ Biostatistician - Biostatistics Analysis Center (BAC)
+ Job Profile Title
+ Biostatistician
+ Job Description Summary
+ Develops and applies statistical theory and methods to support research in the life sciences. Contributes to study design, data analysis, and interpretation of results, and collaborates with investigators to ensure scientific rigor and meaningful outcomes in clinical, laboratory, or population-based studies.
+ Job Description
+  Job Responsibilities
+   Design, develop, test implement and document statistical programming in high-level software packages.
+ Conduct big data analysis projects (such as Medicare data)/Highly-complex, maximally-efficient modeling of such.
+ Development/designing new statistical analysis plans to align with the needs of a given project support research investigations.
+ Develop, document, and maintain analytical data files, with variables derived from primary databases, suitably structured for statistical analyses.
+ Manage statistical activities with research project managers.
+ Write and edit statistical methods sections of manuscripts and abstracts for presentations and publications.
+ Document methods and results through memoranda and reports communicating findings to project team members.
+ Perform data pulls as Honest Broker; oversees others doing same.
+ Other duties and responsibilities as assigned
+  Qualifications
+ Master&#x27;s degree in Biostatistics, Statistics, Data Science, Epidemiology, or a related quantitative field, with a minimum of 3 to 5 years of relevant experience, or an equivalent combination of education and experience required.
+  Demonstrated experience conducting statistical analyses on complex research datasets, including survival analysis, longitudinal data analysis, and a broad range of regression modeling techniques.
+ Experience working with electronic health record, clinical, or administrative data in a research environment preferred.
+ Proficiency in programming languages and analytical tools used for large-scale data management and analysis, including SAS, SQL, R, and/or Python.
+ Familiarity with Honest Broker processes and Databricks or similar cloud-based analytics platforms preferred.
+ Proven ability to collaborate effectively with investigators, clinicians, data scientists, and other multidisciplinary stakeholders.
+ Strong analytical and critical-thinking skills, with the ability to work independently, exercise sound judgment, and develop innovative solutions to complex research questions.
+ Excellent written and verbal communication skills, including the ability to explain statistical concepts to non-technical audiences.
+ Demonstrated organizational skills and ability to manage multiple projects simultaneously while adapting to changing priorities and deadlines.
+  Job Location - City, State
+ Philadelphia, Pennsylvania
+ Department / School
+ Perelman School of Medicine
+ Pay Range
+ $67,155.00 - $95,000.00 Annual Rate
+Salary offers are made based on the candidate’s qualifications, experience, skills, and education as they directly relate to the requirements of the position, and in alignment with salary ranges based on external market data for the job’s level. Internal organization and peer data at Penn are also considered.
+ Equal Opportunity Statement 
+ The University of Pennsylvania is an equal opportunity employer. Candidates are considered for employment without regard to race, color, sex, sexual orientation, religion, creed, national origin (including shared ancestry or ethnic characteristics), citizenship status, age, disability, veteran status or any class protected under applicable federal, state or local law.
+ Special Requirements
+ Background checks may be required after a conditional job offer is made. Consideration of the background check will be tailored to the requirements of the job.
+ University Benefits
+   Health, Life, and Flexible Spending Accounts: Penn offers comprehensive medical, prescription, behavioral health, dental, vision, and life insurance benefits to protect you and your family’s health and welfare. You can also use flexible spending accounts to pay for eligible health care and dependent care expenses with pre-tax dollars.
+ Tuition: Take advantage of Penn&#x27;s exceptional tuition benefits. You, your spouse, and your dependent children can get tuition assistance here at Penn. Your dependent children are also eligible for tuition assistance at other institutions.
+ Retirement: Penn offers generous retirement plans to help you save for your future. Penn’s Basic, Matching, and Supplemental retirement plans allow you to save for retirement on a pre-tax or Roth basis. Choose from a wide variety of investment options through TIAA and Vanguard.
+ Time Away from Work: Penn provides you with a substantial amount of time away from work during the course of the year. This allows you to relax, take vacations, attend to personal affairs, recover from illness or injury, spend time with family—whatever your personal needs may be.
+ Long-Term Care Insurance: In partnership with Genworth Financial, Penn offers faculty and staff (and your eligible family members) long-term care insurance to help you cover some of the costs of long-term care services received at home, in the community or in a nursing facility. If you apply when you’re newly hired, you won’t have to provide proof of good health or be subject to underwriting requirements. Eligible family members must always provide proof of good health and are subject to underwriting.
+ Wellness and Work-life Resources: Penn is committed to supporting our faculty and staff as they balance the competing demands of work and personal life. That’s why we offer a wide variety of programs and resources to help you care for your health, your family, and your work-life balance.
+ Professional and Personal Development: Penn provides an array of resources to help you advance yourself personally and professionally.
+ University Resources: As a member of the Penn community, you have access to a wide range of University resources as well as cultural and recreational activities. Take advantage of the University’s libraries and athletic facilities, or visit our arboretum and art galleries. There’s always something going on at Penn, whether it’s a new exhibit at the Penn Museum, the latest music or theater presentation at the Annenberg Center, or the Penn Relays at Franklin Field to name just a few examples. As a member of the Penn community, you’re right in the middle of the excitement—and you and your family can enjoy many of these activities for free.
+ Discounts and Special Services: From arts and entertainment to transportation and mortgages, you&#x27;ll find great deals for University faculty and staff. Not only do Penn arts and cultural centers and museums offer free and discounted admission and memberships to faculty and staff. You can also enjoy substantial savings on other goods and services such as new cars from Ford and General Motors, cellular phone service plans, movie tickets, and admission to theme parks.
+ Flexible Work Hours: Flexible work options offer creative approaches for completing work while promoting balance between work and personal commitments. These approaches involve use of non-traditional work hours, locations, and/or job structures.
+ Penn Home Ownership Services: Penn offers a forgivable loan for eligible employees interested in buying a home or currently residing in West Philadelphia, which can be used for closing costs or home improvements.
+ Adoption Assistance: Penn will reimburse eligible employees on qualified expenses in connection with the legal adoption of an eligible child, such as travel or court fees, for up to two adoptions in your household.
+  To learn more, please visit: https://www.hr.upenn.edu/PennHR/benefits-pay</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Biostatistician - Biostatistics Analysis Center (BAC)\nCompany: University of Pennsylvania\nLocation: Philadelphia, PA\nLink: https://www.linkedin.com/jobs/view/4504167670/\n\nJob description:\nUniversity Overview\n The University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News & World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn\u2019s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Forbes who named Penn one of America\u2019s Best Large Employers in 2023.\nPenn offers a unique working environment within the city of Philadelphia. The University is situated on a beautiful urban campus, with easy access to a range of educational, cultural, and recreational activities. With its historical significance and landmarks, lively cultural offerings, and wide variety of atmospheres, Philadelphia is the perfect place to call home for work and play.\nThe University offers a competitive benefits package that includes excellent healthcare and tuition benefits for employees and their families, generous retirement benefits, a wide variety of professional development opportunities, supportive work and family benefits, a wealth of health and wellness programs and resources, and much more.\n Posted Job Title\n Biostatistician - Biostatistics Analysis Center (BAC)\n Job Profile Title\n Biostatistician\n Job Description Summary\n Develops and applies statistical theory and methods to support research in the life sciences. Contributes to study design, data analysis, and interpretation of results, and collaborates with investigators to ensure scientific rigor and meaningful outcomes in clinical, laboratory, or population-based studies.\n Job Description\n  Job Responsibilities\n   Design, develop, test implement and document statistical programming in high-level software packages.\n Conduct big data analysis projects (such as Medicare data)/Highly-complex, maximally-efficient modeling of such.\n Development/designing new statistical analysis plans to align with the needs of a given project support research investigations.\n Develop, document, and maintain analytical data files, with variables derived from primary databases, suitably structured for statistical analyses.\n Manage statistical activities with research project managers.\n Write and edit statistical methods sections of manuscripts and abstracts for presentations and publications.\n Document methods and results through memoranda and reports communicating findings to project team members.\n Perform data pulls as Honest Broker; oversees others doing same.\n Other duties and responsibilities as assigned\n  Qualifications\n Master's degree in Biostatistics, Statistics, Data Science, Epidemiology, or a related quantitative field, with a minimum of 3 to 5 years of relevant experience, or an equivalent combination of education and experience required.\n  Demonstrated experience conducting statistical analyses on complex research datasets, including survival analysis, longitudinal data analysis, and a broad range of regression modeling techniques.\n Experience working with electronic health record, clinical, or administrative data in a research environment preferred.\n Proficiency in programming languages and analytical tools used for large-scale data management and analysis, including SAS, SQL, R, and/or Python.\n Familiarity with Honest Broker processes and Databricks or similar cloud-based analytics platforms preferred.\n Proven ability to collaborate effectively with investigators, clinicians, data scientists, and other multidisciplinary stakeholders.\n Strong analytical and critical-thinking skills, with the ability to work independently, exercise sound judgment, and develop innovative solutions to complex research questions.\n Excellent written and verbal communication skills, including the ability to explain statistical concepts to non-technical audiences.\n Demonstrated organizational skills and ability to manage multiple projects simultaneously while adapting to changing priorities and deadlines.\n  Job Location - City, State\n Philadelphia, Pennsylvania\n Department / School\n Perelman School of Medicine\n Pay Range\n $67,155.00 - $95,000.00 Annual Rate\nSalary offers are made based on the candidate\u2019s qualifications, experience, skills, and education as they directly relate to the requirements of the position, and in alignment with salary ranges based on external market data for the job\u2019s level. Internal organization and peer data at Penn are also considered.\n Equal Opportunity Statement \n The University of Pennsylvania is an equal opportunity employer. Candidates are considered for employment without regard to race, color, sex, sexual orientation, religion, creed, national origin (including shared ancestry or ethnic characteristics), citizenship status, age, disability, veteran status or any class protected under applicable federal, state or local law.\n Special Requirements\n Background checks may be required after a conditional job offer is made. Consideration of the background check will be tailored to the requirements of the job.\n University Benefits\n   Health, Life, and Flexible Spending Accounts: Penn offers comprehensive medical, prescription, behavioral health, dental, vision, and life insurance benefits to protect you and your family\u2019s health and welfare. You can also use flexible spending accounts to pay for eligible health care and dependent care expenses with pre-tax dollars.\n Tuition: Take advantage of Penn's exceptional tuition benefits. You, your spouse, and your dependent children can get tuition assistance here at Penn. Your dependent children are also eligible for tuition assistance at other institutions.\n Retirement: Penn offers generous retirement plans to help you save for your future. Penn\u2019s Basic, Matching, and Supplemental retirement plans allow you to save for retirement on a pre-tax or Roth basis. Choose from a wide variety of investment options through TIAA and Vanguard.\n Time Away from Work: Penn provides you with a substantial amount of time away from work during the course of the year. This allows you to relax, take vacations, attend to personal affairs, recover from illness or injury, spend time with family\u2014whatever your personal needs may be.\n Long-Term Care Insurance: In partnership with Genworth Financial, Penn offers faculty and staff (and your eligible family members) long-term care insurance to help you cover some of the costs of long-term care services received at home, in the community or in a nursing facility. If you apply when you\u2019re newly hired, you won\u2019t have to provide proof of good health or be subject to underwriting requirements. Eligible family members must always provide proof of good health and are subject to underwriting.\n Wellness and Work-life Resources: Penn is committed to supporting our faculty and staff as they balance the competing demands of work and personal life. That\u2019s why we offer a wide variety of programs and resources to help you care for your health, your family, and your work-life balance.\n Professional and Personal Development: Penn provides an array of resources to help you advance yourself personally and professionally.\n University Resources: As a member of the Penn community, you have access to a wide range of University resources as well as cultural and recreational activities. Take advantage of the University\u2019s libraries and athletic facilities, or visit our arboretum and art galleries. There\u2019s always something going on at Penn, whether it\u2019s a new exhibit at the Penn Museum, the latest music or theater presentation at the Annenberg Center, or the Penn Relays at Franklin Field to name just a few examples. As a member of the Penn community, you\u2019re right in the middle of the excitement\u2014and you and your family can enjoy many of these activities for free.\n Discounts and Special Services: From arts and entertainment to transportation and mortgages, you'll find great deals for University faculty and staff. Not only do Penn arts and cultural centers and museums offer free and discounted admission and memberships to faculty and staff. You can also enjoy substantial savings on other goods and services such as new cars from Ford and General Motors, cellular phone service plans, movie tickets, and admission to theme parks.\n Flexible Work Hours: Flexible work options offer creative approaches for completing work while promoting balance between work and personal commitments. These approaches involve use of non-traditional work hours, locations, and/or job structures.\n Penn Home Ownership Services: Penn offers a forgivable loan for eligible employees interested in buying a home or currently residing in West Philadelphia, which can be used for closing costs or home improvements.\n Adoption Assistance: Penn will reimburse eligible employees on qualified expenses in connection with the legal adoption of an eligible child, such as travel or court fees, for up to two adoptions in your household.\n  To learn more, please visit: https://www.hr.upenn.edu/PennHR/benefits-pay", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Biostatistician%20-%20Biostatistics%20Analysis%20Center%20%28BAC%29%0ACompany%3A%20University%20of%20Pennsylvania%0ALocation%3A%20Philadelphia%2C%20PA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4504167670/%0A%0AJob%20description%3A%0AUniversity%20Overview%0A%20The%20University%20of%20Pennsylvania%2C%20the%20largest%20private%20employer%20in%20Philadelphia%2C%20is%20a%20world-renowned%20leader%20in%20education%2C%20research%2C%20and%20innovation.%20This%20historic%2C%20Ivy%20League%20school%20consistently%20ranks%20among%20the%20top%2010%20universities%20in%20the%20annual%20U.S.%20News%20%26%20World%20Report%20survey.%20Penn%20has%2012%20highly-regarded%20schools%20that%20provide%20opportunities%20for%20undergraduate%2C%20graduate%20and%20continuing%20education%2C%20all%20influenced%20by%20Penn%E2%80%99s%20distinctive%20interdisciplinary%20approach%20to%20scholarship%20and%20learning.%20As%20an%20employer%20Penn%20has%20been%20ranked%20nationally%20on%20many%20occasions%20with%20the%20most%20recent%20award%20from%20Forbes%20who%20named%20Penn%20one%20of%20America%E2%80%99s%20Best%20Large%20Employers%20in%202023.%0APenn%20offers%20a%20unique%20working%20environment%20within%20the%20city%20of%20Philadelphia.%20The%20University%20is%20situated%20on%20a%20beautiful%20urban%20campus%2C%20with%20easy%20access%20to%20a%20range%20of%20educational%2C%20cultural%2C%20and%20recreational%20activities.%20With%20its%20historical%20significance%20and%20landmarks%2C%20lively%20cultural%20offerings%2C%20and%20wide%20variety%20of%20atmospheres%2C%20Philadelphia%20is%20the%20perfect%20place%20to%20call%20home%20for%20work%20and%20play.%0AThe%20University%20offers%20a%20competitive%20benefits%20package%20that%20includes%20excellent%20healthcare%20and%20tuition%20benefits%20for%20employees%20and%20their%20families%2C%20generous%20retirement%20benefits%2C%20a%20wide%20variety%20of%20professional%20development%20opportunities%2C%20supportive%20work%20and%20family%20benefits%2C%20a%20wealth%20of%20health%20and%20wellness%20programs%20and%20resources%2C%20and%20much%20more.%0A%20Posted%20Job%20Title%0A%20Biostatistician%20-%20Biostatistics%20Analysis%20Center%20%28BAC%29%0A%20Job%20Profile%20Title%0A%20Biostatistician%0A%20Job%20Description%20Summary%0A%20Develops%20and%20applies%20statistical%20theory%20and%20methods%20to%20support%20research%20in%20the%20life%20sciences.%20Contributes%20to%20study%20design%2C%20data%20analysis%2C%20and%20interpretation%20of%20results%2C%20and%20collaborates%20with%20investigators%20to%20ensure%20scientific%20rigor%20and%20meaningful%20outcomes%20in%20clinical%2C%20laboratory%2C%20or%20population-based%20studies.%0A%20Job%20Description%0A%20%20Job%20Responsibilities%0A%20%20%20Design%2C%20develop%2C%20test%20implement%20and%20document%20statistical%20programming%20in%20high-level%20software%20packages.%0A%20Conduct%20big%20data%20analysis%20projects%20%28such%20as%20Medicare%20data%29/Highly-complex%2C%20maximally-efficient%20modeling%20of%20such.%0A%20Development/designing%20new%20statistical%20analysis%20plans%20to%20align%20with%20the%20needs%20of%20a%20given%20project%20support%20research%20investigations.%0A%20Develop%2C%20document%2C%20and%20maintain%20analytical%20data%20files%2C%20with%20variables%20derived%20from%20primary%20databases%2C%20suitably%20structured%20for%20statistical%20analyses.%0A%20Manage%20statistical%20activities%20with%20research%20project%20managers.%0A%20Write%20and%20edit%20statistical%20methods%20sections%20of%20manuscripts%20and%20abstracts%20for%20presentations%20and%20publications.%0A%20Document%20methods%20and%20results%20through%20memoranda%20and%20reports%20communicating%20findings%20to%20project%20team%20members.%0A%20Perform%20data%20pulls%20as%20Honest%20Broker%3B%20oversees%20others%20doing%20same.%0A%20Other%20duties%20and%20responsibilities%20as%20assigned%0A%20%20Qualifications%0A%20Master%27s%20degree%20in%20Biostatistics%2C%20Statistics%2C%20Data%20Science%2C%20Epidemiology%2C%20or%20a%20related%20quantitative%20field%2C%20with%20a%20minimum%20of%203%20to%205%20years%20of%20relevant%20experience%2C%20or%20an%20equivalent%20combination%20of%20education%20and%20experience%20required.%0A%20%20Demonstrated%20experience%20conducting%20statistical%20analyses%20on%20complex%20research%20datasets%2C%20including%20survival%20analysis%2C%20longitudinal%20data%20analysis%2C%20and%20a%20broad%20range%20of%20regression%20modeling%20techniques.%0A%20Experience%20working%20with%20electronic%20health%20record%2C%20clinical%2C%20or%20administrative%20data%20in%20a%20research%20environment%20preferred.%0A%20Proficiency%20in%20programming%20languages%20and%20analytical%20tools%20used%20for%20large-scale%20data%20management%20and%20analysis%2C%20including%20SAS%2C%20SQL%2C%20R%2C%20and/or%20Python.%0A%20Familiarity%20with%20Honest%20Broker%20processes%20and%20Databricks%20or%20similar%20cloud-based%20analytics%20platforms%20preferred.%0A%20Proven%20ability%20to%20collaborate%20effectively%20with%20investigators%2C%20clinicians%2C%20data%20scientists%2C%20and%20other%20multidisciplinary%20stakeholders.%0A%20Strong%20analytical%20and%20critical-thinking%20skills%2C%20with%20the%20ability%20to%20work%20independently%2C%20exercise%20sound%20judgment%2C%20and%20develop%20innovative%20solutions%20to%20complex%20research%20questions.%0A%20Excellent%20written%20and%20verbal%20communication%20skills%2C%20including%20the%20ability%20to%20explain%20statistical%20concepts%20to%20non-technical%20audiences.%0A%20Demonstrated%20organizational%20skills%20and%20ability%20to%20manage%20multiple%20projects%20simultaneously%20while%20adapting%20to%20changing%20priorities%20and%20deadlines.%0A%20%20Job%20Location%20-%20City%2C%20State%0A%20Philadelphia%2C%20Pennsylvania%0A%20Department%20/%20School%0A%20Perelman%20School%20of%20Medicine%0A%20Pay%20Range%0A%20%2467%2C155.00%20-%20%2495%2C000.00%20Annual%20Rate%0ASalary%20offers%20are%20made%20based%20on%20the%20candidate%E2%80%99s%20qualifications%2C%20experience%2C%20skills%2C%20and%20education%20as%20they%20directly%20relate%20to%20the%20requirements%20of%20the%20position%2C%20and%20in%20alignment%20with%20salary%20ranges%20based%20on%20external%20market%20data%20for%20the%20job%E2%80%99s%20level.%20Internal%20organization%20and%20peer%20data%20at%20Penn%20are%20also%20considered.%0A%20Equal%20Opportunity%20Statement%20%0A%20The%20University%20of%20Pennsylvania%20is%20an%20equal%20opportunity%20employer.%20Candidates%20are%20considered%20for%20employment%20without%20regard%20to%20race%2C%20color%2C%20sex%2C%20sexual%20orientation%2C%20religion%2C%20creed%2C%20national%20origin%20%28including%20shared%20ancestry%20or%20ethnic%20characteristics%29%2C%20citizenship%20status%2C%20age%2C%20disability%2C%20veteran%20status%20or%20any%20class%20protected%20under%20applicable%20federal%2C%20state%20or%20local%20law.%0A%20Special%20Requirements%0A%20Background%20checks%20may%20be%20required%20after%20a%20conditional%20job%20offer%20is%20made.%20Consideration%20of%20the%20background%20check%20will%20be%20tailored%20to%20the%20requirements%20of%20the%20job.%0A%20University%20Benefits%0A%20%20%20Health%2C%20Life%2C%20and%20Flexible%20Spending%20Accounts%3A%20Penn%20offers%20comprehensive%20medical%2C%20prescription%2C%20behavioral%20health%2C%20dental%2C%20vision%2C%20and%20life%20insurance%20benefits%20to%20protect%20you%20and%20your%20family%E2%80%99s%20health%20and%20welfare.%20You%20can%20also%20use%20flexible%20spending%20accounts%20to%20pay%20for%20eligible%20health%20care%20and%20dependent%20care%20expenses%20with%20pre-tax%20dollars.%0A%20Tuition%3A%20Take%20advantage%20of%20Penn%27s%20exceptional%20tuition%20benefits.%20You%2C%20your%20spouse%2C%20and%20your%20dependent%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "f0682bfa5f8f";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>

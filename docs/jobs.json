@@ -1,5 +1,45 @@
 [
 {
+"pid": "0a19500e8b11",
+"title": "Senior Biostatistician",
+"company": "Baylor College of Medicine",
+"location": "Houston, TX",
+"intern": false,
+"alerted_at": 1797633340.9219124
+},
+{
+"pid": "935df610a7fc",
+"title": "Sr. Data Scientist",
+"company": "Cohere Health",
+"location": "United States",
+"intern": false,
+"alerted_at": 1797633340.9219124
+},
+{
+"pid": "f0682bfa5f8f",
+"title": "Biostatistician - Biostatistics Analysis Center (BAC)",
+"company": "University of Pennsylvania",
+"location": "Philadelphia, PA",
+"intern": false,
+"alerted_at": 1797633340.9219124
+},
+{
+"pid": "813ae1f1c9f6",
+"title": "Data Analyst",
+"company": "Guardant Health",
+"location": "Union City, CA",
+"intern": false,
+"alerted_at": 1797633340.9219124
+},
+{
+"pid": "e2b8ed6d0d38",
+"title": "Senior Clinical Informaticist, Research & AI",
+"company": "Dandelion Health",
+"location": "United States",
+"intern": false,
+"alerted_at": 1797633340.9219124
+},
+{
 "pid": "9dc7275cba33",
 "title": "Sports Science Data Analyst",
 "company": "University of Oregon",

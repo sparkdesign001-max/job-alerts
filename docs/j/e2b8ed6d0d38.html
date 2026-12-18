@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Senior Clinical Informaticist, Research &amp; AI at Dandelion Health</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Senior Clinical Informaticist, Research &amp; AI</h1>
+<p class="meta">Dandelion Health &middot; United States &middot; via LinkedIn &middot; alerted Dec 18, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4504175482/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Our Team
+ Dandelion Health unlocks a layer of unexplored clinical depth that has been previously inaccessible at scale. By combining all the raw multimodal data from community health systems with validated AI models, we deliver regulatory-grade scientific insights and products that give teams the evidence to design better trials, enroll the right patients, and generate AI-powered insights that drive confident decisions across the development and commercial lifecycle.
+ Role Overview
+ As our Senior Clinical Informaticist, you&#x27;ll be the clinical voice in our customer conversations. You&#x27;ll help life sciences sponsors, AI developers, and academic and health system researchers use Dandelion&#x27;s real-world data. Most have never had access to data like ours, so you&#x27;ll help them see what&#x27;s possible, what real-world data can and can&#x27;t tell them, and how to get the most out of it.
+You&#x27;ll own the clinical informatics work on your projects, from early feasibility and dataset design through delivery and interpretation. That includes designing real-world evidence studies, translating trial protocols into computable criteria, and evaluating how clinical AI algorithms perform and what impact they have. As the first hire on the Clinical Solutions team, you&#x27;ll work across our commercial, data science, and research teams, and you&#x27;ll escalate key decisions on clinical validity, study design, and data limitations to the SVP of Clinical Solutions.
+ Key Responsibilities  Qualifications
+    Customer engagement and dataset feasibility
+ Partner with Business Development and the SVP of Clinical Solutions on discovery calls. Clarify the research question or intended data use, target population, data requirements, and the decision the customer or research partner needs to make. 
+ Independently query Dandelion’s data to estimate cohort sizes and assess variable availability, missingness, longitudinal follow-up, and coverage of relevant modalities, including clinical notes, imaging, and physiologic waveforms. 
+ Prepare and present feasibility reports, study concepts, and proposals. Draft or review clinical and data specifications in sales materials and statements of work. Explain assumptions, data limitations, and how they affect what the proposed work can deliver. 
+  Life sciences study design and trial enablement
+ Translate sponsor questions and trial protocols into specifications for the Data Analytics and Data Science teams. Define eligibility criteria, cohort phenotypes, index dates, observation windows, exposures, endpoints, and outcomes. 
+ Support trial feasibility, simulation, and Precision Trial Design by mapping eligibility criteria to available data, identifying criteria that require proxies or clinical abstraction, and quantifying how alternative definitions affect cohort size and composition. 
+ Review source records and preliminary outputs to assess whether derived measures such as disease severity, progression, lines of therapy, and clinical events reflect the intended clinical concepts. 
+  AI developer dataset design, validation, and impact analysis
+ Translate an algorithm’s intended use and clinical workflow into dataset requirements. Define target populations, care settings, data modalities, labels, and sampling criteria for model development, testing, and external validation. Assess whether available data cover the populations and settings where the algorithm would be used. 
+ Assist the Data Science team with the design and conduct of clinical validation studies. Define reference standards, performance metrics, and relevant subgroups. Review disagreements with reference assessments and explain how case mix and data capture affect performance across sites and populations. 
+  Evidence generation and academic research partnerships
+ Work with academic researchers, health system partners, and Dandelion’s evidence generation team to refine research questions, identify suitable data, and assess whether sample size, variable coverage, and follow-up support the proposed analyses. 
+ Translate research protocols into dataset specifications covering cohort criteria, variables, endpoints, and observation windows. Work with data teams to verify delivered datasets and help collaborators interpret findings in the context of clinical practice and data capture. 
+ Contribute to study protocols, analysis plans, abstracts, posters, presentations, and manuscripts. Review clinical definitions, methods, interpretation, and limitations. 
+  Required
+   Licensed clinician (MD/DO preferred; NPs and PAs with clinical informatics experience also considered). 
+ Demonstrated hands-on clinical informatics experience translating clinical concepts and research questions into computable eligibility criteria, phenotypes, endpoints, and derived variables, and validating those definitions against source records. 
+ Proficiency in SQL or Python and experience independently querying longitudinal EHR data to build cohorts and assess data coverage, missingness, and follow-up. 
+ Experience designing or conducting real-world evidence studies, observational research, trial feasibility studies, or clinical AI evaluations. 
+ Familiarity with clinical trial design concepts. 
+ Strong scientific writing and communication skills, including the ability to explain methods, results, and data limitations to clinical, technical, research, and commercial audiences. 
+  Preferred
+   Experience at a health tech, real-world data, or life sciences company, or working with life sciences sponsors, AI developers, academic researchers, or health system research teams. 
+ Clinical informatics fellowship training or board certification in clinical informatics. 
+ Experience with clinical AI validation or impact evaluation, multimodal dataset development, trial simulation, clinical abstraction, or scientific publications. 
+  Team Benefits
+   Remote work and flexible hours, with meetings kept to a healthy minimum
+ Comprehensive benefits including medical, dental, vision, PTO, sick days and more
+ Professional development days to build your skills
+ A collegial, academically minded culture that values inquiry and problem solving, with startup speed and flexibility
+ A great balance of focused project time and easy access to teammates for collaboration
+ A mission-driven company focused on improving patient care
+ Compensation Range: $160K - $200K</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Senior Clinical Informaticist, Research & AI\nCompany: Dandelion Health\nLocation: United States\nLink: https://www.linkedin.com/jobs/view/4504175482/\n\nJob description:\nOur Team\n Dandelion Health unlocks a layer of unexplored clinical depth that has been previously inaccessible at scale. By combining all the raw multimodal data from community health systems with validated AI models, we deliver regulatory-grade scientific insights and products that give teams the evidence to design better trials, enroll the right patients, and generate AI-powered insights that drive confident decisions across the development and commercial lifecycle.\n Role Overview\n As our Senior Clinical Informaticist, you'll be the clinical voice in our customer conversations. You'll help life sciences sponsors, AI developers, and academic and health system researchers use Dandelion's real-world data. Most have never had access to data like ours, so you'll help them see what's possible, what real-world data can and can't tell them, and how to get the most out of it.\nYou'll own the clinical informatics work on your projects, from early feasibility and dataset design through delivery and interpretation. That includes designing real-world evidence studies, translating trial protocols into computable criteria, and evaluating how clinical AI algorithms perform and what impact they have. As the first hire on the Clinical Solutions team, you'll work across our commercial, data science, and research teams, and you'll escalate key decisions on clinical validity, study design, and data limitations to the SVP of Clinical Solutions.\n Key Responsibilities  Qualifications\n    Customer engagement and dataset feasibility\n Partner with Business Development and the SVP of Clinical Solutions on discovery calls. Clarify the research question or intended data use, target population, data requirements, and the decision the customer or research partner needs to make. \n Independently query Dandelion\u2019s data to estimate cohort sizes and assess variable availability, missingness, longitudinal follow-up, and coverage of relevant modalities, including clinical notes, imaging, and physiologic waveforms. \n Prepare and present feasibility reports, study concepts, and proposals. Draft or review clinical and data specifications in sales materials and statements of work. Explain assumptions, data limitations, and how they affect what the proposed work can deliver. \n  Life sciences study design and trial enablement\n Translate sponsor questions and trial protocols into specifications for the Data Analytics and Data Science teams. Define eligibility criteria, cohort phenotypes, index dates, observation windows, exposures, endpoints, and outcomes. \n Support trial feasibility, simulation, and Precision Trial Design by mapping eligibility criteria to available data, identifying criteria that require proxies or clinical abstraction, and quantifying how alternative definitions affect cohort size and composition. \n Review source records and preliminary outputs to assess whether derived measures such as disease severity, progression, lines of therapy, and clinical events reflect the intended clinical concepts. \n  AI developer dataset design, validation, and impact analysis\n Translate an algorithm\u2019s intended use and clinical workflow into dataset requirements. Define target populations, care settings, data modalities, labels, and sampling criteria for model development, testing, and external validation. Assess whether available data cover the populations and settings where the algorithm would be used. \n Assist the Data Science team with the design and conduct of clinical validation studies. Define reference standards, performance metrics, and relevant subgroups. Review disagreements with reference assessments and explain how case mix and data capture affect performance across sites and populations. \n  Evidence generation and academic research partnerships\n Work with academic researchers, health system partners, and Dandelion\u2019s evidence generation team to refine research questions, identify suitable data, and assess whether sample size, variable coverage, and follow-up support the proposed analyses. \n Translate research protocols into dataset specifications covering cohort criteria, variables, endpoints, and observation windows. Work with data teams to verify delivered datasets and help collaborators interpret findings in the context of clinical practice and data capture. \n Contribute to study protocols, analysis plans, abstracts, posters, presentations, and manuscripts. Review clinical definitions, methods, interpretation, and limitations. \n  Required\n   Licensed clinician (MD/DO preferred; NPs and PAs with clinical informatics experience also considered). \n Demonstrated hands-on clinical informatics experience translating clinical concepts and research questions into computable eligibility criteria, phenotypes, endpoints, and derived variables, and validating those definitions against source records. \n Proficiency in SQL or Python and experience independently querying longitudinal EHR data to build cohorts and assess data coverage, missingness, and follow-up. \n Experience designing or conducting real-world evidence studies, observational research, trial feasibility studies, or clinical AI evaluations. \n Familiarity with clinical trial design concepts. \n Strong scientific writing and communication skills, including the ability to explain methods, results, and data limitations to clinical, technical, research, and commercial audiences. \n  Preferred\n   Experience at a health tech, real-world data, or life sciences company, or working with life sciences sponsors, AI developers, academic researchers, or health system research teams. \n Clinical informatics fellowship training or board certification in clinical informatics. \n Experience with clinical AI validation or impact evaluation, multimodal dataset development, trial simulation, clinical abstraction, or scientific publications. \n  Team Benefits\n   Remote work and flexible hours, with meetings kept to a healthy minimum\n Comprehensive benefits including medical, dental, vision, PTO, sick days and more\n Professional development days to build your skills\n A collegial, academically minded culture that values inquiry and problem solving, with startup speed and flexibility\n A great balance of focused project time and easy access to teammates for collaboration\n A mission-driven company focused on improving patient care\n Compensation Range: $160K - $200K", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Senior%20Clinical%20Informaticist%2C%20Research%20%26%20AI%0ACompany%3A%20Dandelion%20Health%0ALocation%3A%20United%20States%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4504175482/%0A%0AJob%20description%3A%0AOur%20Team%0A%20Dandelion%20Health%20unlocks%20a%20layer%20of%20unexplored%20clinical%20depth%20that%20has%20been%20previously%20inaccessible%20at%20scale.%20By%20combining%20all%20the%20raw%20multimodal%20data%20from%20community%20health%20systems%20with%20validated%20AI%20models%2C%20we%20deliver%20regulatory-grade%20scientific%20insights%20and%20products%20that%20give%20teams%20the%20evidence%20to%20design%20better%20trials%2C%20enroll%20the%20right%20patients%2C%20and%20generate%20AI-powered%20insights%20that%20drive%20confident%20decisions%20across%20the%20development%20and%20commercial%20lifecycle.%0A%20Role%20Overview%0A%20As%20our%20Senior%20Clinical%20Informaticist%2C%20you%27ll%20be%20the%20clinical%20voice%20in%20our%20customer%20conversations.%20You%27ll%20help%20life%20sciences%20sponsors%2C%20AI%20developers%2C%20and%20academic%20and%20health%20system%20researchers%20use%20Dandelion%27s%20real-world%20data.%20Most%20have%20never%20had%20access%20to%20data%20like%20ours%2C%20so%20you%27ll%20help%20them%20see%20what%27s%20possible%2C%20what%20real-world%20data%20can%20and%20can%27t%20tell%20them%2C%20and%20how%20to%20get%20the%20most%20out%20of%20it.%0AYou%27ll%20own%20the%20clinical%20informatics%20work%20on%20your%20projects%2C%20from%20early%20feasibility%20and%20dataset%20design%20through%20delivery%20and%20interpretation.%20That%20includes%20designing%20real-world%20evidence%20studies%2C%20translating%20trial%20protocols%20into%20computable%20criteria%2C%20and%20evaluating%20how%20clinical%20AI%20algorithms%20perform%20and%20what%20impact%20they%20have.%20As%20the%20first%20hire%20on%20the%20Clinical%20Solutions%20team%2C%20you%27ll%20work%20across%20our%20commercial%2C%20data%20science%2C%20and%20research%20teams%2C%20and%20you%27ll%20escalate%20key%20decisions%20on%20clinical%20validity%2C%20study%20design%2C%20and%20data%20limitations%20to%20the%20SVP%20of%20Clinical%20Solutions.%0A%20Key%20Responsibilities%20%20Qualifications%0A%20%20%20%20Customer%20engagement%20and%20dataset%20feasibility%0A%20Partner%20with%20Business%20Development%20and%20the%20SVP%20of%20Clinical%20Solutions%20on%20discovery%20calls.%20Clarify%20the%20research%20question%20or%20intended%20data%20use%2C%20target%20population%2C%20data%20requirements%2C%20and%20the%20decision%20the%20customer%20or%20research%20partner%20needs%20to%20make.%20%0A%20Independently%20query%20Dandelion%E2%80%99s%20data%20to%20estimate%20cohort%20sizes%20and%20assess%20variable%20availability%2C%20missingness%2C%20longitudinal%20follow-up%2C%20and%20coverage%20of%20relevant%20modalities%2C%20including%20clinical%20notes%2C%20imaging%2C%20and%20physiologic%20waveforms.%20%0A%20Prepare%20and%20present%20feasibility%20reports%2C%20study%20concepts%2C%20and%20proposals.%20Draft%20or%20review%20clinical%20and%20data%20specifications%20in%20sales%20materials%20and%20statements%20of%20work.%20Explain%20assumptions%2C%20data%20limitations%2C%20and%20how%20they%20affect%20what%20the%20proposed%20work%20can%20deliver.%20%0A%20%20Life%20sciences%20study%20design%20and%20trial%20enablement%0A%20Translate%20sponsor%20questions%20and%20trial%20protocols%20into%20specifications%20for%20the%20Data%20Analytics%20and%20Data%20Science%20teams.%20Define%20eligibility%20criteria%2C%20cohort%20phenotypes%2C%20index%20dates%2C%20observation%20windows%2C%20exposures%2C%20endpoints%2C%20and%20outcomes.%20%0A%20Support%20trial%20feasibility%2C%20simulation%2C%20and%20Precision%20Trial%20Design%20by%20mapping%20eligibility%20criteria%20to%20available%20data%2C%20identifying%20criteria%20that%20require%20proxies%20or%20clinical%20abstraction%2C%20and%20quantifying%20how%20alternative%20definitions%20affect%20cohort%20size%20and%20composition.%20%0A%20Review%20source%20records%20and%20preliminary%20outputs%20to%20assess%20whether%20derived%20measures%20such%20as%20disease%20severity%2C%20progression%2C%20lines%20of%20therapy%2C%20and%20clinical%20events%20reflect%20the%20intended%20clinical%20concepts.%20%0A%20%20AI%20developer%20dataset%20design%2C%20validation%2C%20and%20impact%20analysis%0A%20Translate%20an%20algorithm%E2%80%99s%20intended%20use%20and%20clinical%20workflow%20into%20dataset%20requirements.%20Define%20target%20populations%2C%20care%20settings%2C%20data%20modalities%2C%20labels%2C%20and%20sampling%20criteria%20for%20model%20development%2C%20testing%2C%20and%20external%20validation.%20Assess%20whether%20available%20data%20cover%20the%20populations%20and%20settings%20where%20the%20algorithm%20would%20be%20used.%20%0A%20Assist%20the%20Data%20Science%20team%20with%20the%20design%20and%20conduct%20of%20clinical%20validation%20studies.%20Define%20reference%20standards%2C%20performance%20metrics%2C%20and%20relevant%20subgroups.%20Review%20disagreements%20with%20reference%20assessments%20and%20explain%20how%20case%20mix%20and%20data%20capture%20affect%20performance%20across%20sites%20and%20populations.%20%0A%20%20Evidence%20generation%20and%20academic%20research%20partnerships%0A%20Work%20with%20academic%20researchers%2C%20health%20system%20partners%2C%20and%20Dandelion%E2%80%99s%20evidence%20generation%20team%20to%20refine%20research%20questions%2C%20identify%20suitable%20data%2C%20and%20assess%20whether%20sample%20size%2C%20variable%20coverage%2C%20and%20follow-up%20support%20the%20proposed%20analyses.%20%0A%20Translate%20research%20protocols%20into%20dataset%20specifications%20covering%20cohort%20criteria%2C%20variables%2C%20endpoints%2C%20and%20observation%20windows.%20Work%20with%20data%20teams%20to%20verify%20delivered%20datasets%20and%20help%20collaborators%20interpret%20findings%20in%20the%20context%20of%20clinical%20practice%20and%20data%20capture.%20%0A%20Contribute%20to%20study%20protocols%2C%20analysis%20plans%2C%20abstracts%2C%20posters%2C%20presentations%2C%20and%20manuscripts.%20Review%20clinical%20definitions%2C%20methods%2C%20interpretation%2C%20and%20limitations.%20%0A%20%20Required%0A%20%20%20Licensed%20clinician%20%28MD/DO%20preferred%3B%20NPs%20and%20PAs%20with%20clinical%20informatics%20experience%20also%20considered%29.%20%0A%20Demonstrated%20hands-on%20clinical%20informatics%20experience%20translating%20clinical%20concepts%20and%20research%20questions%20into%20computable%20eligibility%20criteria%2C%20phenotypes%2C%20endpoints%2C%20and%20derived%20variables%2C%20and%20validating%20those%20definitions%20against%20source%20records.%20%0A%20Proficiency%20in%20SQL%20or%20Python%20and%20experience%20independently%20querying%20longitudinal%20EHR%20data%20to%20build%20cohorts%20and%20assess%20data%20coverage%2C%20missingness%2C%20and%20follow-up.%20%0A%20Experience%20designing%20or%20conducting%20real-world%20evidence%20studies%2C%20observational%20research%2C%20trial%20feasibility%20studies%2C%20or%20clinical%20AI%20evaluations.%20%0A%20Familiarity%20with%20clinical%20trial%20design%20concepts.%20%0A%20Strong%20scientific%20writing%20and%20communication%20skills%2C%20including%20the%20ability%20to%20explain%20methods%2C%20results%2C%20and%20data%20limitations%20to%20clinical%2C%20technical%2C%20research%2C%20and%20commercial%20audiences.%20%0A%20%20Preferred%0A%20%20%20Experience%20at%20a%20health%20tech%2C%20real-world%20data%2C%20or%20life%20sciences%20company%2C%20or%20working%20with%20life%20sciences%20sponsors%2C%20AI%20developers%2C%20academic%20researchers%2C%20or%20health%20system%20research%20teams.%20%0A%20Clinical%20informatics%20fellowship%20training%20or%20board%20certification%20in%20clinical%20informatics.%20%0A%20Experience%20with%20clinical%20AI%20validation%20or%20impact%20evaluation%2C%20multimodal%20dataset%20development%2C%20trial%20simulation%2C%20clinical%20abstraction%2C%20or%20scientific%20publications.%20%0A%20%20Team%20Benefits%0A%20%20%20Remote%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "e2b8ed6d0d38";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
