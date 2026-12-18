@@ -1,5 +1,13 @@
 [
 {
+"pid": "3ea3f8154eec",
+"title": "Clinical Informaticist",
+"company": "Aledade",
+"location": "Austin, TX",
+"intern": false,
+"alerted_at": 1797602090.883641
+},
+{
 "pid": "f6f7e320ae23",
 "title": "Senior Analytics Engineer, Clinical Quality and Outcomes",
 "company": "LifeStance Health",
