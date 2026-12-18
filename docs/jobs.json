@@ -1,5 +1,13 @@
 [
 {
+"pid": "5cf59df63282",
+"title": "Mgr Clinical Informatics 1",
+"company": "Baylor Scott & White Health",
+"location": "Dallas, TX",
+"intern": false,
+"alerted_at": 1797571386.120165
+},
+{
 "pid": "ef800cc2bedf",
 "title": "Program Analyst, Health Informatics",
 "company": "Ansible Government Solutions",
