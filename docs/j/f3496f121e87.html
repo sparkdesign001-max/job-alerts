@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Analyst CTB at University of California, San Francisco</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Analyst CTB</h1>
+<p class="meta">University of California, San Francisco &middot; California, United States &middot; via LinkedIn &middot; alerted Dec 18, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4503928905/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Description
+ JOB SUMMARY:
+The Research Data Analyst 3 will independently support data management and analysis for one or more domestic and international research projects. Responsibilities will include designing data collection instruments and REDCap databases; developing data dictionaries and standard operating procedures; overseeing data collection, validation, cleaning, integration, and documentation; training and supporting project staff; monitoring data quality and timeliness; and resolving data discrepancies with collaborating research sites. In collaboration with investigators and biostatisticians, the analyst will conduct statistical analyses using established methods, interpret findings, prepare tables, figures, and reports, and contribute to abstracts, manuscripts, and scientific presentations. The analyst will manage competing priorities across projects and communicate effectively with multidisciplinary collaborators while ensuring compliance with applicable research protocols and data privacy and security requirements.
+The RDA 3 will support several projects, however the primary project will be  Rapid Research in Diagnostics Development for TB Network (R2D2 TB Network):  This NIH-funded project has established a platform to identify promising early-stage TB diagnostics and conduct field evaluations to assess their accuracy, usability, acceptability, and cost-effectiveness. The project includes research sites in Uganda, Zambia, Vietnam, India, and the Philippines. The analyst will support multicountry data systems, collaborate with international research teams, monitor data quality, and prepare analysis-ready datasets. Depending on experience and project needs, the position may also contribute to human factors research, Bayesian analyses, and health economic studies.
+ Department Summary
+ The UCSF Center for Tuberculosis (CTB) unites a multidisciplinary community of TB experts working to accelerate global TB elimination and train the next generation of TB scientists. Since launching in 2019, CTB has grown to include more than 50 faculty investigators across UCSF and UC Berkeley, spanning immunology, data science, epidemiology, pharmacology, diagnostics, therapeutics, biostatistics, implementation science, and policy. As the operational hub of the NIH P30-funded UC Tuberculosis Research Advancement Center, CTB serves as the scientific home for the TB research enterprise at UCSF and beyond. Through cooperative scholarship, technical training, mentorship, clinical excellence, advocacy, and a collaborative spirit, CTB-affiliated faculty, fellows, and staff are advancing global health and improving the lives of TB-affected communities through transformative research and practice.
+The Institute for Global Health Sciences (IGHS) is a UCSF campus wide interdisciplinary program that reports to the Chancellor. IGHS is structured as an Organized Research Unit (ORU) and control point that oversees a portfolio of $330M in sponsored programs (including $80-90M per year in grants and cooperative agreements expenses), two graduate groups that confer Masters and PhD degrees, and an administrative unit that provides communication, financial management, event planning, staffing support, operations, and program development support to faculty members working in global health across the campus.
+IGHS&#x27;s mission is to advance health and reduce health disparities worldwide, with a focus on vulnerable populations. IGHS is continuing to expand its programmatic activities into new regions (Latin America and Asia) and new themes (e.g., transdisciplinary research in infectious disease, maternal and child health, and non-communicable diseases, pandemic preparedness, digital health, climate change, and migrant health). It also is working to develop new educational program offerings (degree and certificate) and partnerships with academic institutions in the US and in low- and middle-income (LMIC) countries. It also has engagements domestically with public health programs, including the California Department of Public Health.
+IGHS is committed to ensuring a diverse, equitable and inclusive work environment as we work towards becoming an anti-racist organization. We strongly encourage applicants from diverse backgrounds. Please see our statement on anti-racism here: https://globalhealthsciences.ucsf.edu/about-us/diversity-equity-and-inclusion/statement-structural-racism
+ Qualifications
+  Required:
+   Bachelor&#x27;s degree in epidemiology, public health, or related area and 3 years of directly relevant work experience or an equivalent combination of education and experience.
+ Human Subjects research training or ability to obtain in the first year of employment
+ Thorough knowledge of research function.
+ Thorough skills associated with statistical analysis and systems programming.
+ Thorough skills in analysis and consultation.
+ Skills to communicate complex information in a clear and concise manner both verbally and in writing.
+ Knowledge of several statistical programs including STATA or R and MS Excel, as well as the data management program REDCap, is required to ensure the accuracy of study data, produce relevant datasets for analysis, conduct data analysis, and prepare data for publication/presentation.
+  Preferred
+   Experience working on international collaborations including international field experience.
+ Experience working in global health research including in sub-Saharan Africa or Asia
+ Proficiency designing and analyzing choice experiments using Sawtooth and/or other statistical programs including STATA or R
+ Skills in project management.
+ Knowledge of medical terminology with a focus on tuberculosis is needed to work with the many study collaborators.
+ Research skills at a level to evaluate alternate solutions and develop recommendations.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Data Analyst CTB\nCompany: University of California, San Francisco\nLocation: California, United States\nLink: https://www.linkedin.com/jobs/view/4503928905/\n\nJob description:\nJob Description\n JOB SUMMARY:\nThe Research Data Analyst 3 will independently support data management and analysis for one or more domestic and international research projects. Responsibilities will include designing data collection instruments and REDCap databases; developing data dictionaries and standard operating procedures; overseeing data collection, validation, cleaning, integration, and documentation; training and supporting project staff; monitoring data quality and timeliness; and resolving data discrepancies with collaborating research sites. In collaboration with investigators and biostatisticians, the analyst will conduct statistical analyses using established methods, interpret findings, prepare tables, figures, and reports, and contribute to abstracts, manuscripts, and scientific presentations. The analyst will manage competing priorities across projects and communicate effectively with multidisciplinary collaborators while ensuring compliance with applicable research protocols and data privacy and security requirements.\nThe RDA 3 will support several projects, however the primary project will be  Rapid Research in Diagnostics Development for TB Network (R2D2 TB Network):  This NIH-funded project has established a platform to identify promising early-stage TB diagnostics and conduct field evaluations to assess their accuracy, usability, acceptability, and cost-effectiveness. The project includes research sites in Uganda, Zambia, Vietnam, India, and the Philippines. The analyst will support multicountry data systems, collaborate with international research teams, monitor data quality, and prepare analysis-ready datasets. Depending on experience and project needs, the position may also contribute to human factors research, Bayesian analyses, and health economic studies.\n Department Summary\n The UCSF Center for Tuberculosis (CTB) unites a multidisciplinary community of TB experts working to accelerate global TB elimination and train the next generation of TB scientists. Since launching in 2019, CTB has grown to include more than 50 faculty investigators across UCSF and UC Berkeley, spanning immunology, data science, epidemiology, pharmacology, diagnostics, therapeutics, biostatistics, implementation science, and policy. As the operational hub of the NIH P30-funded UC Tuberculosis Research Advancement Center, CTB serves as the scientific home for the TB research enterprise at UCSF and beyond. Through cooperative scholarship, technical training, mentorship, clinical excellence, advocacy, and a collaborative spirit, CTB-affiliated faculty, fellows, and staff are advancing global health and improving the lives of TB-affected communities through transformative research and practice.\nThe Institute for Global Health Sciences (IGHS) is a UCSF campus wide interdisciplinary program that reports to the Chancellor. IGHS is structured as an Organized Research Unit (ORU) and control point that oversees a portfolio of $330M in sponsored programs (including $80-90M per year in grants and cooperative agreements expenses), two graduate groups that confer Masters and PhD degrees, and an administrative unit that provides communication, financial management, event planning, staffing support, operations, and program development support to faculty members working in global health across the campus.\nIGHS's mission is to advance health and reduce health disparities worldwide, with a focus on vulnerable populations. IGHS is continuing to expand its programmatic activities into new regions (Latin America and Asia) and new themes (e.g., transdisciplinary research in infectious disease, maternal and child health, and non-communicable diseases, pandemic preparedness, digital health, climate change, and migrant health). It also is working to develop new educational program offerings (degree and certificate) and partnerships with academic institutions in the US and in low- and middle-income (LMIC) countries. It also has engagements domestically with public health programs, including the California Department of Public Health.\nIGHS is committed to ensuring a diverse, equitable and inclusive work environment as we work towards becoming an anti-racist organization. We strongly encourage applicants from diverse backgrounds. Please see our statement on anti-racism here: https://globalhealthsciences.ucsf.edu/about-us/diversity-equity-and-inclusion/statement-structural-racism\n Qualifications\n  Required:\n   Bachelor's degree in epidemiology, public health, or related area and 3 years of directly relevant work experience or an equivalent combination of education and experience.\n Human Subjects research training or ability to obtain in the first year of employment\n Thorough knowledge of research function.\n Thorough skills associated with statistical analysis and systems programming.\n Thorough skills in analysis and consultation.\n Skills to communicate complex information in a clear and concise manner both verbally and in writing.\n Knowledge of several statistical programs including STATA or R and MS Excel, as well as the data management program REDCap, is required to ensure the accuracy of study data, produce relevant datasets for analysis, conduct data analysis, and prepare data for publication/presentation.\n  Preferred\n   Experience working on international collaborations including international field experience.\n Experience working in global health research including in sub-Saharan Africa or Asia\n Proficiency designing and analyzing choice experiments using Sawtooth and/or other statistical programs including STATA or R\n Skills in project management.\n Knowledge of medical terminology with a focus on tuberculosis is needed to work with the many study collaborators.\n Research skills at a level to evaluate alternate solutions and develop recommendations.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Data%20Analyst%20CTB%0ACompany%3A%20University%20of%20California%2C%20San%20Francisco%0ALocation%3A%20California%2C%20United%20States%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4503928905/%0A%0AJob%20description%3A%0AJob%20Description%0A%20JOB%20SUMMARY%3A%0AThe%20Research%20Data%20Analyst%203%20will%20independently%20support%20data%20management%20and%20analysis%20for%20one%20or%20more%20domestic%20and%20international%20research%20projects.%20Responsibilities%20will%20include%20designing%20data%20collection%20instruments%20and%20REDCap%20databases%3B%20developing%20data%20dictionaries%20and%20standard%20operating%20procedures%3B%20overseeing%20data%20collection%2C%20validation%2C%20cleaning%2C%20integration%2C%20and%20documentation%3B%20training%20and%20supporting%20project%20staff%3B%20monitoring%20data%20quality%20and%20timeliness%3B%20and%20resolving%20data%20discrepancies%20with%20collaborating%20research%20sites.%20In%20collaboration%20with%20investigators%20and%20biostatisticians%2C%20the%20analyst%20will%20conduct%20statistical%20analyses%20using%20established%20methods%2C%20interpret%20findings%2C%20prepare%20tables%2C%20figures%2C%20and%20reports%2C%20and%20contribute%20to%20abstracts%2C%20manuscripts%2C%20and%20scientific%20presentations.%20The%20analyst%20will%20manage%20competing%20priorities%20across%20projects%20and%20communicate%20effectively%20with%20multidisciplinary%20collaborators%20while%20ensuring%20compliance%20with%20applicable%20research%20protocols%20and%20data%20privacy%20and%20security%20requirements.%0AThe%20RDA%203%20will%20support%20several%20projects%2C%20however%20the%20primary%20project%20will%20be%20%20Rapid%20Research%20in%20Diagnostics%20Development%20for%20TB%20Network%20%28R2D2%20TB%20Network%29%3A%20%20This%20NIH-funded%20project%20has%20established%20a%20platform%20to%20identify%20promising%20early-stage%20TB%20diagnostics%20and%20conduct%20field%20evaluations%20to%20assess%20their%20accuracy%2C%20usability%2C%20acceptability%2C%20and%20cost-effectiveness.%20The%20project%20includes%20research%20sites%20in%20Uganda%2C%20Zambia%2C%20Vietnam%2C%20India%2C%20and%20the%20Philippines.%20The%20analyst%20will%20support%20multicountry%20data%20systems%2C%20collaborate%20with%20international%20research%20teams%2C%20monitor%20data%20quality%2C%20and%20prepare%20analysis-ready%20datasets.%20Depending%20on%20experience%20and%20project%20needs%2C%20the%20position%20may%20also%20contribute%20to%20human%20factors%20research%2C%20Bayesian%20analyses%2C%20and%20health%20economic%20studies.%0A%20Department%20Summary%0A%20The%20UCSF%20Center%20for%20Tuberculosis%20%28CTB%29%20unites%20a%20multidisciplinary%20community%20of%20TB%20experts%20working%20to%20accelerate%20global%20TB%20elimination%20and%20train%20the%20next%20generation%20of%20TB%20scientists.%20Since%20launching%20in%202019%2C%20CTB%20has%20grown%20to%20include%20more%20than%2050%20faculty%20investigators%20across%20UCSF%20and%20UC%20Berkeley%2C%20spanning%20immunology%2C%20data%20science%2C%20epidemiology%2C%20pharmacology%2C%20diagnostics%2C%20therapeutics%2C%20biostatistics%2C%20implementation%20science%2C%20and%20policy.%20As%20the%20operational%20hub%20of%20the%20NIH%20P30-funded%20UC%20Tuberculosis%20Research%20Advancement%20Center%2C%20CTB%20serves%20as%20the%20scientific%20home%20for%20the%20TB%20research%20enterprise%20at%20UCSF%20and%20beyond.%20Through%20cooperative%20scholarship%2C%20technical%20training%2C%20mentorship%2C%20clinical%20excellence%2C%20advocacy%2C%20and%20a%20collaborative%20spirit%2C%20CTB-affiliated%20faculty%2C%20fellows%2C%20and%20staff%20are%20advancing%20global%20health%20and%20improving%20the%20lives%20of%20TB-affected%20communities%20through%20transformative%20research%20and%20practice.%0AThe%20Institute%20for%20Global%20Health%20Sciences%20%28IGHS%29%20is%20a%20UCSF%20campus%20wide%20interdisciplinary%20program%20that%20reports%20to%20the%20Chancellor.%20IGHS%20is%20structured%20as%20an%20Organized%20Research%20Unit%20%28ORU%29%20and%20control%20point%20that%20oversees%20a%20portfolio%20of%20%24330M%20in%20sponsored%20programs%20%28including%20%2480-90M%20per%20year%20in%20grants%20and%20cooperative%20agreements%20expenses%29%2C%20two%20graduate%20groups%20that%20confer%20Masters%20and%20PhD%20degrees%2C%20and%20an%20administrative%20unit%20that%20provides%20communication%2C%20financial%20management%2C%20event%20planning%2C%20staffing%20support%2C%20operations%2C%20and%20program%20development%20support%20to%20faculty%20members%20working%20in%20global%20health%20across%20the%20campus.%0AIGHS%27s%20mission%20is%20to%20advance%20health%20and%20reduce%20health%20disparities%20worldwide%2C%20with%20a%20focus%20on%20vulnerable%20populations.%20IGHS%20is%20continuing%20to%20expand%20its%20programmatic%20activities%20into%20new%20regions%20%28Latin%20America%20and%20Asia%29%20and%20new%20themes%20%28e.g.%2C%20transdisciplinary%20research%20in%20infectious%20disease%2C%20maternal%20and%20child%20health%2C%20and%20non-communicable%20diseases%2C%20pandemic%20preparedness%2C%20digital%20health%2C%20climate%20change%2C%20and%20migrant%20health%29.%20It%20also%20is%20working%20to%20develop%20new%20educational%20program%20offerings%20%28degree%20and%20certificate%29%20and%20partnerships%20with%20academic%20institutions%20in%20the%20US%20and%20in%20low-%20and%20middle-income%20%28LMIC%29%20countries.%20It%20also%20has%20engagements%20domestically%20with%20public%20health%20programs%2C%20including%20the%20California%20Department%20of%20Public%20Health.%0AIGHS%20is%20committed%20to%20ensuring%20a%20diverse%2C%20equitable%20and%20inclusive%20work%20environment%20as%20we%20work%20towards%20becoming%20an%20anti-racist%20organization.%20We%20strongly%20encourage%20applicants%20from%20diverse%20backgrounds.%20Please%20see%20our%20statement%20on%20anti-racism%20here%3A%20https%3A//globalhealthsciences.ucsf.edu/about-us/diversity-equity-and-inclusion/statement-structural-racism%0A%20Qualifications%0A%20%20Required%3A%0A%20%20%20Bachelor%27s%20degree%20in%20epidemiology%2C%20public%20health%2C%20or%20related%20area%20and%203%20years%20of%20directly%20relevant%20work%20experience%20or%20an%20equivalent%20combination%20of%20education%20and%20experience.%0A%20Human%20Subjects%20research%20training%20or%20ability%20to%20obtain%20in%20the%20first%20year%20of%20employment%0A%20Thorough%20knowledge%20of%20research%20function.%0A%20Thorough%20skills%20associated%20with%20statistical%20analysis%20and%20systems%20programming.%0A%20Thorough%20skills%20in%20analysis%20and%20consultation.%0A%20Skills%20to%20communicate%20complex%20information%20in%20a%20clear%20and%20concise%20manner%20both%20verbally%20and%20in%20writing.%0A%20Knowledge%20of%20several%20statistical%20programs%20including%20STATA%20or%20R%20and%20MS%20Excel%2C%20as%20well%20as%20the%20data%20management%20program%20REDCap%2C%20is%20required%20to%20ensure%20the%20accuracy%20of%20study%20data%2C%20produce%20relevant%20datasets%20for%20analysis%2C%20conduct%20data%20analysis%2C%20and%20prepare%20data%20for%20publication/presentation.%0A%20%20Preferred%0A%20%20%20Experience%20working%20on%20international%20collaborations%20including%20international%20field%20experience.%0A%20Experience%20working%20in%20global%20health%20research%20including%20in%20sub-Saharan%20Africa%20or%20Asia%0A%20Proficiency%20designing%20and%20analyzing%20choice%20experiments%20using%20Sawtooth%20and/or%20other%20statistical%20programs%20including%20STATA%20or%20R%0A%20Skills%20in%20project%20management.%0A%20Knowledge%20of%20medical%20terminology%20with%20a%20focus%20on%20tuberculosis%20is%20needed%20to%20work%20with%20the%20many%20study%20collaborators.%0A%20Research%20skills%20at%20a%20level%20to%20evaluate%20alternate%20solutions%20and%20develop%20recommendations."};
+const PID = "f3496f121e87";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
