@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Programmer Analyst 1 - Health Outcomes Research at Yale University</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Programmer Analyst 1 - Health Outcomes Research</h1>
+<p class="meta">Yale University &middot; New Haven, CT &middot; via LinkedIn &middot; alerted Dec 19, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4503333444/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Working at Yale means contributing to a better tomorrow. Whether you are a current resident of our New Haven-based community, eligible for opportunities through the New Haven Hiring Initiative, or a newcomer, interested in exploring all that Yale has to offer, your talents and contributions are welcome. Discover your opportunities at Yale!
+ Overview
+ Works under the direction of the database management team for the Veterans Aging Cohort Study (VACS) and affiliated cohorts to prepare datasets and perform statistical analysis in support of outcomes research projects. The incumbent will manage VACS cohort builds, maintain databases, administer data requests, lead collaborative cohort data requests, and prepare analysis datasets. The role involves providing technical support, managing user accounts, preparing documentation for analyst onboarding, and ensuring regulatory compliance. Collaboration with researchers, data managers, and various stakeholders to ensure effective communication and support is crucial.
+ Required Skills And Abilities
+    SQL fluency with proficiency in either SAS or R programming and basic statistical analysis capabilities.
+  Demonstrated ability to design, build, and maintain production and analytic databases, including cleaning raw data files, quality checking, and optimizing for speed and file storage.
+  Strong analytical and problem-solving skills with the ability to develop creative solutions and translate research requirements into actionable technical tasks.
+  Excellent organizational skills with the ability to multi-task, manage confidentiality, and prioritize multiple projects with competing deadlines and ability to work independently and in collaborative team environments with researchers, data managers, and clinical investigators.
+  Demonstrated ability to communicate technical ideas and results clearly to non-technical stakeholders (clinical investigators, researchers), both verbally and in writing and proficiency in preparing clear documentation and user manuals to support analyst onboarding and end-user training.
+  Preferred Education And Experience
+    Knowledge of SQL Server databases and advanced programming techniques and other statistical software such as R, SAS, or STATA.
+  Experience with Veterans Affairs (VA) data systems, Center for Medicare and Medicaid (CMS) data management, or health outcomes research. Experience managing feasibility assessments and coordinating collaborative data requests for multi-site research cohorts. Familiarity with research data administration, including DART management and data governance protocols.
+  Technical support or customer service experience, particularly within an academic or clinical research environment.
+  Master&#x27;s degree in computer science, statistics, biostatistics, or applied mathematics with one or more years of programming experience for analytic applications.
+  Prior analysis work or experience in epidemiology, public health, health policy, or clinical research.
+  Principal Responsibilities
+    Contributes in the development of programs or systems of small to moderate size and complexity. 2. Provides informational input into decisions concerning the development and delivery of applications, programs, and systems. Clarifies requirements to meet the expectations of stakeholders and intended end users needs, scheduled timeline, and budgetary targets. 3. Contributes to the collaborative effort of the analysis and design of new systems and applications. Performs various coding, debugging and unit testing tasks in support of applications, programs, and systems. 4. Contributes to the project definition, and the gathering of the functional requirements. 5. Troubleshoots problems whether due to data or software and rapidly resolves any problems that do occur. Provides ongoing maintenance and support for applications and systems. 6. Prepares documentation and user manuals. Provides support for training of end users. 7. Applies and keeps current with existing and emerging technologies and methodologies. Provides ongoing input to the establishment of programming standards, procedures, and methodologies. 8. May perform other duties as assigned. Required Education and Experience Bachelor&#x27;s Degree. One year programming experience, or an equivalent combination of education and experience.
+  Job Posting Date
+ 12/18/2026
+ Job Category
+ Professional
+ Bargaining Unit
+ NON
+ Compensation Grade
+ Administration &amp; Operations
+ Compensation Grade Profile
+ Supervisor; Senior Associate (22)
+ Salary Range
+ $61,500.00 - $91,875.00
+ Benefits
+ A general description of the benefits to be offered with this Managerial &amp; Professional position is available at:
+Yale Benefits
+ Time Type
+ Full time
+ Duration Type
+ Staff Fixed Duration (Fixed Term)
+ Work Model
+ Hybrid
+ Background Check Requirements
+ All candidates for employment will be subject to pre-employment background screening for this position, which may include motor vehicle, DOT certification, drug testing and credit checks based on the position description and job requirements. All offers are contingent upon the successful completion of the background check. For additional information on the background check requirements and process visit &quot;Learn about background checks&quot; under the Applicant Support Resources section of Careers on the It&#x27;s Your Yale website.
+ Health Requirements
+ Certain positions have associated health requirements based on specific job responsibilities. These may include vaccinations, tests, or examinations, as required by law, regulation, or university policy.
+ Posting Disclaimer
+ Salary offers are determined by a candidate’s qualifications, experience, skills, and education in relation to the position requirements, along with the role’s grade profile and current internal and external market conditions.
+The intent of this job description is to provide a representative summary of the essential functions that will be required of the position and should not be construed as a declaration of specific duties and responsibilities of the position. Employees will be assigned specific job-related duties through their hiring department.
+The University is committed to basing judgments concerning the admission, education, and employment of individuals upon their qualifications and abilities and seeks to attract to its faculty, staff, and student body qualified persons from a broad range of backgrounds and perspectives. In accordance with this policy and as delineated by federal and Connecticut law, Yale does not discriminate in admissions, educational programs, or employment against any individual on account of that individual’s sex, sexual orientation, gender identity or expression, race, color, national or ethnic origin, religion, age, disability, status as a special disabled veteran, veteran of the Vietnam era or other covered veteran.
+Inquiries concerning Yale&#x27;s Policy Against Discrimination and Harassment may be referred to the Office of Institutional Equity and Accessibility (OIEA).
+ Note
+ Yale University is a tobacco-free campus.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Programmer Analyst 1 - Health Outcomes Research\nCompany: Yale University\nLocation: New Haven, CT\nLink: https://www.linkedin.com/jobs/view/4503333444/\n\nJob description:\nWorking at Yale means contributing to a better tomorrow. Whether you are a current resident of our New Haven-based community, eligible for opportunities through the New Haven Hiring Initiative, or a newcomer, interested in exploring all that Yale has to offer, your talents and contributions are welcome. Discover your opportunities at Yale!\n Overview\n Works under the direction of the database management team for the Veterans Aging Cohort Study (VACS) and affiliated cohorts to prepare datasets and perform statistical analysis in support of outcomes research projects. The incumbent will manage VACS cohort builds, maintain databases, administer data requests, lead collaborative cohort data requests, and prepare analysis datasets. The role involves providing technical support, managing user accounts, preparing documentation for analyst onboarding, and ensuring regulatory compliance. Collaboration with researchers, data managers, and various stakeholders to ensure effective communication and support is crucial.\n Required Skills And Abilities\n    SQL fluency with proficiency in either SAS or R programming and basic statistical analysis capabilities.\n  Demonstrated ability to design, build, and maintain production and analytic databases, including cleaning raw data files, quality checking, and optimizing for speed and file storage.\n  Strong analytical and problem-solving skills with the ability to develop creative solutions and translate research requirements into actionable technical tasks.\n  Excellent organizational skills with the ability to multi-task, manage confidentiality, and prioritize multiple projects with competing deadlines and ability to work independently and in collaborative team environments with researchers, data managers, and clinical investigators.\n  Demonstrated ability to communicate technical ideas and results clearly to non-technical stakeholders (clinical investigators, researchers), both verbally and in writing and proficiency in preparing clear documentation and user manuals to support analyst onboarding and end-user training.\n  Preferred Education And Experience\n    Knowledge of SQL Server databases and advanced programming techniques and other statistical software such as R, SAS, or STATA.\n  Experience with Veterans Affairs (VA) data systems, Center for Medicare and Medicaid (CMS) data management, or health outcomes research. Experience managing feasibility assessments and coordinating collaborative data requests for multi-site research cohorts. Familiarity with research data administration, including DART management and data governance protocols.\n  Technical support or customer service experience, particularly within an academic or clinical research environment.\n  Master's degree in computer science, statistics, biostatistics, or applied mathematics with one or more years of programming experience for analytic applications.\n  Prior analysis work or experience in epidemiology, public health, health policy, or clinical research.\n  Principal Responsibilities\n    Contributes in the development of programs or systems of small to moderate size and complexity. 2. Provides informational input into decisions concerning the development and delivery of applications, programs, and systems. Clarifies requirements to meet the expectations of stakeholders and intended end users needs, scheduled timeline, and budgetary targets. 3. Contributes to the collaborative effort of the analysis and design of new systems and applications. Performs various coding, debugging and unit testing tasks in support of applications, programs, and systems. 4. Contributes to the project definition, and the gathering of the functional requirements. 5. Troubleshoots problems whether due to data or software and rapidly resolves any problems that do occur. Provides ongoing maintenance and support for applications and systems. 6. Prepares documentation and user manuals. Provides support for training of end users. 7. Applies and keeps current with existing and emerging technologies and methodologies. Provides ongoing input to the establishment of programming standards, procedures, and methodologies. 8. May perform other duties as assigned. Required Education and Experience Bachelor's Degree. One year programming experience, or an equivalent combination of education and experience.\n  Job Posting Date\n 12/18/2026\n Job Category\n Professional\n Bargaining Unit\n NON\n Compensation Grade\n Administration & Operations\n Compensation Grade Profile\n Supervisor; Senior Associate (22)\n Salary Range\n $61,500.00 - $91,875.00\n Benefits\n A general description of the benefits to be offered with this Managerial & Professional position is available at:\nYale Benefits\n Time Type\n Full time\n Duration Type\n Staff Fixed Duration (Fixed Term)\n Work Model\n Hybrid\n Background Check Requirements\n All candidates for employment will be subject to pre-employment background screening for this position, which may include motor vehicle, DOT certification, drug testing and credit checks based on the position description and job requirements. All offers are contingent upon the successful completion of the background check. For additional information on the background check requirements and process visit \"Learn about background checks\" under the Applicant Support Resources section of Careers on the It's Your Yale website.\n Health Requirements\n Certain positions have associated health requirements based on specific job responsibilities. These may include vaccinations, tests, or examinations, as required by law, regulation, or university policy.\n Posting Disclaimer\n Salary offers are determined by a candidate\u2019s qualifications, experience, skills, and education in relation to the position requirements, along with the role\u2019s grade profile and current internal and external market conditions.\nThe intent of this job description is to provide a representative summary of the essential functions that will be required of the position and should not be construed as a declaration of specific duties and responsibilities of the position. Employees will be assigned specific job-related duties through their hiring department.\nThe University is committed to basing judgments concerning the admission, education, and employment of individuals upon their qualifications and abilities and seeks to attract to its faculty, staff, and student body qualified persons from a broad range of backgrounds and perspectives. In accordance with this policy and as delineated by federal and Connecticut law, Yale does not discriminate in admissions, educational programs, or employment against any individual on account of that individual\u2019s sex, sexual orientation, gender identity or expression, race, color, national or ethnic origin, religion, age, disability, status as a special disabled veteran, veteran of the Vietnam era or other covered veteran.\nInquiries concerning Yale's Policy Against Discrimination and Harassment may be referred to the Office of Institutional Equity and Accessibility (OIEA).\n Note\n Yale University is a tobacco-free campus.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Programmer%20Analyst%201%20-%20Health%20Outcomes%20Research%0ACompany%3A%20Yale%20University%0ALocation%3A%20New%20Haven%2C%20CT%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4503333444/%0A%0AJob%20description%3A%0AWorking%20at%20Yale%20means%20contributing%20to%20a%20better%20tomorrow.%20Whether%20you%20are%20a%20current%20resident%20of%20our%20New%20Haven-based%20community%2C%20eligible%20for%20opportunities%20through%20the%20New%20Haven%20Hiring%20Initiative%2C%20or%20a%20newcomer%2C%20interested%20in%20exploring%20all%20that%20Yale%20has%20to%20offer%2C%20your%20talents%20and%20contributions%20are%20welcome.%20Discover%20your%20opportunities%20at%20Yale%21%0A%20Overview%0A%20Works%20under%20the%20direction%20of%20the%20database%20management%20team%20for%20the%20Veterans%20Aging%20Cohort%20Study%20%28VACS%29%20and%20affiliated%20cohorts%20to%20prepare%20datasets%20and%20perform%20statistical%20analysis%20in%20support%20of%20outcomes%20research%20projects.%20The%20incumbent%20will%20manage%20VACS%20cohort%20builds%2C%20maintain%20databases%2C%20administer%20data%20requests%2C%20lead%20collaborative%20cohort%20data%20requests%2C%20and%20prepare%20analysis%20datasets.%20The%20role%20involves%20providing%20technical%20support%2C%20managing%20user%20accounts%2C%20preparing%20documentation%20for%20analyst%20onboarding%2C%20and%20ensuring%20regulatory%20compliance.%20Collaboration%20with%20researchers%2C%20data%20managers%2C%20and%20various%20stakeholders%20to%20ensure%20effective%20communication%20and%20support%20is%20crucial.%0A%20Required%20Skills%20And%20Abilities%0A%20%20%20%20SQL%20fluency%20with%20proficiency%20in%20either%20SAS%20or%20R%20programming%20and%20basic%20statistical%20analysis%20capabilities.%0A%20%20Demonstrated%20ability%20to%20design%2C%20build%2C%20and%20maintain%20production%20and%20analytic%20databases%2C%20including%20cleaning%20raw%20data%20files%2C%20quality%20checking%2C%20and%20optimizing%20for%20speed%20and%20file%20storage.%0A%20%20Strong%20analytical%20and%20problem-solving%20skills%20with%20the%20ability%20to%20develop%20creative%20solutions%20and%20translate%20research%20requirements%20into%20actionable%20technical%20tasks.%0A%20%20Excellent%20organizational%20skills%20with%20the%20ability%20to%20multi-task%2C%20manage%20confidentiality%2C%20and%20prioritize%20multiple%20projects%20with%20competing%20deadlines%20and%20ability%20to%20work%20independently%20and%20in%20collaborative%20team%20environments%20with%20researchers%2C%20data%20managers%2C%20and%20clinical%20investigators.%0A%20%20Demonstrated%20ability%20to%20communicate%20technical%20ideas%20and%20results%20clearly%20to%20non-technical%20stakeholders%20%28clinical%20investigators%2C%20researchers%29%2C%20both%20verbally%20and%20in%20writing%20and%20proficiency%20in%20preparing%20clear%20documentation%20and%20user%20manuals%20to%20support%20analyst%20onboarding%20and%20end-user%20training.%0A%20%20Preferred%20Education%20And%20Experience%0A%20%20%20%20Knowledge%20of%20SQL%20Server%20databases%20and%20advanced%20programming%20techniques%20and%20other%20statistical%20software%20such%20as%20R%2C%20SAS%2C%20or%20STATA.%0A%20%20Experience%20with%20Veterans%20Affairs%20%28VA%29%20data%20systems%2C%20Center%20for%20Medicare%20and%20Medicaid%20%28CMS%29%20data%20management%2C%20or%20health%20outcomes%20research.%20Experience%20managing%20feasibility%20assessments%20and%20coordinating%20collaborative%20data%20requests%20for%20multi-site%20research%20cohorts.%20Familiarity%20with%20research%20data%20administration%2C%20including%20DART%20management%20and%20data%20governance%20protocols.%0A%20%20Technical%20support%20or%20customer%20service%20experience%2C%20particularly%20within%20an%20academic%20or%20clinical%20research%20environment.%0A%20%20Master%27s%20degree%20in%20computer%20science%2C%20statistics%2C%20biostatistics%2C%20or%20applied%20mathematics%20with%20one%20or%20more%20years%20of%20programming%20experience%20for%20analytic%20applications.%0A%20%20Prior%20analysis%20work%20or%20experience%20in%20epidemiology%2C%20public%20health%2C%20health%20policy%2C%20or%20clinical%20research.%0A%20%20Principal%20Responsibilities%0A%20%20%20%20Contributes%20in%20the%20development%20of%20programs%20or%20systems%20of%20small%20to%20moderate%20size%20and%20complexity.%202.%20Provides%20informational%20input%20into%20decisions%20concerning%20the%20development%20and%20delivery%20of%20applications%2C%20programs%2C%20and%20systems.%20Clarifies%20requirements%20to%20meet%20the%20expectations%20of%20stakeholders%20and%20intended%20end%20users%20needs%2C%20scheduled%20timeline%2C%20and%20budgetary%20targets.%203.%20Contributes%20to%20the%20collaborative%20effort%20of%20the%20analysis%20and%20design%20of%20new%20systems%20and%20applications.%20Performs%20various%20coding%2C%20debugging%20and%20unit%20testing%20tasks%20in%20support%20of%20applications%2C%20programs%2C%20and%20systems.%204.%20Contributes%20to%20the%20project%20definition%2C%20and%20the%20gathering%20of%20the%20functional%20requirements.%205.%20Troubleshoots%20problems%20whether%20due%20to%20data%20or%20software%20and%20rapidly%20resolves%20any%20problems%20that%20do%20occur.%20Provides%20ongoing%20maintenance%20and%20support%20for%20applications%20and%20systems.%206.%20Prepares%20documentation%20and%20user%20manuals.%20Provides%20support%20for%20training%20of%20end%20users.%207.%20Applies%20and%20keeps%20current%20with%20existing%20and%20emerging%20technologies%20and%20methodologies.%20Provides%20ongoing%20input%20to%20the%20establishment%20of%20programming%20standards%2C%20procedures%2C%20and%20methodologies.%208.%20May%20perform%20other%20duties%20as%20assigned.%20Required%20Education%20and%20Experience%20Bachelor%27s%20Degree.%20One%20year%20programming%20experience%2C%20or%20an%20equivalent%20combination%20of%20education%20and%20experience.%0A%20%20Job%20Posting%20Date%0A%2012/18/2026%0A%20Job%20Category%0A%20Professional%0A%20Bargaining%20Unit%0A%20NON%0A%20Compensation%20Grade%0A%20Administration%20%26%20Operations%0A%20Compensation%20Grade%20Profile%0A%20Supervisor%3B%20Senior%20Associate%20%2822%29%0A%20Salary%20Range%0A%20%2461%2C500.00%20-%20%2491%2C875.00%0A%20Benefits%0A%20A%20general%20description%20of%20the%20benefits%20to%20be%20offered%20with%20this%20Managerial%20%26%20Professional%20position%20is%20available%20at%3A%0AYale%20Benefits%0A%20Time%20Type%0A%20Full%20time%0A%20Duration%20Type%0A%20Staff%20Fixed%20Duration%20%28Fixed%20Term%29%0A%20Work%20Model%0A%20Hybrid%0A%20Background%20Check%20Requirements%0A%20All%20candidates%20for%20employment%20will%20be%20subject%20to%20pre-employment%20background%20screening%20for%20this%20position%2C%20which%20may%20include%20motor%20vehicle%2C%20DOT%20certification%2C%20drug%20testing%20and%20credit%20checks%20based%20on%20the%20position%20description%20and%20job%20requirements.%20All%20offers%20are%20contingent%20upon%20the%20successful%20completion%20of%20the%20background%20check.%20For%20additional%20information%20on%20the%20background%20check%20requirements%20and%20process%20visit%20%22Learn%20about%20background%20checks%22%20under%20the%20Applicant%20Support%20Resources%20section%20of%20Careers%20on%20the%20It%27s%20Your%20Yale%20website.%0A%20Health%20Requirements%0A%20Certain%20positions%20have%20associated%20health%20requirements%20based%20on%20specific%20job%20responsibilities.%20These%20may%20include%20vaccinations%2C%20tests%2C%20or%20examinations%2C%20as%20required%20by%20law%2C%20regulation%2C%20or%20university%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "d237c668d8b8";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
