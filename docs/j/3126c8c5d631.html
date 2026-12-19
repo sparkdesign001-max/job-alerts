@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Entry-Level Occupational Safety and Health Data Analyst at ERG</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Entry-Level Occupational Safety and Health Data Analyst</h1>
+<p class="meta">ERG &middot; Arlington, VA &middot; via LinkedIn &middot; alerted Dec 19, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4469026694/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">ERG is a research and consulting firm that provides a wide range of support to federal, state, and commercial clients. ERG offers multidisciplinary teams with nationally recognized skills in engineering, science, economics, public health, informational technology, and communications. We hire people with the best minds and then provide them with a vibrant and flexible environment in which to develop their careers. The qualified individual must be highly motivated with the skills to prioritize, perform, and communicate effectively in a fast-paced environment. 
+ ERG is seeking curious, detail-oriented analysts to support national occupational safety and health programs by analyzing and classifying real-world workplace injury and illness data. Your work directly supports the Occupational Safety and Health Administration’s (OSHA) efforts to understand injury and illness trends and improve worker safety across the U.S. This entry- or mid-level role is ideal for someone who enjoys analytical work, applies sound judgement consistently, and is motivated by contributing to real world improvements in worker health and safety. You will analyze work-related fatality, catastrophe, and severe injury or illness records, draft brief incident narratives, and assign case characteristic codes for each using the Bureau of Labor Statistics (BLS) Occupational Injury and Illness Classification System (OIICS).  
+ This full-time position is fully remote, giving you the flexibility to work from home. Teamwork is vital to our success, so you will partner daily with a supportive analyst team through Microsoft Teams. Additionally, if you prefer an in-person environment and live near one of our physical offices, you are welcome to use our workspace as well.  
+ Job Description:  
+ Review workplace injury, illness, and fatality records and apply standardized case‑classification codes using the Bureau of Labor Statistics (BLS) Occupational Injury and Illness Classification System (OIICS)
+ Exercise thoughtful, independent judgment to accurately classify complex or ambiguous cases while maintaining speed and consistency
+ Draft brief, clear incident narratives that summarize the circumstances of each case in plain, concise language
+ Manage multiple work queues and deadlines while maintaining high quality and attention to detail
+ Collaborate regularly with team members and senior analysts for guidance, quality checks, and knowledge sharing
+ Contribute to documentation, process improvements, and evolving analytical practices over time
+ Experience with occupational health and safety and structured coding (e.g. OIICS, ICD coding) is preferred. However, training for OIICS version 3.03 coding will be provided
+ Qualifications and Skills:   
+ A bachelor’s degree in communications, health/environmental science, mathematics/statistics, or a related field
+ Experience required: 0 to 5 years
+ Strong analytical thinking and attention to detail, with the ability to apply rules consistently
+ Excellent writing, editing, and verbal communication skills with the ability to convey complex information clearly and concisely
+ Outstanding time-management and organizational skills with the ability to work independently in a remote environment to accomplish assignments in a timely manner  
+ Experience or strong interest in data analysis, public health, occupational safety, epidemiology, or related fields
+ Proficiency in Microsoft Office 365 (Word, Access, Excel, PowerPoint, Teams, and SharePoint)
+ Willingness and ability to learn new software and technical skills as required
+ Preferred Qualifications:   
+ Experience with structured classification or coding systems (e.g., OIICS, ICD, or similar)
+ Experience or coursework in data analysis or data management. Prior exposure to occupational health, injury or illness surveillance, or public health research
+ ERG offers competitive salaries and excellent benefits, including health and dental insurance, life insurance, long-term disability, educational benefits, FSAs, a generous 401k plan, profit sharing, an EAP, 11-20 paid vacation days per year, 10 paid holidays per year, 56 hours or more of sick leave (based on the state you work in) per year (pro-rated for part-time) and more. The salary range for all positions depends on the years and type of experience. 
+ ERG is an equal opportunity employer and complies with all applicable EEOC regulations. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual preference, national origin, disability, or status as a protected veteran.  
+ Please be aware, the only authentic corporate domain for ERG is https://www.erg.com.  ERG may, on occasion, screen applicants via telephone or video interviews via Skype, Teams, GoToMeeting, or another type of video platform. However, any candidate extended a job offer might be asked to meet in person with an ERG employee before providing confidential personal information associated with new employment. 
+ If you’re a qualified individual with a disability or a disabled veteran, you have the right to request a reasonable accommodation if you are unable or limited in your ability to use or access ERG’s online application process as a result of your disability. To request accommodation, please contact Human Resources via email at Resumes-Lex@erg.com or call (781) 674-7293. 
+ ERG fosters a friendly, flexible work environment. ERGers are dedicated to serving clients who are committed to making the world a better place. We promote and recognize principles of fairness and respect in the work we do, the partnerships we foster, and the culture we value both within and outside of our organization.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Entry-Level Occupational Safety and Health Data Analyst\nCompany: ERG\nLocation: Arlington, VA\nLink: https://www.linkedin.com/jobs/view/4469026694/\n\nJob description:\nERG is a research and consulting firm that provides a wide range of support to federal, state, and commercial clients. ERG offers multidisciplinary teams with nationally recognized skills in engineering, science, economics, public health, informational technology, and communications. We hire people with the best minds and then provide them with a vibrant and flexible environment in which to develop their careers. The qualified individual must be highly motivated with the skills to prioritize, perform, and communicate effectively in a fast-paced environment.\u00a0\n ERG is seeking curious, detail-oriented analysts to support national occupational safety and health programs by analyzing and classifying real-world workplace injury and illness data. Your work directly supports the Occupational Safety and Health Administration\u2019s (OSHA) efforts to understand injury and illness trends and improve worker safety across the U.S. This entry- or mid-level role is ideal for someone who enjoys analytical work, applies sound judgement consistently, and is motivated by contributing to real world improvements in worker health and safety. You will analyze work-related fatality, catastrophe, and severe injury or illness records, draft brief incident narratives, and assign case characteristic codes for each using the Bureau of Labor Statistics (BLS) Occupational Injury and Illness Classification System (OIICS). \u00a0\n This full-time position is fully remote, giving you the flexibility to work from home. Teamwork is vital to our success, so you will partner daily with a supportive analyst team through Microsoft Teams. Additionally, if you prefer an in-person environment and live near one of our physical offices, you are welcome to use our workspace as well. \u00a0\n Job Description:  \n Review workplace injury, illness, and fatality records and apply standardized case\u2011classification codes using the Bureau of Labor Statistics (BLS) Occupational Injury and Illness Classification System (OIICS)\n Exercise thoughtful, independent judgment to accurately classify complex or ambiguous cases while maintaining speed and consistency\n Draft brief, clear incident narratives that summarize the circumstances of each case in plain, concise language\n Manage multiple work queues and deadlines while maintaining high quality and attention to detail\n Collaborate regularly with team members and senior analysts for guidance, quality checks, and knowledge sharing\n Contribute to documentation, process improvements, and evolving analytical practices over time\n Experience with occupational health and safety and structured coding (e.g. OIICS, ICD coding) is preferred. However, training for OIICS version 3.03 coding will be provided\n Qualifications and Skills:   \n A bachelor\u2019s degree in communications, health/environmental science, mathematics/statistics, or a related field\n Experience required: 0 to 5 years\n Strong analytical thinking and attention to detail, with the ability to apply rules consistently\n Excellent writing, editing, and verbal communication skills with the ability to convey complex information clearly and concisely\n Outstanding time-management and organizational skills with the ability to work independently in a remote environment to accomplish assignments in a timely manner\u00a0\u00a0\n Experience or strong interest in data analysis, public health, occupational safety, epidemiology, or related fields\n Proficiency in Microsoft Office 365 (Word, Access, Excel, PowerPoint, Teams, and SharePoint)\n Willingness and ability to learn new software and technical skills as required\n Preferred Qualifications:   \n Experience with structured classification or coding systems (e.g., OIICS, ICD, or similar)\n Experience or coursework in data analysis or data management. Prior exposure to occupational health, injury or illness surveillance, or public health research\n ERG offers competitive salaries and excellent benefits, including health and dental insurance, life insurance, long-term disability, educational benefits, FSAs, a generous 401k plan, profit sharing, an EAP, 11-20 paid vacation days per year, 10 paid holidays per year, 56 hours or more of sick leave (based on the state you work in) per year (pro-rated for part-time) and more. The salary range for all positions depends on the years and type of experience.\u00a0\n ERG is an equal opportunity employer and complies with all applicable EEOC regulations. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual preference, national origin, disability, or status as a protected veteran. \u00a0\n Please be aware, the only authentic corporate domain for ERG is https://www.erg.com.\u00a0 ERG may, on occasion, screen applicants via telephone or video interviews via Skype, Teams, GoToMeeting, or another type of video platform. However, any candidate extended a job offer might be asked to meet in person with an ERG employee before providing confidential personal information associated with new employment.\u00a0\n If you\u2019re a qualified individual with a disability or a disabled veteran, you have the right to request a reasonable accommodation if you are unable or limited in your ability to use or access ERG\u2019s online application process as a result of your disability. To request accommodation, please contact Human Resources via email at Resumes-Lex@erg.com or call (781) 674-7293.\u00a0\n ERG fosters a friendly, flexible work environment. ERGers are dedicated to serving clients who are committed to making the world a better place. We promote and recognize principles of fairness and respect in the work we do, the partnerships we foster, and the culture we value both within and outside of our organization.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Entry-Level%20Occupational%20Safety%20and%20Health%20Data%20Analyst%0ACompany%3A%20ERG%0ALocation%3A%20Arlington%2C%20VA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4469026694/%0A%0AJob%20description%3A%0AERG%20is%20a%20research%20and%20consulting%20firm%20that%20provides%20a%20wide%20range%20of%20support%20to%20federal%2C%20state%2C%20and%20commercial%20clients.%20ERG%20offers%20multidisciplinary%20teams%20with%20nationally%20recognized%20skills%20in%20engineering%2C%20science%2C%20economics%2C%20public%20health%2C%20informational%20technology%2C%20and%20communications.%20We%20hire%20people%20with%20the%20best%20minds%20and%20then%20provide%20them%20with%20a%20vibrant%20and%20flexible%20environment%20in%20which%20to%20develop%20their%20careers.%20The%20qualified%20individual%20must%20be%20highly%20motivated%20with%20the%20skills%20to%20prioritize%2C%20perform%2C%20and%20communicate%20effectively%20in%20a%20fast-paced%20environment.%C2%A0%0A%20ERG%20is%20seeking%20curious%2C%20detail-oriented%20analysts%20to%20support%20national%20occupational%20safety%20and%20health%20programs%20by%20analyzing%20and%20classifying%20real-world%20workplace%20injury%20and%20illness%20data.%20Your%20work%20directly%20supports%20the%20Occupational%20Safety%20and%20Health%20Administration%E2%80%99s%20%28OSHA%29%20efforts%20to%20understand%20injury%20and%20illness%20trends%20and%20improve%20worker%20safety%20across%20the%20U.S.%20This%20entry-%20or%20mid-level%20role%20is%20ideal%20for%20someone%20who%20enjoys%20analytical%20work%2C%20applies%20sound%20judgement%20consistently%2C%20and%20is%20motivated%20by%20contributing%20to%20real%20world%20improvements%20in%20worker%20health%20and%20safety.%20You%20will%20analyze%20work-related%20fatality%2C%20catastrophe%2C%20and%20severe%20injury%20or%20illness%20records%2C%20draft%20brief%20incident%20narratives%2C%20and%20assign%20case%20characteristic%20codes%20for%20each%20using%20the%20Bureau%20of%20Labor%20Statistics%20%28BLS%29%20Occupational%20Injury%20and%20Illness%20Classification%20System%20%28OIICS%29.%20%C2%A0%0A%20This%20full-time%20position%20is%20fully%20remote%2C%20giving%20you%20the%20flexibility%20to%20work%20from%20home.%20Teamwork%20is%20vital%20to%20our%20success%2C%20so%20you%20will%20partner%20daily%20with%20a%20supportive%20analyst%20team%20through%20Microsoft%20Teams.%20Additionally%2C%20if%20you%20prefer%20an%20in-person%20environment%20and%20live%20near%20one%20of%20our%20physical%20offices%2C%20you%20are%20welcome%20to%20use%20our%20workspace%20as%20well.%20%C2%A0%0A%20Job%20Description%3A%20%20%0A%20Review%20workplace%20injury%2C%20illness%2C%20and%20fatality%20records%20and%20apply%20standardized%20case%E2%80%91classification%20codes%20using%20the%20Bureau%20of%20Labor%20Statistics%20%28BLS%29%20Occupational%20Injury%20and%20Illness%20Classification%20System%20%28OIICS%29%0A%20Exercise%20thoughtful%2C%20independent%20judgment%20to%20accurately%20classify%20complex%20or%20ambiguous%20cases%20while%20maintaining%20speed%20and%20consistency%0A%20Draft%20brief%2C%20clear%20incident%20narratives%20that%20summarize%20the%20circumstances%20of%20each%20case%20in%20plain%2C%20concise%20language%0A%20Manage%20multiple%20work%20queues%20and%20deadlines%20while%20maintaining%20high%20quality%20and%20attention%20to%20detail%0A%20Collaborate%20regularly%20with%20team%20members%20and%20senior%20analysts%20for%20guidance%2C%20quality%20checks%2C%20and%20knowledge%20sharing%0A%20Contribute%20to%20documentation%2C%20process%20improvements%2C%20and%20evolving%20analytical%20practices%20over%20time%0A%20Experience%20with%20occupational%20health%20and%20safety%20and%20structured%20coding%20%28e.g.%20OIICS%2C%20ICD%20coding%29%20is%20preferred.%20However%2C%20training%20for%20OIICS%20version%203.03%20coding%20will%20be%20provided%0A%20Qualifications%20and%20Skills%3A%20%20%20%0A%20A%20bachelor%E2%80%99s%20degree%20in%20communications%2C%20health/environmental%20science%2C%20mathematics/statistics%2C%20or%20a%20related%20field%0A%20Experience%20required%3A%200%20to%205%20years%0A%20Strong%20analytical%20thinking%20and%20attention%20to%20detail%2C%20with%20the%20ability%20to%20apply%20rules%20consistently%0A%20Excellent%20writing%2C%20editing%2C%20and%20verbal%20communication%20skills%20with%20the%20ability%20to%20convey%20complex%20information%20clearly%20and%20concisely%0A%20Outstanding%20time-management%20and%20organizational%20skills%20with%20the%20ability%20to%20work%20independently%20in%20a%20remote%20environment%20to%20accomplish%20assignments%20in%20a%20timely%20manner%C2%A0%C2%A0%0A%20Experience%20or%20strong%20interest%20in%20data%20analysis%2C%20public%20health%2C%20occupational%20safety%2C%20epidemiology%2C%20or%20related%20fields%0A%20Proficiency%20in%20Microsoft%20Office%20365%20%28Word%2C%20Access%2C%20Excel%2C%20PowerPoint%2C%20Teams%2C%20and%20SharePoint%29%0A%20Willingness%20and%20ability%20to%20learn%20new%20software%20and%20technical%20skills%20as%20required%0A%20Preferred%20Qualifications%3A%20%20%20%0A%20Experience%20with%20structured%20classification%20or%20coding%20systems%20%28e.g.%2C%20OIICS%2C%20ICD%2C%20or%20similar%29%0A%20Experience%20or%20coursework%20in%20data%20analysis%20or%20data%20management.%20Prior%20exposure%20to%20occupational%20health%2C%20injury%20or%20illness%20surveillance%2C%20or%20public%20health%20research%0A%20ERG%20offers%20competitive%20salaries%20and%20excellent%20benefits%2C%20including%20health%20and%20dental%20insurance%2C%20life%20insurance%2C%20long-term%20disability%2C%20educational%20benefits%2C%20FSAs%2C%20a%20generous%20401k%20plan%2C%20profit%20sharing%2C%20an%20EAP%2C%2011-20%20paid%20vacation%20days%20per%20year%2C%2010%20paid%20holidays%20per%20year%2C%2056%20hours%20or%20more%20of%20sick%20leave%20%28based%20on%20the%20state%20you%20work%20in%29%20per%20year%20%28pro-rated%20for%20part-time%29%20and%20more.%20The%20salary%20range%20for%20all%20positions%20depends%20on%20the%20years%20and%20type%20of%20experience.%C2%A0%0A%20ERG%20is%20an%20equal%20opportunity%20employer%20and%20complies%20with%20all%20applicable%20EEOC%20regulations.%20All%20qualified%20applicants%20will%20receive%20consideration%20for%20employment%20without%20regard%20to%20age%2C%20race%2C%20color%2C%20religion%2C%20sex%2C%20sexual%20preference%2C%20national%20origin%2C%20disability%2C%20or%20status%20as%20a%20protected%20veteran.%20%C2%A0%0A%20Please%20be%20aware%2C%20the%20only%20authentic%20corporate%20domain%20for%20ERG%20is%20https%3A//www.erg.com.%C2%A0%20ERG%20may%2C%20on%20occasion%2C%20screen%20applicants%20via%20telephone%20or%20video%20interviews%20via%20Skype%2C%20Teams%2C%20GoToMeeting%2C%20or%20another%20type%20of%20video%20platform.%20However%2C%20any%20candidate%20extended%20a%20job%20offer%20might%20be%20asked%20to%20meet%20in%20person%20with%20an%20ERG%20employee%20before%20providing%20confidential%20personal%20information%20associated%20with%20new%20employment.%C2%A0%0A%20If%20you%E2%80%99re%20a%20qualified%20individual%20with%20a%20disability%20or%20a%20disabled%20veteran%2C%20you%20have%20the%20right%20to%20request%20a%20reasonable%20accommodation%20if%20you%20are%20unable%20or%20limited%20in%20your%20ability%20to%20use%20or%20access%20ERG%E2%80%99s%20online%20application%20process%20as%20a%20result%20of%20your%20disability.%20To%20request%20accommodation%2C%20please%20contact%20Human%20Resources%20via%20email%20at%20Resumes-Lex%40erg.com%20or%20call%20%28781%29%20674-7293.%C2%A0%0A%20ERG%20fosters%20a%20friendly%2C%20flexible%20work%20environment.%20ERGers%20are%20dedicated%20to%20serving%20clients%20who%20are%20committed%20to%20making%20the%20world%20a%20better%20place.%20We%20promote%20and%20recognize%20principles%20of%20fairness%20and%20respect%20in%20the%20work%20we%20do%2C%20the%20partnerships%20we%20foster%2C%20and%20the%20culture%20we%20value%20both%20within%20and%20outside%20of%20our%20organization."};
+const PID = "3126c8c5d631";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
