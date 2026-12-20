@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Scientist, Clinical Outcomes at Midi Health</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Scientist, Clinical Outcomes</h1>
+<p class="meta">Midi Health &middot; San Francisco, CA &middot; via LinkedIn &middot; alerted Dec 20, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4488408502/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">📍 Hybrid,  Palo Alto or San Francisco (Hybrid – 2 days/week in office)
+  Reports to: Director Data Science + Analytics
+  Job Type: Full-time W2
+  About the Role
+ We are looking for a pragmatic, hands-on Data Scientist to build and own the quantitative foundation for our clinical care delivery, patient treatment plan refinement, and retention engines.
+In our specialty care model, clinical health outcomes and business growth are directly linked: matching patients to their preferred, personalized treatment path leads to higher clinical efficacy, better satisfaction, and long-term retention. In this role, you won&#x27;t just work with clean tabular data; you will bridge the gap between structured clinical metrics (lab values, symptom severity scores, dosage trajectories) and unstructured patient communications (visit transcripts, ambient scribe outputs, and intake survey dialogue).
+You will sit at the intersection of Data Science, Clinical Operations, and Product, serving as a core builder who transforms messy, multi-modal patient data into actionable clinical decision support and personalized care pathways.
+ What You’ll Do
+  Data Foundation &amp; Pipeline Development
+    Clean &amp; Transform Multi-Modal Clinical Data:  Build reliable, well-structured modeling tables and feature stores by parsing, cleaning, and joining raw datasets including lab results, symptom severity surveys, medication history, and raw visit transcripts.
+  Establish Unstructured Data Workflows:  Design robust data processing pipelines to convert unstructured clinical notes, orders and visit transcripts into structured, queryable relational tables.
+  Transcript Mining &amp; Feature Extraction
+    Extract Patient Intent &amp; Preference:  Build lightweight NLP and LLM-based pipelines (using entity extraction, sentiment analysis, and topic modeling) to convert ambient visit transcripts into structured features. And provide insights into patient preferences in treatment pathway, communication, and modality, etc.
+  Identify Friction Points:  Process qualitative dialogue to automatically detect unaddressed obstacles or early side-effect reports before they lead to treatment discontinuation.
+  Lookalike Cohorts &amp; Patient Treatment Planning
+    Lookalike Clustering Engine:  Develop unsupervised segmentation models to cluster patients into &quot;lookalike&quot; cohorts based on baseline lab values, symptom profiles, and transcript-derived preferences.
+  Outcome &amp; Trajectory Forecasting:  Build predictive models that estimate symptom reduction, time-to-relief, and potential side-effect risks across alternative treatment branches (e.g., immediate HRT vs. conservative step-therapy).
+  Causal Inference &amp; Retention Analytics
+    Quasi-Experimentation on Care Protocols:  Apply observational study methods (Propensity Score Matching, Difference-in-Differences, Survival Analysis) to evaluate non-randomized care pathways and quantify counterfactual patient outcomes.
+  Drop-Off &amp; Retention Optimization:  Identify critical clinical touchpoints and dosage adjustment milestones that drive long-term program adherence, connecting clinical milestone achievement directly to patient retention and LTV.
+  Research &amp; Cross-Functional Collaboration
+    Evidence Generation:  Partner with the clinical research team to provide analytical support for peer-reviewed medical publications, white papers, and payer studies.
+  Clinical Operations Alignment:  Translate analytical findings, treatment protocol insights, and patient drop-off trends into actionable workflow improvements for clinical operations and care teams.
+  What You Bring
+  Technical Skills
+    Programming &amp; Querying:  Advanced proficiency in SQL for data manipulation alongside strong Python skills for predictive modeling and data transformation.
+  Machine Learning &amp; Modeling:  Practical experience applying clustering (segmentation), regression/classification, and survival analysis (e.g., scikit-learn, statsmodels, lifelines).
+  NLP &amp; Modern LLM Workflows:  Hands-on experience with NLP techniques and LLM frameworks (e.g., transformers, Claude API, etc.) to parse, extract, and classify unstructured text data.
+  Causal Inference Fundamentals:  Solid working knowledge of quasi-experimental design, propensity score matching, and counterfactual reasoning on observational datasets.
+  Analytical Capabilities
+    Healthcare Data Intuition:  Comfort working with messy, semi-structured, or missing healthcare datasets (lab results, Patient-Reported Outcome Measures/PROMs, EHR notes).
+  Pragmatic &quot;0-to-1&quot; Builder Mindset:  You enjoy doing the foundational data architecture work—cleaning JSON outputs, structuring features, and validating baseline models—before reaching for complex algorithms.
+  Cross-Functional Communication:  Ability to translate technical modeling outcomes into clear, intuitive insights for Clinical Operations and Product partners.
+  Experience
+   2 to 4 years of hands-on data science or analytics experience delivering high-impact solutions.
+ Experience working with healthcare, telehealth, digital health datasets.
+ Demonstrated track record of parsing unstructured text/transcript data into structured modeling pipelines.
+ Bachelor’s or Master’s degree in Biomedical Data Science, Health Informatics, Biostatistics, or a related quantitative field.
+  Interview Process: 
+ Recruiter Screen- 30 mins
+Hiring Manager Screen- 30 mins
+Technical Screen- 1hr
+Panel Interviews- 3 hours + Lunch in Office in Palo Alto
+At this time, Midi is  unable to provide visa sponsorship . Candidates must be authorized to work in the U.S. without current or future sponsorship needs.
+ This is a full-time W2 position. The base salary range is  144K-172K  and will depend on experience. Midi pays a competitive base salary, plus equity and benefits. 
+ Benefits Include:
+  Medical (including Rx), dental, and vision insurance
+ Employer-paid short-term disability and life insurance
+ Employer HSA contribution (with HSA-eligible medical plan)
+ Flexible vacation policy
+ 11 paid office closure days
+ Paid Parental leave
+ Paid sick leave
+ 401(k) (after a 3-month waiting period)
+ $250 new hire equipment stipend
+ $50 monthly remote work stipend
+ While you’re waiting for us to review your portfolio, here’s some fun content to check out 🎥
+https://www.youtube.com/watch?v=1px7i6MVjNg
+At this time, Midi is unable to provide visa sponsorship.  All Candidates must be authorized to work in the United States without current or future sponsorship needs.
+ Please note that all official communication from Midi Health will come from an  @joinmidi.com  email address. We will  never  ask for payment of any kind during the application or hiring process. If you receive any suspicious communication claiming to be from Midi Health, please report it immediately by emailing us at  careers@joinmidi.com .
+Midi Health is an Equal Opportunity Employer. We are committed to pay equity and ensure that all qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status. Our compensation philosophy is based on fair, objective criteria and the impact of the role, regardless of an applicant’s salary history.
+Please find our CCPA Privacy Notice for California Candidates here.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Data Scientist, Clinical Outcomes\nCompany: Midi Health\nLocation: San Francisco, CA\nLink: https://www.linkedin.com/jobs/view/4488408502/\n\nJob description:\n\ud83d\udccd Hybrid,  Palo Alto or San Francisco (Hybrid \u2013 2 days/week in office)\n  Reports to: Director Data Science + Analytics\n  Job Type: Full-time W2\n  About the Role\n We are looking for a pragmatic, hands-on Data Scientist to build and own the quantitative foundation for our clinical care delivery, patient treatment plan refinement, and retention engines.\nIn our specialty care model, clinical health outcomes and business growth are directly linked: matching patients to their preferred, personalized treatment path leads to higher clinical efficacy, better satisfaction, and long-term retention. In this role, you won't just work with clean tabular data; you will bridge the gap between structured clinical metrics (lab values, symptom severity scores, dosage trajectories) and unstructured patient communications (visit transcripts, ambient scribe outputs, and intake survey dialogue).\nYou will sit at the intersection of Data Science, Clinical Operations, and Product, serving as a core builder who transforms messy, multi-modal patient data into actionable clinical decision support and personalized care pathways.\n What You\u2019ll Do\n  Data Foundation & Pipeline Development\n    Clean & Transform Multi-Modal Clinical Data:  Build reliable, well-structured modeling tables and feature stores by parsing, cleaning, and joining raw datasets including lab results, symptom severity surveys, medication history, and raw visit transcripts.\n  Establish Unstructured Data Workflows:  Design robust data processing pipelines to convert unstructured clinical notes, orders and visit transcripts into structured, queryable relational tables.\n  Transcript Mining & Feature Extraction\n    Extract Patient Intent & Preference:  Build lightweight NLP and LLM-based pipelines (using entity extraction, sentiment analysis, and topic modeling) to convert ambient visit transcripts into structured features. And provide insights into patient preferences in treatment pathway, communication, and modality, etc.\n  Identify Friction Points:  Process qualitative dialogue to automatically detect unaddressed obstacles or early side-effect reports before they lead to treatment discontinuation.\n  Lookalike Cohorts & Patient Treatment Planning\n    Lookalike Clustering Engine:  Develop unsupervised segmentation models to cluster patients into \"lookalike\" cohorts based on baseline lab values, symptom profiles, and transcript-derived preferences.\n  Outcome & Trajectory Forecasting:  Build predictive models that estimate symptom reduction, time-to-relief, and potential side-effect risks across alternative treatment branches (e.g., immediate HRT vs. conservative step-therapy).\n  Causal Inference & Retention Analytics\n    Quasi-Experimentation on Care Protocols:  Apply observational study methods (Propensity Score Matching, Difference-in-Differences, Survival Analysis) to evaluate non-randomized care pathways and quantify counterfactual patient outcomes.\n  Drop-Off & Retention Optimization:  Identify critical clinical touchpoints and dosage adjustment milestones that drive long-term program adherence, connecting clinical milestone achievement directly to patient retention and LTV.\n  Research & Cross-Functional Collaboration\n    Evidence Generation:  Partner with the clinical research team to provide analytical support for peer-reviewed medical publications, white papers, and payer studies.\n  Clinical Operations Alignment:  Translate analytical findings, treatment protocol insights, and patient drop-off trends into actionable workflow improvements for clinical operations and care teams.\n  What You Bring\n  Technical Skills\n    Programming & Querying:  Advanced proficiency in SQL for data manipulation alongside strong Python skills for predictive modeling and data transformation.\n  Machine Learning & Modeling:  Practical experience applying clustering (segmentation), regression/classification, and survival analysis (e.g., scikit-learn, statsmodels, lifelines).\n  NLP & Modern LLM Workflows:  Hands-on experience with NLP techniques and LLM frameworks (e.g., transformers, Claude API, etc.) to parse, extract, and classify unstructured text data.\n  Causal Inference Fundamentals:  Solid working knowledge of quasi-experimental design, propensity score matching, and counterfactual reasoning on observational datasets.\n  Analytical Capabilities\n    Healthcare Data Intuition:  Comfort working with messy, semi-structured, or missing healthcare datasets (lab results, Patient-Reported Outcome Measures/PROMs, EHR notes).\n  Pragmatic \"0-to-1\" Builder Mindset:  You enjoy doing the foundational data architecture work\u2014cleaning JSON outputs, structuring features, and validating baseline models\u2014before reaching for complex algorithms.\n  Cross-Functional Communication:  Ability to translate technical modeling outcomes into clear, intuitive insights for Clinical Operations and Product partners.\n  Experience\n   2 to 4 years of hands-on data science or analytics experience delivering high-impact solutions.\n Experience working with healthcare, telehealth, digital health datasets.\n Demonstrated track record of parsing unstructured text/transcript data into structured modeling pipelines.\n Bachelor\u2019s or Master\u2019s degree in Biomedical Data Science, Health Informatics, Biostatistics, or a related quantitative field.\n  Interview Process: \n Recruiter Screen- 30 mins\nHiring Manager Screen- 30 mins\nTechnical Screen- 1hr\nPanel Interviews- 3 hours + Lunch in Office in Palo Alto\nAt this time, Midi is  unable to provide visa sponsorship . Candidates must be authorized to work in the U.S. without current or future sponsorship needs.\n This is a full-time W2 position. The base salary range is  144K-172K  and will depend on experience. Midi pays a competitive base salary, plus equity and benefits. \n Benefits Include:\n  Medical (including Rx), dental, and vision insurance\n Employer-paid short-term disability and life insurance\n Employer HSA contribution (with HSA-eligible medical plan)\n Flexible vacation policy\n 11 paid office closure days\n Paid Parental leave\n Paid sick leave\n 401(k) (after a 3-month waiting period)\n $250 new hire equipment stipend\n $50 monthly remote work stipend\n While you\u2019re waiting for us to review your portfolio, here\u2019s some fun content to check out \ud83c\udfa5\nhttps://www.youtube.com/watch?v=1px7i6MVjNg\nAt this time, Midi is unable to provide visa sponsorship.  All Candidates must be authorized to work in the United States without current or future sponsorship needs.\n Please note that all official communication from Midi Health will come from an  @joinmidi.com  email address. We will  never  ask for payment of any kind during the application or hiring process. If you receive any suspicious communication claiming to be from Midi Health, please report it immediately by emailing us at  careers@joinmidi.com .\nMidi Health is an Equal Opportunity Employer. We are committed to pay equity and ensure that all qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status. Our compensation philosophy is based on fair, objective criteria and the impact of the role, regardless of an applicant\u2019s salary history.\nPlease find our CCPA Privacy Notice for California Candidates here.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Data%20Scientist%2C%20Clinical%20Outcomes%0ACompany%3A%20Midi%20Health%0ALocation%3A%20San%20Francisco%2C%20CA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4488408502/%0A%0AJob%20description%3A%0A%F0%9F%93%8D%20Hybrid%2C%20%20Palo%20Alto%20or%20San%20Francisco%20%28Hybrid%20%E2%80%93%202%20days/week%20in%20office%29%0A%20%20Reports%20to%3A%20Director%20Data%20Science%20%2B%20Analytics%0A%20%20Job%20Type%3A%20Full-time%20W2%0A%20%20About%20the%20Role%0A%20We%20are%20looking%20for%20a%20pragmatic%2C%20hands-on%20Data%20Scientist%20to%20build%20and%20own%20the%20quantitative%20foundation%20for%20our%20clinical%20care%20delivery%2C%20patient%20treatment%20plan%20refinement%2C%20and%20retention%20engines.%0AIn%20our%20specialty%20care%20model%2C%20clinical%20health%20outcomes%20and%20business%20growth%20are%20directly%20linked%3A%20matching%20patients%20to%20their%20preferred%2C%20personalized%20treatment%20path%20leads%20to%20higher%20clinical%20efficacy%2C%20better%20satisfaction%2C%20and%20long-term%20retention.%20In%20this%20role%2C%20you%20won%27t%20just%20work%20with%20clean%20tabular%20data%3B%20you%20will%20bridge%20the%20gap%20between%20structured%20clinical%20metrics%20%28lab%20values%2C%20symptom%20severity%20scores%2C%20dosage%20trajectories%29%20and%20unstructured%20patient%20communications%20%28visit%20transcripts%2C%20ambient%20scribe%20outputs%2C%20and%20intake%20survey%20dialogue%29.%0AYou%20will%20sit%20at%20the%20intersection%20of%20Data%20Science%2C%20Clinical%20Operations%2C%20and%20Product%2C%20serving%20as%20a%20core%20builder%20who%20transforms%20messy%2C%20multi-modal%20patient%20data%20into%20actionable%20clinical%20decision%20support%20and%20personalized%20care%20pathways.%0A%20What%20You%E2%80%99ll%20Do%0A%20%20Data%20Foundation%20%26%20Pipeline%20Development%0A%20%20%20%20Clean%20%26%20Transform%20Multi-Modal%20Clinical%20Data%3A%20%20Build%20reliable%2C%20well-structured%20modeling%20tables%20and%20feature%20stores%20by%20parsing%2C%20cleaning%2C%20and%20joining%20raw%20datasets%20including%20lab%20results%2C%20symptom%20severity%20surveys%2C%20medication%20history%2C%20and%20raw%20visit%20transcripts.%0A%20%20Establish%20Unstructured%20Data%20Workflows%3A%20%20Design%20robust%20data%20processing%20pipelines%20to%20convert%20unstructured%20clinical%20notes%2C%20orders%20and%20visit%20transcripts%20into%20structured%2C%20queryable%20relational%20tables.%0A%20%20Transcript%20Mining%20%26%20Feature%20Extraction%0A%20%20%20%20Extract%20Patient%20Intent%20%26%20Preference%3A%20%20Build%20lightweight%20NLP%20and%20LLM-based%20pipelines%20%28using%20entity%20extraction%2C%20sentiment%20analysis%2C%20and%20topic%20modeling%29%20to%20convert%20ambient%20visit%20transcripts%20into%20structured%20features.%20And%20provide%20insights%20into%20patient%20preferences%20in%20treatment%20pathway%2C%20communication%2C%20and%20modality%2C%20etc.%0A%20%20Identify%20Friction%20Points%3A%20%20Process%20qualitative%20dialogue%20to%20automatically%20detect%20unaddressed%20obstacles%20or%20early%20side-effect%20reports%20before%20they%20lead%20to%20treatment%20discontinuation.%0A%20%20Lookalike%20Cohorts%20%26%20Patient%20Treatment%20Planning%0A%20%20%20%20Lookalike%20Clustering%20Engine%3A%20%20Develop%20unsupervised%20segmentation%20models%20to%20cluster%20patients%20into%20%22lookalike%22%20cohorts%20based%20on%20baseline%20lab%20values%2C%20symptom%20profiles%2C%20and%20transcript-derived%20preferences.%0A%20%20Outcome%20%26%20Trajectory%20Forecasting%3A%20%20Build%20predictive%20models%20that%20estimate%20symptom%20reduction%2C%20time-to-relief%2C%20and%20potential%20side-effect%20risks%20across%20alternative%20treatment%20branches%20%28e.g.%2C%20immediate%20HRT%20vs.%20conservative%20step-therapy%29.%0A%20%20Causal%20Inference%20%26%20Retention%20Analytics%0A%20%20%20%20Quasi-Experimentation%20on%20Care%20Protocols%3A%20%20Apply%20observational%20study%20methods%20%28Propensity%20Score%20Matching%2C%20Difference-in-Differences%2C%20Survival%20Analysis%29%20to%20evaluate%20non-randomized%20care%20pathways%20and%20quantify%20counterfactual%20patient%20outcomes.%0A%20%20Drop-Off%20%26%20Retention%20Optimization%3A%20%20Identify%20critical%20clinical%20touchpoints%20and%20dosage%20adjustment%20milestones%20that%20drive%20long-term%20program%20adherence%2C%20connecting%20clinical%20milestone%20achievement%20directly%20to%20patient%20retention%20and%20LTV.%0A%20%20Research%20%26%20Cross-Functional%20Collaboration%0A%20%20%20%20Evidence%20Generation%3A%20%20Partner%20with%20the%20clinical%20research%20team%20to%20provide%20analytical%20support%20for%20peer-reviewed%20medical%20publications%2C%20white%20papers%2C%20and%20payer%20studies.%0A%20%20Clinical%20Operations%20Alignment%3A%20%20Translate%20analytical%20findings%2C%20treatment%20protocol%20insights%2C%20and%20patient%20drop-off%20trends%20into%20actionable%20workflow%20improvements%20for%20clinical%20operations%20and%20care%20teams.%0A%20%20What%20You%20Bring%0A%20%20Technical%20Skills%0A%20%20%20%20Programming%20%26%20Querying%3A%20%20Advanced%20proficiency%20in%20SQL%20for%20data%20manipulation%20alongside%20strong%20Python%20skills%20for%20predictive%20modeling%20and%20data%20transformation.%0A%20%20Machine%20Learning%20%26%20Modeling%3A%20%20Practical%20experience%20applying%20clustering%20%28segmentation%29%2C%20regression/classification%2C%20and%20survival%20analysis%20%28e.g.%2C%20scikit-learn%2C%20statsmodels%2C%20lifelines%29.%0A%20%20NLP%20%26%20Modern%20LLM%20Workflows%3A%20%20Hands-on%20experience%20with%20NLP%20techniques%20and%20LLM%20frameworks%20%28e.g.%2C%20transformers%2C%20Claude%20API%2C%20etc.%29%20to%20parse%2C%20extract%2C%20and%20classify%20unstructured%20text%20data.%0A%20%20Causal%20Inference%20Fundamentals%3A%20%20Solid%20working%20knowledge%20of%20quasi-experimental%20design%2C%20propensity%20score%20matching%2C%20and%20counterfactual%20reasoning%20on%20observational%20datasets.%0A%20%20Analytical%20Capabilities%0A%20%20%20%20Healthcare%20Data%20Intuition%3A%20%20Comfort%20working%20with%20messy%2C%20semi-structured%2C%20or%20missing%20healthcare%20datasets%20%28lab%20results%2C%20Patient-Reported%20Outcome%20Measures/PROMs%2C%20EHR%20notes%29.%0A%20%20Pragmatic%20%220-to-1%22%20Builder%20Mindset%3A%20%20You%20enjoy%20doing%20the%20foundational%20data%20architecture%20work%E2%80%94cleaning%20JSON%20outputs%2C%20structuring%20features%2C%20and%20validating%20baseline%20models%E2%80%94before%20reaching%20for%20complex%20algorithms.%0A%20%20Cross-Functional%20Communication%3A%20%20Ability%20to%20translate%20technical%20modeling%20outcomes%20into%20clear%2C%20intuitive%20insights%20for%20Clinical%20Operations%20and%20Product%20partners.%0A%20%20Experience%0A%20%20%202%20to%204%20years%20of%20hands-on%20data%20science%20or%20analytics%20experience%20delivering%20high-impact%20solutions.%0A%20Experience%20working%20with%20healthcare%2C%20telehealth%2C%20digital%20health%20datasets.%0A%20Demonstrated%20track%20record%20of%20parsing%20unstructured%20text/transcript%20data%20into%20structured%20modeling%20pipelines.%0A%20Bachelor%E2%80%99s%20or%20Master%E2%80%99s%20degree%20in%20Biomedical%20Data%20Science%2C%20Health%20Informatics%2C%20Biostatistics%2C%20or%20a%20related%20quantitative%20field.%0A%20%20Interview%20Process%3A%20%0A%20Recruiter%20Screen-%2030%20mins%0AHiring%20Manager%20Screen-%2030%20mins%0ATechnical%20Screen-%201hr%0APanel%20Interviews-%203%20hours%20%2B%20Lunch%20in%20Office%20in%20Palo%20Alto%0AAt%20this%20time%2C%20Midi%20is%20%20unable%20to%20provide%20visa%20sponsorship%20.%20Candidates%20must%20be%20authorized%20to%20work%20in%20the%20U.S.%20without%20current%20or%20future%20sponsorship%20needs.%0A%20This%20is%20a%20full-time%20W2%20position.%20The%20base%20salary%20range%20is%20%20144K-172K%20%20and%20will%20depend%20on%20experience.%20Midi%20pays%20a%20competitive%20base%20salary%2C%20plus%20equity%20and%20benefits.%20%0A%20Benefits%20Include%3A%0A%20%20Medical%20%28including%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "8ecc8f95efa3";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
