@@ -1,5 +1,21 @@
 [
 {
+"pid": "42e12873188b",
+"title": "Research Associate II - Social Sciences",
+"company": "University of Illinois Chicago",
+"location": "Rockford, IL",
+"intern": false,
+"alerted_at": 1797787230.4543393
+},
+{
+"pid": "d781693f2c19",
+"title": "Research Associate II - Social Sciences",
+"company": "UI Health",
+"location": "Chicago, IL",
+"intern": false,
+"alerted_at": 1797787230.4543393
+},
+{
 "pid": "9d7888f5d333",
 "title": "Epic Pharmacy Informatics Specialist",
 "company": "Driscoll Children's Hospital",
