@@ -3,26 +3,16 @@
 # ---- LinkedIn (public search, all US, entry/associate/internship levels)
 # LinkedIn levels: 1 internship, 2 entry, 3 associate, 4 mid-senior
 LINKEDIN_EXPERIENCE = "1,2,3,4"
+# Every scan runs all of these (OR-combined so it stays a handful of requests), newest first,
+# paging until results run out. Running every term every scan keeps alerts close to posting time.
 LINKEDIN_QUERIES = [
-    "clinical data analyst",
-    "health informatics",
-    "clinical informatics",
-    "healthcare data analyst",
-    "health data analyst",
-    "healthcare analytics",
-    "real world data",
-    "OMOP",
-    "FHIR analyst",
-    "EHR data analyst",
-    "population health analyst",
-    "clinical research data analyst",
-    "health informatics intern",
-    "healthcare data science intern",
-    "clinical data scientist",
-    "clinical quality analyst",
+    '"clinical data analyst" OR "healthcare data analyst" OR "health data analyst" OR "EHR data analyst" OR "clinical research data analyst"',
+    '"health informatics" OR "clinical informatics" OR "informatics analyst" OR OMOP OR FHIR',
+    '"healthcare analytics" OR "real world data" OR "real world evidence" OR "population health analyst" OR "clinical quality analyst"',
+    '"clinical data scientist" OR "health data scientist" OR "healthcare data science intern" OR "health informatics intern"',
 ]
-LINKEDIN_QUERIES_PER_RUN = 5          # rotates through the list, so each query runs about every 30 min
-LINKEDIN_WINDOW_SECONDS = 4 * 3600    # only postings from the last 4 hours
+LINKEDIN_PAGES = 3                    # 10 results per page
+LINKEDIN_WINDOW_SECONDS = 2 * 3600    # only postings from the last 2 hours
 
 # ---- Company career boards (health tech, payers, pharma, health systems)
 GREENHOUSE = [

@@ -366,7 +366,7 @@ __APPLIEDJS__
 </main></body></html>""".replace("__SET__", SET_HTML).replace("__SETJS__", SET_JS).replace("__APPLIEDJS__", APPLIED_JS)
 
 
-JOB_FIELDS = ("id", "source", "title", "company", "location", "url", "desc", "intern", "alerted_at")
+JOB_FIELDS = ("id", "source", "title", "company", "location", "url", "desc", "intern", "alerted_at", "posted")
 
 
 def write_job(j):

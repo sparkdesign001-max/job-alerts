@@ -75,31 +75,37 @@ def job(source, jid, title, company, location, url, posted="", desc=""):
 # ---------------------------------------------------------------- sources
 
 def linkedin(query):
-    """LinkedIn public (logged-out) job search. Entry level + internship + associate."""
-    params = {
-        "keywords": query,
-        "location": "United States",
-        "geoId": "103644278",
-        "f_TPR": f"r{C.LINKEDIN_WINDOW_SECONDS}",
-        "f_E": C.LINKEDIN_EXPERIENCE,
-        "sortBy": "DD",
-        "start": "0",
-    }
-    url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?" + urllib.parse.urlencode(params)
-    page = http(url, headers={"Accept": "text/html"})
+    """LinkedIn public (logged-out) job search, newest first, paging until results run out."""
     out = []
-    for card in page.split("<li")[1:]:
-        m_id = re.search(r"urn:li:jobPosting:(\d+)", card)
-        m_t = re.search(r'class="base-search-card__title"[^>]*>(.*?)</h3>', card, re.S)
-        m_c = re.search(r'class="base-search-card__subtitle"[^>]*>(.*?)</h4>', card, re.S)
-        m_l = re.search(r'class="job-search-card__location"[^>]*>(.*?)</span>', card, re.S)
-        m_d = re.search(r'datetime="([^"]+)"', card)
-        if not (m_id and m_t):
-            continue
-        jid = m_id.group(1)
-        out.append(job("linkedin", jid, m_t.group(1), m_c.group(1) if m_c else "",
-                       m_l.group(1) if m_l else "", f"https://www.linkedin.com/jobs/view/{jid}/",
-                       m_d.group(1) if m_d else ""))
+    for n in range(C.LINKEDIN_PAGES):
+        if n:
+            time.sleep(2)
+        params = {
+            "keywords": query,
+            "location": "United States",
+            "geoId": "103644278",
+            "f_TPR": f"r{C.LINKEDIN_WINDOW_SECONDS}",
+            "f_E": C.LINKEDIN_EXPERIENCE,
+            "sortBy": "DD",
+            "start": str(10 * n),
+        }
+        url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?" + urllib.parse.urlencode(params)
+        page = http(url, headers={"Accept": "text/html"})
+        cards = page.split("<li")[1:]
+        for card in cards:
+            m_id = re.search(r"urn:li:jobPosting:(\d+)", card)
+            m_t = re.search(r'class="base-search-card__title"[^>]*>(.*?)</h3>', card, re.S)
+            m_c = re.search(r'class="base-search-card__subtitle"[^>]*>(.*?)</h4>', card, re.S)
+            m_l = re.search(r'class="job-search-card__location"[^>]*>(.*?)</span>', card, re.S)
+            m_d = re.search(r'<time[^>]*>(.*?)</time>', card, re.S)
+            if not (m_id and m_t):
+                continue
+            jid = m_id.group(1)
+            ago = re.sub(r"\s+", " ", strip_tags(m_d.group(1))) if m_d else ""
+            out.append(job("linkedin", jid, m_t.group(1), m_c.group(1) if m_c else "",
+                           m_l.group(1) if m_l else "", f"https://www.linkedin.com/jobs/view/{jid}/", ago))
+        if len(cards) < 10:
+            break
     return out
 
 
@@ -221,14 +227,7 @@ def workday(entry):
 
 def run_sources():
     tasks = []
-    run_no = int(time.time() // 600)
-    # Rotate LinkedIn queries so each run only makes a few requests.
-    qs = C.LINKEDIN_QUERIES
-    n = C.LINKEDIN_QUERIES_PER_RUN
-    start = (run_no * n) % len(qs)
-    picked = [qs[(start + i) % len(qs)] for i in range(min(n, len(qs)))]
-    if os.environ.get("ALL_LINKEDIN") == "1":
-        picked = qs
+    picked = C.LINKEDIN_QUERIES
     tasks += [("linkedin", q, linkedin) for q in picked]
     tasks += [("greenhouse", t, greenhouse) for t in C.GREENHOUSE]
     tasks += [("lever", t, lever) for t in C.LEVER]
@@ -452,7 +451,7 @@ def main():
         new.append(j)
     print(f"fetched={len(jobs)} matched={len(matched)} new={len(new)} errors={len(errors)} first_run={first_run}")
     for j in new:
-        print(f"  NEW [{j['score']}] {j['title']} | {j['company']} | {j['location']} | {j['url']}")
+        print(f"  NEW [{j['score']}] {j['title']} | {j['company']} | {j['location']} | posted {j.get('posted') or '?'} | {j['url']}")
     if first_run:
         queue("note", title="Job alerts are live",
               message=f"Watching {len(matched)} matching jobs that are already open. "
