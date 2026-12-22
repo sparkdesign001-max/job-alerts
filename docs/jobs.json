@@ -1,5 +1,21 @@
 [
 {
+"pid": "04e6ff93869a",
+"title": "Res Data Analyst Assoc",
+"company": "Northwestern University",
+"location": "Chicago, IL",
+"intern": false,
+"alerted_at": 1797914137.3873267
+},
+{
+"pid": "d5b76110ce87",
+"title": "Clinical Research Assistant II, Endocrinology",
+"company": "UT Southwestern Medical Center",
+"location": "Dallas, TX",
+"intern": false,
+"alerted_at": 1797914137.3873267
+},
+{
 "pid": "3644c738d528",
 "title": "Junior Clinical Data Analyst",
 "company": "Medpace",
