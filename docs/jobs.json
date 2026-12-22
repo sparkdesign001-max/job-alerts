@@ -1,5 +1,29 @@
 [
 {
+"pid": "992d12238ca4",
+"title": "Clinical Nurse Informatics Specialist",
+"company": "Clinical Management Consultants",
+"location": "Oregon, United States",
+"intern": false,
+"alerted_at": 1797977342.9349296
+},
+{
+"pid": "46c769814483",
+"title": "Clinical Data Specialist",
+"company": "California Department of Health Care Access and Information",
+"location": "Sacramento, CA",
+"intern": false,
+"alerted_at": 1797977342.9349296
+},
+{
+"pid": "1a788fc089f0",
+"title": "EHR Population Health Application Analyst - 0778",
+"company": "TeleSolv Consulting",
+"location": "San Francisco, CA",
+"intern": false,
+"alerted_at": 1797977342.9349296
+},
+{
 "pid": "dbc80e66aee5",
 "title": "Revenue Cycle Informaticist",
 "company": "COGENT Infotech",
