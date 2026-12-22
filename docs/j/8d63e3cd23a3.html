@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Health Economics Intern at Arkansas Blue Cross and Blue Shield</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Health Economics Intern<span class="tag">Internship</span></h1>
+<p class="meta">Arkansas Blue Cross and Blue Shield &middot; Springdale, AR &middot; via LinkedIn &middot; alerted Dec 22, 2026</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4496515712/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">To learn more about Arkansas Blue Cross and Blue Shield Hiring Policies, please click   here  .
+  Job Summary
+ Compiling and organizing health care data
+  Analyzing data to assist in delivering optimal health care management and decision-making support the development of the personal health record strategy, associated data infrastructure and vendor relationships
+ Conceptualize and develop analytical systems that meet business needs.
+ Describe and disseminate significance of analytic results of business decision making and provide recommendations to senior leaders.
+ Lead analytics related to health information exchange, personal health records’ data infrastructure and other data needs.
+ Lead design, analysis, and interpretation of various data sources to meet health data strategy goals including but not limited to creation of personal health records.
+ Support strategic planning around health data analytics, including identification of appropriate data sources, integration, and quality assessment.
+ Take hands on role on issues related to interoperability, data capabilities and data readiness.
+ Develop appropriate dashboards and reporting tools to support health data analytics.
+ Using health care data to achieve administrative needs and goals.
+ Understanding data storage and data sharing methods
+ Investigating data to find patterns and trends.
+ Understanding health care business operations
+ Utilizing different data sources for analyses
+ Converting data into usable information that is easy to understand.
+ Developing reports and presentations
+ Communicating analytic insights to management use tools to create and continuously update reports on dashboards, and design analytic performance and business performance monitoring programs.
+ Design measurement programs for digital media, including videos, texts, contents and propose consistent implementation across platforms including data collection, transformation, and dashboards.
+ Generate insights on how various data points are and should be connected to create models for predicting future behaviors of media and marketing campaigns.
+ Design ROI studies and do the analysis, with program recommendations and answers to client questions.
+ Uncover opportunities in marketing and products.
+ Majors: Data Science, Economics, Health Analytics, Business Majors, Computer Science
+To be considered students must be a University of Arkansas, Fayetteville student.
+The internship program will run for 20 weeks, starting in the last month of summer, and extending into the fall semester. The first month will undergo a training period, working 20 hours per week. During the fall, interns will have the opportunity to work between 10 and up to 20 hours per week, depending on the needs of the hiring manager and department.
+The Summer Internship Program at Arkansas Blue Cross and Blue Shield is a key source for identifying, attracting and developing future talent within our company. We are seeking self-motivated candidates who possess a strong technical aptitude, keen analytical, problem-solving ability, excellent communication skills, and leadership skills.
+This program is a great way to gain a head start on your career by working on meaningful projects, learning valuable skills, connecting with employees and managers throughout the company, and potentially building a future career at the company. Through hands-on relevant work experience, the internship program will allow the student or graduate to learn the business of Arkansas Blue Cross.
+Interns will receive professional coaching and participate in team-building exercises. Weekly leadership forums are required where the intern will participate in open discussions regarding the corporate business and culture.
+Full-time Arkansas BlueCross BlueShield employees are not eligible for internships. Reference letters are not required.
+ Requirements
+  EDUCATION &amp; EXPERIENCE
+  Intern I
+    Sophomore year in college (At least 30 credit hours but fewer than 60 credit hours).
+  Cumulative GPA of 3.0 or higher.
+  A minimum of 6.0 college credit hours in one of the requested disciplines.
+  Intern must live in Arkansas during the internship program.
+  Intern II
+    Junior year in college (At least 60 credit hours but fewer than 90 credit hours).
+  Cumulative GPA of 3.0 or higher.
+  A minimum of 12.0 college credit hours in one of the requested disciplines.
+  Intern must live in Arkansas during the internship program.
+  Intern III
+    Senior year in college (At least 90 credit hours).
+  Cumulative GPA of 3.0 or higher.
+  A minimum of 18.0 college credit hours in one of the requested disciplines.
+  Intern must live in Arkansas during the internship program
+  Intern IV
+    Bachelor’s degree in requested discipline or a related degree if applicable
+  Cumulative GPA of 3.0 or higher.
+  Intern must live in Arkansas during the internship program.
+  Essential Skills &amp; Abilities
+ Computer Literacy
+Oral &amp; Written Communication
+Strong Interpersonal Skills
+Analytical
+Learning Quickly
+Teamwork
+Project Experience
+Presenting to Groups
+Presentation Development
+Problem Solving
+Highly Motivated Self-Starter
+   Work Ethics
+  Microsoft Office
+  Skills
+    Computer Literacy
+  Group Presentations
+  Group Problem Solving
+  Learning Quickly
+  Microsoft Office
+  Presentation Development
+  Professional Ethics
+  Project Experience
+  Self-Starter
+  Teamwork
+  Verbal Communications
+  Written Communication
+  Responsibilities
+    Assists with various job functions as needed.
+  Participates in projects as needed.
+ Certifications
+Hiring Range
+$16.00 - $18.00
+Security Requirements
+This position is identified as level three (3). This position must ensure the security and confidentiality of records and information to prevent substantial harm, embarrassment, inconvenience, or unfairness to any individual on whom information is maintained. The integrity of information must be maintained as outlined in the company Administrative Manual.
+Segregation of Duties
+Segregation of duties will be used to ensure that errors or irregularities are prevented or detected on a timely basis by employees in the normal course of business. This position must adhere to the segregation of duties guidelines in the Administrative Manual.
+Employment Type
+Seasonal (Seasonal)
+ ADA Requirements
+ 1.1 General Office Worker, Sedentary, Campus Travel - Someone who normally works in an office setting or remotely and routinely travels for work within walking distance of location of primary work assignment.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Health Economics Intern\nCompany: Arkansas Blue Cross and Blue Shield\nLocation: Springdale, AR\nLink: https://www.linkedin.com/jobs/view/4496515712/\n\nJob description:\nTo learn more about Arkansas Blue Cross and Blue Shield Hiring Policies, please click   here  .\n  Job Summary\n Compiling and organizing health care data\n  Analyzing data to assist in delivering optimal health care management and decision-making support the development of the personal health record strategy, associated data infrastructure and vendor relationships\n Conceptualize and develop analytical systems that meet business needs.\n Describe and disseminate significance of analytic results of business decision making and provide recommendations to senior leaders.\n Lead analytics related to health information exchange, personal health records\u2019 data infrastructure and other data needs.\n Lead design, analysis, and interpretation of various data sources to meet health data strategy goals including but not limited to creation of personal health records.\n Support strategic planning around health data analytics, including identification of appropriate data sources, integration, and quality assessment.\n Take hands on role on issues related to interoperability, data capabilities and data readiness.\n Develop appropriate dashboards and reporting tools to support health data analytics.\n Using health care data to achieve administrative needs and goals.\n Understanding data storage and data sharing methods\n Investigating data to find patterns and trends.\n Understanding health care business operations\n Utilizing different data sources for analyses\n Converting data into usable information that is easy to understand.\n Developing reports and presentations\n Communicating analytic insights to management use tools to create and continuously update reports on dashboards, and design analytic performance and business performance monitoring programs.\n Design measurement programs for digital media, including videos, texts, contents and propose consistent implementation across platforms including data collection, transformation, and dashboards.\n Generate insights on how various data points are and should be connected to create models for predicting future behaviors of media and marketing campaigns.\n Design ROI studies and do the analysis, with program recommendations and answers to client questions.\n Uncover opportunities in marketing and products.\n Majors: Data Science, Economics, Health Analytics, Business Majors, Computer Science\nTo be considered students must be a University of Arkansas, Fayetteville student.\nThe internship program will run for 20 weeks, starting in the last month of summer, and extending into the fall semester. The first month will undergo a training period, working 20 hours per week. During the fall, interns will have the opportunity to work between 10 and up to 20 hours per week, depending on the needs of the hiring manager and department.\nThe Summer Internship Program at Arkansas Blue Cross and Blue Shield is a key source for identifying, attracting and developing future talent within our company. We are seeking self-motivated candidates who possess a strong technical aptitude, keen analytical, problem-solving ability, excellent communication skills, and leadership skills.\nThis program is a great way to gain a head start on your career by working on meaningful projects, learning valuable skills, connecting with employees and managers throughout the company, and potentially building a future career at the company. Through hands-on relevant work experience, the internship program will allow the student or graduate to learn the business of Arkansas Blue Cross.\nInterns will receive professional coaching and participate in team-building exercises. Weekly leadership forums are required where the intern will participate in open discussions regarding the corporate business and culture.\nFull-time Arkansas BlueCross BlueShield employees are not eligible for internships. Reference letters are not required.\n Requirements\n  EDUCATION & EXPERIENCE\n  Intern I\n    Sophomore year in college (At least 30 credit hours but fewer than 60 credit hours).\n  Cumulative GPA of 3.0 or higher.\n  A minimum of 6.0 college credit hours in one of the requested disciplines.\n  Intern must live in Arkansas during the internship program.\n  Intern II\n    Junior year in college (At least 60 credit hours but fewer than 90 credit hours).\n  Cumulative GPA of 3.0 or higher.\n  A minimum of 12.0 college credit hours in one of the requested disciplines.\n  Intern must live in Arkansas during the internship program.\n  Intern III\n    Senior year in college (At least 90 credit hours).\n  Cumulative GPA of 3.0 or higher.\n  A minimum of 18.0 college credit hours in one of the requested disciplines.\n  Intern must live in Arkansas during the internship program\n  Intern IV\n    Bachelor\u2019s degree in requested discipline or a related degree if applicable\n  Cumulative GPA of 3.0 or higher.\n  Intern must live in Arkansas during the internship program.\n  Essential Skills & Abilities\n Computer Literacy\nOral & Written Communication\nStrong Interpersonal Skills\nAnalytical\nLearning Quickly\nTeamwork\nProject Experience\nPresenting to Groups\nPresentation Development\nProblem Solving\nHighly Motivated Self-Starter\n   Work Ethics\n  Microsoft Office\n  Skills\n    Computer Literacy\n  Group Presentations\n  Group Problem Solving\n  Learning Quickly\n  Microsoft Office\n  Presentation Development\n  Professional Ethics\n  Project Experience\n  Self-Starter\n  Teamwork\n  Verbal Communications\n  Written Communication\n  Responsibilities\n    Assists with various job functions as needed.\n  Participates in projects as needed.\n Certifications\nHiring Range\n$16.00 - $18.00\nSecurity Requirements\nThis position is identified as level three (3). This position must ensure the security and confidentiality of records and information to prevent substantial harm, embarrassment, inconvenience, or unfairness to any individual on whom information is maintained. The integrity of information must be maintained as outlined in the company Administrative Manual.\nSegregation of Duties\nSegregation of duties will be used to ensure that errors or irregularities are prevented or detected on a timely basis by employees in the normal course of business. This position must adhere to the segregation of duties guidelines in the Administrative Manual.\nEmployment Type\nSeasonal (Seasonal)\n ADA Requirements\n 1.1 General Office Worker, Sedentary, Campus Travel - Someone who normally works in an office setting or remotely and routinely travels for work within walking distance of location of primary work assignment.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Health%20Economics%20Intern%0ACompany%3A%20Arkansas%20Blue%20Cross%20and%20Blue%20Shield%0ALocation%3A%20Springdale%2C%20AR%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4496515712/%0A%0AJob%20description%3A%0ATo%20learn%20more%20about%20Arkansas%20Blue%20Cross%20and%20Blue%20Shield%20Hiring%20Policies%2C%20please%20click%20%20%20here%20%20.%0A%20%20Job%20Summary%0A%20Compiling%20and%20organizing%20health%20care%20data%0A%20%20Analyzing%20data%20to%20assist%20in%20delivering%20optimal%20health%20care%20management%20and%20decision-making%20support%20the%20development%20of%20the%20personal%20health%20record%20strategy%2C%20associated%20data%20infrastructure%20and%20vendor%20relationships%0A%20Conceptualize%20and%20develop%20analytical%20systems%20that%20meet%20business%20needs.%0A%20Describe%20and%20disseminate%20significance%20of%20analytic%20results%20of%20business%20decision%20making%20and%20provide%20recommendations%20to%20senior%20leaders.%0A%20Lead%20analytics%20related%20to%20health%20information%20exchange%2C%20personal%20health%20records%E2%80%99%20data%20infrastructure%20and%20other%20data%20needs.%0A%20Lead%20design%2C%20analysis%2C%20and%20interpretation%20of%20various%20data%20sources%20to%20meet%20health%20data%20strategy%20goals%20including%20but%20not%20limited%20to%20creation%20of%20personal%20health%20records.%0A%20Support%20strategic%20planning%20around%20health%20data%20analytics%2C%20including%20identification%20of%20appropriate%20data%20sources%2C%20integration%2C%20and%20quality%20assessment.%0A%20Take%20hands%20on%20role%20on%20issues%20related%20to%20interoperability%2C%20data%20capabilities%20and%20data%20readiness.%0A%20Develop%20appropriate%20dashboards%20and%20reporting%20tools%20to%20support%20health%20data%20analytics.%0A%20Using%20health%20care%20data%20to%20achieve%20administrative%20needs%20and%20goals.%0A%20Understanding%20data%20storage%20and%20data%20sharing%20methods%0A%20Investigating%20data%20to%20find%20patterns%20and%20trends.%0A%20Understanding%20health%20care%20business%20operations%0A%20Utilizing%20different%20data%20sources%20for%20analyses%0A%20Converting%20data%20into%20usable%20information%20that%20is%20easy%20to%20understand.%0A%20Developing%20reports%20and%20presentations%0A%20Communicating%20analytic%20insights%20to%20management%20use%20tools%20to%20create%20and%20continuously%20update%20reports%20on%20dashboards%2C%20and%20design%20analytic%20performance%20and%20business%20performance%20monitoring%20programs.%0A%20Design%20measurement%20programs%20for%20digital%20media%2C%20including%20videos%2C%20texts%2C%20contents%20and%20propose%20consistent%20implementation%20across%20platforms%20including%20data%20collection%2C%20transformation%2C%20and%20dashboards.%0A%20Generate%20insights%20on%20how%20various%20data%20points%20are%20and%20should%20be%20connected%20to%20create%20models%20for%20predicting%20future%20behaviors%20of%20media%20and%20marketing%20campaigns.%0A%20Design%20ROI%20studies%20and%20do%20the%20analysis%2C%20with%20program%20recommendations%20and%20answers%20to%20client%20questions.%0A%20Uncover%20opportunities%20in%20marketing%20and%20products.%0A%20Majors%3A%20Data%20Science%2C%20Economics%2C%20Health%20Analytics%2C%20Business%20Majors%2C%20Computer%20Science%0ATo%20be%20considered%20students%20must%20be%20a%20University%20of%20Arkansas%2C%20Fayetteville%20student.%0AThe%20internship%20program%20will%20run%20for%2020%20weeks%2C%20starting%20in%20the%20last%20month%20of%20summer%2C%20and%20extending%20into%20the%20fall%20semester.%20The%20first%20month%20will%20undergo%20a%20training%20period%2C%20working%2020%20hours%20per%20week.%20During%20the%20fall%2C%20interns%20will%20have%20the%20opportunity%20to%20work%20between%2010%20and%20up%20to%2020%20hours%20per%20week%2C%20depending%20on%20the%20needs%20of%20the%20hiring%20manager%20and%20department.%0AThe%20Summer%20Internship%20Program%20at%20Arkansas%20Blue%20Cross%20and%20Blue%20Shield%20is%20a%20key%20source%20for%20identifying%2C%20attracting%20and%20developing%20future%20talent%20within%20our%20company.%20We%20are%20seeking%20self-motivated%20candidates%20who%20possess%20a%20strong%20technical%20aptitude%2C%20keen%20analytical%2C%20problem-solving%20ability%2C%20excellent%20communication%20skills%2C%20and%20leadership%20skills.%0AThis%20program%20is%20a%20great%20way%20to%20gain%20a%20head%20start%20on%20your%20career%20by%20working%20on%20meaningful%20projects%2C%20learning%20valuable%20skills%2C%20connecting%20with%20employees%20and%20managers%20throughout%20the%20company%2C%20and%20potentially%20building%20a%20future%20career%20at%20the%20company.%20Through%20hands-on%20relevant%20work%20experience%2C%20the%20internship%20program%20will%20allow%20the%20student%20or%20graduate%20to%20learn%20the%20business%20of%20Arkansas%20Blue%20Cross.%0AInterns%20will%20receive%20professional%20coaching%20and%20participate%20in%20team-building%20exercises.%20Weekly%20leadership%20forums%20are%20required%20where%20the%20intern%20will%20participate%20in%20open%20discussions%20regarding%20the%20corporate%20business%20and%20culture.%0AFull-time%20Arkansas%20BlueCross%20BlueShield%20employees%20are%20not%20eligible%20for%20internships.%20Reference%20letters%20are%20not%20required.%0A%20Requirements%0A%20%20EDUCATION%20%26%20EXPERIENCE%0A%20%20Intern%20I%0A%20%20%20%20Sophomore%20year%20in%20college%20%28At%20least%2030%20credit%20hours%20but%20fewer%20than%2060%20credit%20hours%29.%0A%20%20Cumulative%20GPA%20of%203.0%20or%20higher.%0A%20%20A%20minimum%20of%206.0%20college%20credit%20hours%20in%20one%20of%20the%20requested%20disciplines.%0A%20%20Intern%20must%20live%20in%20Arkansas%20during%20the%20internship%20program.%0A%20%20Intern%20II%0A%20%20%20%20Junior%20year%20in%20college%20%28At%20least%2060%20credit%20hours%20but%20fewer%20than%2090%20credit%20hours%29.%0A%20%20Cumulative%20GPA%20of%203.0%20or%20higher.%0A%20%20A%20minimum%20of%2012.0%20college%20credit%20hours%20in%20one%20of%20the%20requested%20disciplines.%0A%20%20Intern%20must%20live%20in%20Arkansas%20during%20the%20internship%20program.%0A%20%20Intern%20III%0A%20%20%20%20Senior%20year%20in%20college%20%28At%20least%2090%20credit%20hours%29.%0A%20%20Cumulative%20GPA%20of%203.0%20or%20higher.%0A%20%20A%20minimum%20of%2018.0%20college%20credit%20hours%20in%20one%20of%20the%20requested%20disciplines.%0A%20%20Intern%20must%20live%20in%20Arkansas%20during%20the%20internship%20program%0A%20%20Intern%20IV%0A%20%20%20%20Bachelor%E2%80%99s%20degree%20in%20requested%20discipline%20or%20a%20related%20degree%20if%20applicable%0A%20%20Cumulative%20GPA%20of%203.0%20or%20higher.%0A%20%20Intern%20must%20live%20in%20Arkansas%20during%20the%20internship%20program.%0A%20%20Essential%20Skills%20%26%20Abilities%0A%20Computer%20Literacy%0AOral%20%26%20Written%20Communication%0AStrong%20Interpersonal%20Skills%0AAnalytical%0ALearning%20Quickly%0ATeamwork%0AProject%20Experience%0APresenting%20to%20Groups%0APresentation%20Development%0AProblem%20Solving%0AHighly%20Motivated%20Self-Starter%0A%20%20%20Work%20Ethics%0A%20%20Microsoft%20Office%0A%20%20Skills%0A%20%20%20%20Computer%20Literacy%0A%20%20Group%20Presentations%0A%20%20Group%20Problem%20Solving%0A%20%20Learning%20Quickly%0A%20%20Microsoft%20Office%0A%20%20Presentation%20Development%0A%20%20Professional%20Ethics%0A%20%20Project%20Experience%0A%20%20Self-Starter%0A%20%20Teamwork%0A%20%20Verbal%20Communications%0A%20%20Written%20Communication%0A%20%20Responsibilities%0A%20%20%20%20Assists%20with%20various%20job%20functions%20as%20needed.%0A%20%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "8d63e3cd23a3";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
