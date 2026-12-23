@@ -1,5 +1,29 @@
 [
 {
+"pid": "94d4e987a65d",
+"title": "Temporary Research Assistant",
+"company": "Rutgers University",
+"location": "New Brunswick, NJ",
+"intern": false,
+"alerted_at": 1798007448.4644573
+},
+{
+"pid": "9729c4975d86",
+"title": "Clinical Informatics Liaison, Greenville, Full Time, Days",
+"company": "Prisma Health",
+"location": "Greenville, SC",
+"intern": false,
+"alerted_at": 1798007448.4644573
+},
+{
+"pid": "6d76dcd4281d",
+"title": "Clinical Integration Analyst - Riverside University Health Systeem (Clinical Informatics)",
+"company": "County of Riverside",
+"location": "Riverside County, CA",
+"intern": false,
+"alerted_at": 1798007448.4644573
+},
+{
 "pid": "e742cc311305",
 "title": "Provider Data Analyst",
 "company": "Elevance Health",
