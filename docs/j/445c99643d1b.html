@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Scientist at U.S. Department of Veterans Affairs</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Scientist</h1>
+<p class="meta">U.S. Department of Veterans Affairs &middot; Hines, IL &middot; via LinkedIn &middot; alerted Dec 23, 2026, 12:44 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4505980436/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Summary
+ Please note: There is no pay associated with this position. This position serves as Without Compensation Research Health System Specialist within the Office of Research and Development (ORD). The role supports project teams in maintaining labor economics - survey methods - behavioral economics - causal inference that is complementary to the VA investigators&#x27; knowledge of Veteran health care - VA data systems - and the Veteran population.
+ Qualifications
+ To qualify for this position - applicants must meet all requirements by the closing date of this announcement - 01/06/2027. You may qualify based on your education as described below:
+ Basic Requirements
+   Research Positions: Positions that primarily involve scientific inquiry or investigation - or research-type exploratory development of a creative or advanced scientific nature - where the knowledge required to perform the work successfully is typically and primarily acquired through graduate study (master&#x27;s or equivalent degree for GS-11 - Ph.D. or equivalent for GS-12)
+ The work is such that the academic preparation will equip the applicant to perform the full range of professional work of the position after a short orientation period
+ Qualification on the basis of education--Applicants for such research positions can be considered qualified for GS-11 if they possess an appropriate master&#x27;s or equivalent graduate degree - and qualified for GS-12 if they possess a Ph.D. or equivalent doctoral degree
+ Qualification on the basis of experience--Applicants who furnish positive evidence that they have performed highly creative or outstanding research that has led or can lead to major advances in a specific area of research - to a major advance in the discipline or field of science involved - or to major advances in science in general - can be rated under this provision for highly demanding research positions requiring similar abilities
+ Under these circumstances - applicants can be rated eligible for the next higher grade level above that for which they would normally be rated - provided they have not been rated eligible at this higher grade on the basis of meeting the graduate study requirements described in paragraph 1 above
+ To receive this rating - the work must have been creative in the sense that it developed a basic principle - product - concept - method - approach - or technique - or provided a body of basic information that opened the way for a major advance in the discipline or field of science involved - or to advances in science in general - by providing a method of solving other problems - opening areas of research - or providing the means of exploiting the application of science in a major area
+ Applicants cannot receive an &quot;&quot;extra&quot;&quot; grade for education - and an additional &quot;&quot;extra&quot;&quot; grade for appropriate experience
+ Combination of Graduate Education and Professional Experience: Combinations of successfully completed graduate level education and specialized experience may be used to meet total experience requirements
+ Only graduate level education in excess of the amount required for the next lower grade level may be combined with experience
+ For example - an applicant with 6 months of appropriate experience equivalent to GS-7 (50 percent of the experience requirement for GS-9) and 27 semester hours of appropriate graduate education (50 percent of the education requirement for GS-9 - in excess of that required for GS-7) would be qualified for a GS-9 position (assuming that there is no evidence that the attended college or university requires more than 18 semester hours as equivalent to a year of graduate study)
+ Experience refers to paid and unpaid experience - including volunteer work done through National Service programs (e.g. - Peace Corps - AmeriCorps) and other organizations (e.g. - professional
+ philanthropic
+ religions
+ spiritual
+ community
+ student
+ social)
+ Volunteer work helps build critical competencies - knowledge - and skills and can provide valuable training and experience that translates directly to paid employment
+ You will receive credit for all qualifying experience - including volunteer experience
+ Note: A full year of work is considered to be 35-40 hours of work per week
+ Part-time experience will be credited on the basis of time actually spent in appropriate activities
+ Applicants wishing to receive credit for such experience must indicate clearly the nature of their duties and responsibilities in each position and the number of hours a week spent in such employment
+ Physical Requirements: The work is predominantly sedentary
+ Typically - the employee sits comfortably to do the work
+ However - there will be some walking - standing - bending and carrying of items of moderate weight such as large binders - banker style file boxes - meeting materials - papers - books or small parts
+ Hand and eye coordination for delicate testing procedures may be the only special physical demand required to perform the work.
+ Duties
+  The initial application review cut-off for this job announcement is 50 applications
+ The first 50 applications received will be considered first
+ Applications received after the initial cut-off number (50 applications) may not receive consideration unless otherwise requested by management
+ Major Duties: Statistical Programming Econometric Methods Analysis of Survey Administrative Data Provide Support on project management - study design - and data analysis Work Schedule: Full-time (Without Compensation) Virtual: This position may be authorized for Virtual Work
+ Virtual Work eligibility is for current VA employees that are already subject to the return to the in-person work mandate in their current position
+ Definition of Virtual Work: Employee works outside of original hiring duty station at a VA-owned or leased space
+ Return to Office (RTO): RTO mandates are in effect and selectees will be required to report to in-person work unless they are approved for an exception or an exemption
+ Any approval for an RTO exception - exemption - or extension will happen after a tentative job offer - but before a final job offer.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Data Scientist\nCompany: U.S. Department of Veterans Affairs\nLocation: Hines, IL\nLink: https://www.linkedin.com/jobs/view/4505980436/\n\nJob description:\nSummary\n Please note: There is no pay associated with this position. This position serves as Without Compensation Research Health System Specialist within the Office of Research and Development (ORD). The role supports project teams in maintaining labor economics - survey methods - behavioral economics - causal inference that is complementary to the VA investigators' knowledge of Veteran health care - VA data systems - and the Veteran population.\n Qualifications\n To qualify for this position - applicants must meet all requirements by the closing date of this announcement - 01/06/2027. You may qualify based on your education as described below:\n Basic Requirements\n   Research Positions: Positions that primarily involve scientific inquiry or investigation - or research-type exploratory development of a creative or advanced scientific nature - where the knowledge required to perform the work successfully is typically and primarily acquired through graduate study (master's or equivalent degree for GS-11 - Ph.D. or equivalent for GS-12)\n The work is such that the academic preparation will equip the applicant to perform the full range of professional work of the position after a short orientation period\n Qualification on the basis of education--Applicants for such research positions can be considered qualified for GS-11 if they possess an appropriate master's or equivalent graduate degree - and qualified for GS-12 if they possess a Ph.D. or equivalent doctoral degree\n Qualification on the basis of experience--Applicants who furnish positive evidence that they have performed highly creative or outstanding research that has led or can lead to major advances in a specific area of research - to a major advance in the discipline or field of science involved - or to major advances in science in general - can be rated under this provision for highly demanding research positions requiring similar abilities\n Under these circumstances - applicants can be rated eligible for the next higher grade level above that for which they would normally be rated - provided they have not been rated eligible at this higher grade on the basis of meeting the graduate study requirements described in paragraph 1 above\n To receive this rating - the work must have been creative in the sense that it developed a basic principle - product - concept - method - approach - or technique - or provided a body of basic information that opened the way for a major advance in the discipline or field of science involved - or to advances in science in general - by providing a method of solving other problems - opening areas of research - or providing the means of exploiting the application of science in a major area\n Applicants cannot receive an \"\"extra\"\" grade for education - and an additional \"\"extra\"\" grade for appropriate experience\n Combination of Graduate Education and Professional Experience: Combinations of successfully completed graduate level education and specialized experience may be used to meet total experience requirements\n Only graduate level education in excess of the amount required for the next lower grade level may be combined with experience\n For example - an applicant with 6 months of appropriate experience equivalent to GS-7 (50 percent of the experience requirement for GS-9) and 27 semester hours of appropriate graduate education (50 percent of the education requirement for GS-9 - in excess of that required for GS-7) would be qualified for a GS-9 position (assuming that there is no evidence that the attended college or university requires more than 18 semester hours as equivalent to a year of graduate study)\n Experience refers to paid and unpaid experience - including volunteer work done through National Service programs (e.g. - Peace Corps - AmeriCorps) and other organizations (e.g. - professional\n philanthropic\n religions\n spiritual\n community\n student\n social)\n Volunteer work helps build critical competencies - knowledge - and skills and can provide valuable training and experience that translates directly to paid employment\n You will receive credit for all qualifying experience - including volunteer experience\n Note: A full year of work is considered to be 35-40 hours of work per week\n Part-time experience will be credited on the basis of time actually spent in appropriate activities\n Applicants wishing to receive credit for such experience must indicate clearly the nature of their duties and responsibilities in each position and the number of hours a week spent in such employment\n Physical Requirements: The work is predominantly sedentary\n Typically - the employee sits comfortably to do the work\n However - there will be some walking - standing - bending and carrying of items of moderate weight such as large binders - banker style file boxes - meeting materials - papers - books or small parts\n Hand and eye coordination for delicate testing procedures may be the only special physical demand required to perform the work.\n Duties\n  The initial application review cut-off for this job announcement is 50 applications\n The first 50 applications received will be considered first\n Applications received after the initial cut-off number (50 applications) may not receive consideration unless otherwise requested by management\n Major Duties: Statistical Programming Econometric Methods Analysis of Survey Administrative Data Provide Support on project management - study design - and data analysis Work Schedule: Full-time (Without Compensation) Virtual: This position may be authorized for Virtual Work\n Virtual Work eligibility is for current VA employees that are already subject to the return to the in-person work mandate in their current position\n Definition of Virtual Work: Employee works outside of original hiring duty station at a VA-owned or leased space\n Return to Office (RTO): RTO mandates are in effect and selectees will be required to report to in-person work unless they are approved for an exception or an exemption\n Any approval for an RTO exception - exemption - or extension will happen after a tentative job offer - but before a final job offer.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Data%20Scientist%0ACompany%3A%20U.S.%20Department%20of%20Veterans%20Affairs%0ALocation%3A%20Hines%2C%20IL%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4505980436/%0A%0AJob%20description%3A%0ASummary%0A%20Please%20note%3A%20There%20is%20no%20pay%20associated%20with%20this%20position.%20This%20position%20serves%20as%20Without%20Compensation%20Research%20Health%20System%20Specialist%20within%20the%20Office%20of%20Research%20and%20Development%20%28ORD%29.%20The%20role%20supports%20project%20teams%20in%20maintaining%20labor%20economics%20-%20survey%20methods%20-%20behavioral%20economics%20-%20causal%20inference%20that%20is%20complementary%20to%20the%20VA%20investigators%27%20knowledge%20of%20Veteran%20health%20care%20-%20VA%20data%20systems%20-%20and%20the%20Veteran%20population.%0A%20Qualifications%0A%20To%20qualify%20for%20this%20position%20-%20applicants%20must%20meet%20all%20requirements%20by%20the%20closing%20date%20of%20this%20announcement%20-%2001/06/2027.%20You%20may%20qualify%20based%20on%20your%20education%20as%20described%20below%3A%0A%20Basic%20Requirements%0A%20%20%20Research%20Positions%3A%20Positions%20that%20primarily%20involve%20scientific%20inquiry%20or%20investigation%20-%20or%20research-type%20exploratory%20development%20of%20a%20creative%20or%20advanced%20scientific%20nature%20-%20where%20the%20knowledge%20required%20to%20perform%20the%20work%20successfully%20is%20typically%20and%20primarily%20acquired%20through%20graduate%20study%20%28master%27s%20or%20equivalent%20degree%20for%20GS-11%20-%20Ph.D.%20or%20equivalent%20for%20GS-12%29%0A%20The%20work%20is%20such%20that%20the%20academic%20preparation%20will%20equip%20the%20applicant%20to%20perform%20the%20full%20range%20of%20professional%20work%20of%20the%20position%20after%20a%20short%20orientation%20period%0A%20Qualification%20on%20the%20basis%20of%20education--Applicants%20for%20such%20research%20positions%20can%20be%20considered%20qualified%20for%20GS-11%20if%20they%20possess%20an%20appropriate%20master%27s%20or%20equivalent%20graduate%20degree%20-%20and%20qualified%20for%20GS-12%20if%20they%20possess%20a%20Ph.D.%20or%20equivalent%20doctoral%20degree%0A%20Qualification%20on%20the%20basis%20of%20experience--Applicants%20who%20furnish%20positive%20evidence%20that%20they%20have%20performed%20highly%20creative%20or%20outstanding%20research%20that%20has%20led%20or%20can%20lead%20to%20major%20advances%20in%20a%20specific%20area%20of%20research%20-%20to%20a%20major%20advance%20in%20the%20discipline%20or%20field%20of%20science%20involved%20-%20or%20to%20major%20advances%20in%20science%20in%20general%20-%20can%20be%20rated%20under%20this%20provision%20for%20highly%20demanding%20research%20positions%20requiring%20similar%20abilities%0A%20Under%20these%20circumstances%20-%20applicants%20can%20be%20rated%20eligible%20for%20the%20next%20higher%20grade%20level%20above%20that%20for%20which%20they%20would%20normally%20be%20rated%20-%20provided%20they%20have%20not%20been%20rated%20eligible%20at%20this%20higher%20grade%20on%20the%20basis%20of%20meeting%20the%20graduate%20study%20requirements%20described%20in%20paragraph%201%20above%0A%20To%20receive%20this%20rating%20-%20the%20work%20must%20have%20been%20creative%20in%20the%20sense%20that%20it%20developed%20a%20basic%20principle%20-%20product%20-%20concept%20-%20method%20-%20approach%20-%20or%20technique%20-%20or%20provided%20a%20body%20of%20basic%20information%20that%20opened%20the%20way%20for%20a%20major%20advance%20in%20the%20discipline%20or%20field%20of%20science%20involved%20-%20or%20to%20advances%20in%20science%20in%20general%20-%20by%20providing%20a%20method%20of%20solving%20other%20problems%20-%20opening%20areas%20of%20research%20-%20or%20providing%20the%20means%20of%20exploiting%20the%20application%20of%20science%20in%20a%20major%20area%0A%20Applicants%20cannot%20receive%20an%20%22%22extra%22%22%20grade%20for%20education%20-%20and%20an%20additional%20%22%22extra%22%22%20grade%20for%20appropriate%20experience%0A%20Combination%20of%20Graduate%20Education%20and%20Professional%20Experience%3A%20Combinations%20of%20successfully%20completed%20graduate%20level%20education%20and%20specialized%20experience%20may%20be%20used%20to%20meet%20total%20experience%20requirements%0A%20Only%20graduate%20level%20education%20in%20excess%20of%20the%20amount%20required%20for%20the%20next%20lower%20grade%20level%20may%20be%20combined%20with%20experience%0A%20For%20example%20-%20an%20applicant%20with%206%20months%20of%20appropriate%20experience%20equivalent%20to%20GS-7%20%2850%20percent%20of%20the%20experience%20requirement%20for%20GS-9%29%20and%2027%20semester%20hours%20of%20appropriate%20graduate%20education%20%2850%20percent%20of%20the%20education%20requirement%20for%20GS-9%20-%20in%20excess%20of%20that%20required%20for%20GS-7%29%20would%20be%20qualified%20for%20a%20GS-9%20position%20%28assuming%20that%20there%20is%20no%20evidence%20that%20the%20attended%20college%20or%20university%20requires%20more%20than%2018%20semester%20hours%20as%20equivalent%20to%20a%20year%20of%20graduate%20study%29%0A%20Experience%20refers%20to%20paid%20and%20unpaid%20experience%20-%20including%20volunteer%20work%20done%20through%20National%20Service%20programs%20%28e.g.%20-%20Peace%20Corps%20-%20AmeriCorps%29%20and%20other%20organizations%20%28e.g.%20-%20professional%0A%20philanthropic%0A%20religions%0A%20spiritual%0A%20community%0A%20student%0A%20social%29%0A%20Volunteer%20work%20helps%20build%20critical%20competencies%20-%20knowledge%20-%20and%20skills%20and%20can%20provide%20valuable%20training%20and%20experience%20that%20translates%20directly%20to%20paid%20employment%0A%20You%20will%20receive%20credit%20for%20all%20qualifying%20experience%20-%20including%20volunteer%20experience%0A%20Note%3A%20A%20full%20year%20of%20work%20is%20considered%20to%20be%2035-40%20hours%20of%20work%20per%20week%0A%20Part-time%20experience%20will%20be%20credited%20on%20the%20basis%20of%20time%20actually%20spent%20in%20appropriate%20activities%0A%20Applicants%20wishing%20to%20receive%20credit%20for%20such%20experience%20must%20indicate%20clearly%20the%20nature%20of%20their%20duties%20and%20responsibilities%20in%20each%20position%20and%20the%20number%20of%20hours%20a%20week%20spent%20in%20such%20employment%0A%20Physical%20Requirements%3A%20The%20work%20is%20predominantly%20sedentary%0A%20Typically%20-%20the%20employee%20sits%20comfortably%20to%20do%20the%20work%0A%20However%20-%20there%20will%20be%20some%20walking%20-%20standing%20-%20bending%20and%20carrying%20of%20items%20of%20moderate%20weight%20such%20as%20large%20binders%20-%20banker%20style%20file%20boxes%20-%20meeting%20materials%20-%20papers%20-%20books%20or%20small%20parts%0A%20Hand%20and%20eye%20coordination%20for%20delicate%20testing%20procedures%20may%20be%20the%20only%20special%20physical%20demand%20required%20to%20perform%20the%20work.%0A%20Duties%0A%20%20The%20initial%20application%20review%20cut-off%20for%20this%20job%20announcement%20is%2050%20applications%0A%20The%20first%2050%20applications%20received%20will%20be%20considered%20first%0A%20Applications%20received%20after%20the%20initial%20cut-off%20number%20%2850%20applications%29%20may%20not%20receive%20consideration%20unless%20otherwise%20requested%20by%20management%0A%20Major%20Duties%3A%20Statistical%20Programming%20Econometric%20Methods%20Analysis%20of%20Survey%20Administrative%20Data%20Provide%20Support%20on%20project%20management%20-%20study%20design%20-%20and%20data%20analysis%20Work%20Schedule%3A%20Full-time%20%28Without%20Compensation%29%20Virtual%3A%20This%20position%20may%20be%20authorized%20for%20Virtual%20Work%0A%20Virtual%20Work%20eligibility%20is%20for%20current%20VA%20employees%20that%20are%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "445c99643d1b";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
