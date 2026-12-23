@@ -1,5 +1,21 @@
 [
 {
+"pid": "ba6a2d79adcd",
+"title": "Clinical Informatics Trainer Associate",
+"company": "Advocate Health Care",
+"location": "Allenton, WI",
+"intern": false,
+"alerted_at": 1797998404.155494
+},
+{
+"pid": "c3175c9c653a",
+"title": "Clinical Informatics Trainer",
+"company": "Advocate Health Care",
+"location": "Allenton, WI",
+"intern": false,
+"alerted_at": 1797998404.155494
+},
+{
 "pid": "9d2c927207e2",
 "title": "Data Analyst I Healthcare Analytics",
 "company": "TalentHop",
