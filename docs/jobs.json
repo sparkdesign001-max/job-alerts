@@ -1,5 +1,21 @@
 [
 {
+"pid": "3b2d9725652c",
+"title": "Senior Informaticist",
+"company": "Intermountain Health",
+"location": "Salt Lake City, UT",
+"intern": false,
+"alerted_at": 1798000201.3532326
+},
+{
+"pid": "2cc76d02d02e",
+"title": "Pulmonary Informaticist - 142659",
+"company": "UC San Diego Health",
+"location": "San Diego, CA",
+"intern": false,
+"alerted_at": 1798000201.3532326
+},
+{
 "pid": "ba6a2d79adcd",
 "title": "Clinical Informatics Trainer Associate",
 "company": "Advocate Health Care",
