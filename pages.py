@@ -10,6 +10,8 @@ import json
 import os
 import time
 import urllib.parse
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import config as C
 
@@ -229,6 +231,14 @@ def source_label(j):
     return {"linkedin": "LinkedIn"}.get(j["source"], j["source"].title())
 
 
+ET = ZoneInfo("America/New_York")
+
+
+def et(ts, fmt):
+    """Format a timestamp in US Eastern time (EST/EDT handled automatically)."""
+    return datetime.fromtimestamp(ts, ET).strftime(fmt)
+
+
 def esc(s):
     return html.escape(s or "", quote=True)
 
@@ -243,7 +253,7 @@ def head(title):
 def job_page(job):
     prompt = build_prompt(job, job.get("desc", ""))
     intern = '<span class="tag">Internship</span>' if job.get("intern") else ""
-    posted = time.strftime("%b %d, %Y", time.gmtime(job["alerted_at"]))
+    posted = et(job["alerted_at"], "%b %d, %Y, %-I:%M %p %Z")
     data = json.dumps({"prompt": prompt, "quick": claude_new_url(job)}).replace("</", "<\\/")
     default_project = json.dumps(C.CLAUDE_PROJECT_URL.strip())
     return head(f"{job['title']} at {job['company']}") + f"""
@@ -331,7 +341,7 @@ document.getElementById('copy').onclick = async () => {{
 def index_page(entries):
     rows = []
     for e in entries:
-        when = time.strftime("%b %d, %H:%M UTC", time.gmtime(e["alerted_at"]))
+        when = et(e["alerted_at"], "%b %d, %-I:%M %p %Z")
         tag = ' <span class="tag">Internship</span>' if e.get("intern") else ""
         rows.append(f'<tr data-pid="{e["pid"]}"><td><a href="j/{e["pid"]}.html">{esc(e["title"])}</a>{tag}<br>'
                     f'<span class="small">{esc(e["company"])} &middot; {esc(e["location"])}</span></td>'
