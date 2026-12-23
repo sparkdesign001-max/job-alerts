@@ -1,5 +1,21 @@
 [
 {
+"pid": "dd4303432f04",
+"title": "Project - Senior Consultant, Financial Crime Healthcare Data Analytics Services",
+"company": "Deloitte",
+"location": "Des Moines, IA",
+"intern": false,
+"alerted_at": 1798019530.1365368
+},
+{
+"pid": "2a8a87fab91d",
+"title": "Clinical Analyst, Digital Pathology Application",
+"company": "Caris Life Sciences",
+"location": "Phoenix, AZ",
+"intern": false,
+"alerted_at": 1798019530.1365368
+},
+{
 "pid": "c0b53ee628a6",
 "title": "Preventive Medicine and Population Health SME \u2013 Independent Consultant Talent Pipeline",
 "company": "Altarum",
