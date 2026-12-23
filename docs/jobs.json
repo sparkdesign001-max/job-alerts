@@ -1,5 +1,13 @@
 [
 {
+"pid": "23e59ee3d80d",
+"title": "Nursing Informatics Specialist",
+"company": "Tufts Medicine",
+"location": "Boston, MA",
+"intern": false,
+"alerted_at": 1798048597.610802
+},
+{
 "pid": "fa1579c4fef6",
 "title": "Biostatistician I",
 "company": "Harvard T.H. Chan School of Public Health",
