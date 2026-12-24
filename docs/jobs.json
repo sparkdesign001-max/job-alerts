@@ -1,5 +1,45 @@
 [
 {
+"pid": "b23c0810a92a",
+"title": "Data Analyst - Workday Student",
+"company": "Rush University Medical Center",
+"location": "Chicago, IL",
+"intern": false,
+"alerted_at": 1798132253.101057
+},
+{
+"pid": "c5269a77a819",
+"title": "Research Associate, Outcomes Research, FT, 8A-4:30P",
+"company": "Baptist Health",
+"location": "Boynton Beach, FL",
+"intern": false,
+"alerted_at": 1798132253.101057
+},
+{
+"pid": "e9e5538a73a7",
+"title": "Clinical Informaticist / Clinical Education",
+"company": "Children's Nebraska",
+"location": "Omaha, NE",
+"intern": false,
+"alerted_at": 1798132253.101057
+},
+{
+"pid": "6a6817d37896",
+"title": "Sr Informatics Specialist",
+"company": "Rush University Medical Center",
+"location": "Chicago, IL",
+"intern": false,
+"alerted_at": 1798132253.101057
+},
+{
+"pid": "cafd67b427f7",
+"title": "Informatics Specialist, Bureau of Childcare",
+"company": "NYC Department of Health and Mental Hygiene",
+"location": "Manhattan, NY",
+"intern": false,
+"alerted_at": 1798132253.101057
+},
+{
 "pid": "add4e3006f41",
 "title": "Clinical Data Analyst",
 "company": "Rush University Medical Center",
