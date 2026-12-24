@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Machine Learning Intern at Guardant Health</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Machine Learning Intern<span class="tag">Internship</span></h1>
+<p class="meta">Guardant Health &middot; Palo Alto, CA &middot; via LinkedIn &middot; alerted Dec 24, 2026, 5:28 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4504973876/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Company Description
+ Guardant Health is a leading precision oncology company focused on guarding wellness and giving every person more time free from cancer. Founded in 2012, Guardant® is transforming patient care and accelerating new cancer therapies by providing critical insights into what drives disease through its advanced blood and tissue tests, real-world data and AI analytics. Guardant tests help improve outcomes across all stages of care, including screening to find cancer early, monitoring for recurrence in early-stage cancer, and treatment selection for patients with advanced cancer. For more information, visit guardanthealth.com and follow the company on LinkedIn, X (Twitter) and Facebook.
+ About Guardant’s Early Careers Program
+ Join a collaborative, curious, and patient-focused company where teams work closely across functions. As an intern, you’ll build practical skills through meaningful projects, participate in team meetings, and present your work and insights to help inform thoughtful decisions. You’ll also explore opportunities to responsibly leverage AI to spark new ideas, improve workflows, and develop innovative solutions. With regular guidance from a dedicated mentor and opportunities to learn from cross-functional partners, you’ll receive support from experienced professionals invested in your learning and development.
+ Description Overview
+ Join Guardant Health as a Summer 2027 Machine Learning Intern, working 40 hours per week in a hybrid role based in Palo Alto, California.
+You’ll explore how machine learning can turn clinical and patient history data into useful features, identify meaningful trends, and inform potential recommendations. Working alongside engineers and domain experts, you’ll help define an open-ended problem, investigate where machine learning could add value, and develop prototypes that could shape future capabilities.
+This internship offers the opportunity to strengthen your research judgment, learn from colleagues with technical and clinical domain expertise, and explore the possibilities and limitations of applying machine learning to real-world healthcare data.
+ Essential Duties And Responsibilities
+   Explore clinical and patient history datasets to identify trends and opportunities where machine learning could add value. 
+ Collaborate with engineers and domain experts to frame a problem, develop research questions, and define a practical approach. 
+ Develop features and build machine learning prototypes to investigate the selected opportunity. 
+ Evaluate prototype results, question assumptions, and assess whether findings support potential recommendations or further exploration. 
+ Discuss findings, limitations, and possible next steps with your collaborators to help inform future capabilities. 
+ Approach data analysis and experimentation with respect for patient privacy and responsible AI use in healthcare. 
+  Qualifications
+   We prefer candidates pursuing a master’s degree or in the early stages of a PhD in Computer Science or Machine Learning, Statistics or Biostatistics, Bioinformatics or Computational Biology, Data Science, Biomedical Engineering, or a closely related field. 
+ Research experience is particularly valuable because the project’s problem is not yet defined.
+  We’re looking for someone who can help frame the problem and guide an investigation, drawing on experience beyond coursework. We welcome candidates from different academic backgrounds, including those who bring strong judgment about healthcare data through biostatistics or bioinformatics. 
+   Relevant Experience May Include
+   NLP or large language models, including Hugging Face Transformers, embeddings, prompt engineering, retrieval-augmented generation, or LLM evaluation. 
+ Work with real-world healthcare data, such as electronic health records, claims, or registries. 
+ Exposure to genomics or oncology concepts, such as somatic variants or biomarkers. 
+ Experience with cloud platforms, preferably AWS. 
+ Publications, Kaggle work, open-source contributions, or research projects that demonstrate independent problem-solving. 
+ You do not need experience in every area above. We’re interested in how you approach unfamiliar problems, evaluate evidence, and apply what you’ve learned.
+ What We’re Looking For Beyond Skills
+   Curiosity and healthy skepticism toward your own results. 
+ Comfort with ambiguity and the initiative to help define a problem rather than wait for one. 
+ Respect for patient privacy and a thoughtful approach to responsible AI use in healthcare.
+  We welcome applications over the holiday season. Application review and the interview process will begin on January 4, 2027. The Talent Acquisition team will begin contacting candidates for interviews beginning that week.
+  AI &amp; Digital Fluency
+   Demonstrate curiosity, sound judgment, and the ability to critically evaluate and responsibly leverage AI-enabled tools in accordance with company policies, ethical standards, and regulatory requirements to improve the efficiency, effectiveness, and quality of work.
+  Hybrid Work Model:   This section is applicable to onsite employees who are eligible for hybrid work location as specified by management and related policies. Guardant has defined days for in-person/onsite collaboration and work-from-home days for individual-focused time. All U.S. employees who live within 50 miles of a Guardant facility will be required to be onsite on Mondays, Tuesdays, and Thursdays. We have found aligning our scheduled in-office days allows our teams to do the best work and creates the focused thinking time our innovative work requires. At Guardant, our work model has created flexibility for better work-life balance while keeping teams connected to advance our science for our patients.
+  Employee may be required to lift routine office supplies and use office equipment. Majority of the work is performed in a desk/office environment; however, there may be exposure to high noise levels, fumes, and biohazard material in the laboratory environment. Ability to sit for extended periods of time.
+  Guardant Health is committed to providing reasonable accommodations in our hiring processes for candidates with disabilities, long-term conditions, mental health conditions, or sincerely held religious beliefs. If you need support, please reach out to Peopleteam@guardanthealth.com
+  A background screening including criminal history is required for this role. GH will consider qualified applicants with criminal arrest or conviction histories in a manner consistent with applicable law including but not limited to the LA County Fair Chance Policies and the Fair Chance Act (Gov. Code Section 12952).
+  Guardant Health is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or protected veteran status and will not be discriminated against on the basis of disability.
+  All your information will be kept confidential according to EEO guidelines.
+   To learn more about the information collected when you apply for a position at Guardant Health, Inc. and how it is used, please review our   Privacy Notice for Job Applicants  .
+   Please visit our career page at: http://www.guardanthealth.com/jobs/</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Machine Learning Intern\nCompany: Guardant Health\nLocation: Palo Alto, CA\nLink: https://www.linkedin.com/jobs/view/4504973876/\n\nJob description:\nCompany Description\n Guardant Health is a leading precision oncology company focused on guarding wellness and giving every person more time free from cancer. Founded in 2012, Guardant\u00ae is transforming patient care and accelerating new cancer therapies by providing critical insights into what drives disease through its advanced blood and tissue tests, real-world data and AI analytics. Guardant tests help improve outcomes across all stages of care, including screening to find cancer early, monitoring for recurrence in early-stage cancer, and treatment selection for patients with advanced cancer. For more information, visit\u202fguardanthealth.com\u202fand follow the company on\u202fLinkedIn,\u202fX (Twitter)\u202fand\u202fFacebook.\n About Guardant\u2019s Early Careers Program\n Join a collaborative, curious, and patient-focused company where teams work closely across functions. As an intern, you\u2019ll build practical skills through meaningful projects, participate in team meetings, and present your work and insights to help inform thoughtful decisions. You\u2019ll also explore opportunities to responsibly leverage AI to spark new ideas, improve workflows, and develop innovative solutions. With regular guidance from a dedicated mentor and opportunities to learn from cross-functional partners, you\u2019ll receive support from experienced professionals invested in your learning and development.\n Description Overview\n Join Guardant Health as a Summer 2027 Machine Learning Intern, working 40 hours per week in a hybrid role based in Palo Alto, California.\nYou\u2019ll explore how machine learning can turn clinical and patient history data into useful features, identify meaningful trends, and inform potential recommendations. Working alongside engineers and domain experts, you\u2019ll help define an open-ended problem, investigate where machine learning could add value, and develop prototypes that could shape future capabilities.\nThis internship offers the opportunity to strengthen your research judgment, learn from colleagues with technical and clinical domain expertise, and explore the possibilities and limitations of applying machine learning to real-world healthcare data.\n Essential Duties And Responsibilities\n   Explore clinical and patient history datasets to identify trends and opportunities where machine learning could add value. \n Collaborate with engineers and domain experts to frame a problem, develop research questions, and define a practical approach. \n Develop features and build machine learning prototypes to investigate the selected opportunity. \n Evaluate prototype results, question assumptions, and assess whether findings support potential recommendations or further exploration. \n Discuss findings, limitations, and possible next steps with your collaborators to help inform future capabilities. \n Approach data analysis and experimentation with respect for patient privacy and responsible AI use in healthcare. \n  Qualifications\n   We prefer candidates pursuing a master\u2019s degree or in the early stages of a PhD in Computer Science or Machine Learning, Statistics or Biostatistics, Bioinformatics or Computational Biology, Data Science, Biomedical Engineering, or a closely related field. \n Research experience is particularly valuable because the project\u2019s problem is not yet defined.\n  We\u2019re looking for someone who can help frame the problem and guide an investigation, drawing on experience beyond coursework. We welcome candidates from different academic backgrounds, including those who bring strong judgment about healthcare data through biostatistics or bioinformatics. \n   Relevant Experience May Include\n   NLP or large language models, including Hugging Face Transformers, embeddings, prompt engineering, retrieval-augmented generation, or LLM evaluation. \n Work with real-world healthcare data, such as electronic health records, claims, or registries. \n Exposure to genomics or oncology concepts, such as somatic variants or biomarkers. \n Experience with cloud platforms, preferably AWS. \n Publications, Kaggle work, open-source contributions, or research projects that demonstrate independent problem-solving. \n You do not need experience in every area above. We\u2019re interested in how you approach unfamiliar problems, evaluate evidence, and apply what you\u2019ve learned.\n What We\u2019re Looking For Beyond Skills\n   Curiosity and healthy skepticism toward your own results. \n Comfort with ambiguity and the initiative to help define a problem rather than wait for one. \n Respect for patient privacy and a thoughtful approach to responsible AI use in healthcare.\n  We welcome applications over the holiday season. Application review and the interview process will begin on January 4, 2027. The Talent Acquisition team will begin contacting candidates for interviews beginning that week.\n  AI & Digital Fluency\n   Demonstrate curiosity, sound judgment, and the ability to critically evaluate and responsibly leverage AI-enabled tools in accordance with company policies, ethical standards, and regulatory requirements to improve the efficiency, effectiveness, and quality of work.\n  Hybrid Work Model:   This section is applicable to onsite employees who are eligible for hybrid work location as specified by management and related policies. Guardant has defined days for in-person/onsite collaboration and work-from-home days for individual-focused time. All U.S. employees who live within 50 miles of a Guardant facility will be required to be onsite on Mondays, Tuesdays, and Thursdays. We have found aligning our scheduled in-office days allows our teams to do the best work and creates the focused thinking time our innovative work requires. At Guardant, our work model has created flexibility for better work-life balance while keeping teams connected to advance our science for our patients.\n  Employee may be required to lift routine office supplies and use office equipment. Majority of the work is performed in a desk/office environment; however, there may be exposure to high noise levels, fumes, and biohazard material in the laboratory environment. Ability to sit for extended periods of time.\n  Guardant Health is committed to providing reasonable accommodations in our hiring processes for candidates with disabilities, long-term conditions, mental health conditions, or sincerely held religious beliefs. If you need support, please reach out to Peopleteam@guardanthealth.com\n  A background screening including criminal history is required for this role. GH will consider qualified applicants with criminal arrest or conviction histories in a manner consistent with applicable law including but not limited to the LA County Fair Chance Policies and the Fair Chance Act (Gov. Code Section 12952).\n  Guardant Health is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or protected veteran status and will not be discriminated against on the basis of disability.\n  All your information will be kept confidential according to EEO guidelines.\n   To learn more about the information collected when you apply for a position at Guardant Health, Inc. and how it is used, please review our   Privacy Notice for Job Applicants  .\n   Please visit our career page at: http://www.guardanthealth.com/jobs/", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Machine%20Learning%20Intern%0ACompany%3A%20Guardant%20Health%0ALocation%3A%20Palo%20Alto%2C%20CA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4504973876/%0A%0AJob%20description%3A%0ACompany%20Description%0A%20Guardant%20Health%20is%20a%20leading%20precision%20oncology%20company%20focused%20on%20guarding%20wellness%20and%20giving%20every%20person%20more%20time%20free%20from%20cancer.%20Founded%20in%202012%2C%20Guardant%C2%AE%20is%20transforming%20patient%20care%20and%20accelerating%20new%20cancer%20therapies%20by%20providing%20critical%20insights%20into%20what%20drives%20disease%20through%20its%20advanced%20blood%20and%20tissue%20tests%2C%20real-world%20data%20and%20AI%20analytics.%20Guardant%20tests%20help%20improve%20outcomes%20across%20all%20stages%20of%20care%2C%20including%20screening%20to%20find%20cancer%20early%2C%20monitoring%20for%20recurrence%20in%20early-stage%20cancer%2C%20and%20treatment%20selection%20for%20patients%20with%20advanced%20cancer.%20For%20more%20information%2C%20visit%E2%80%AFguardanthealth.com%E2%80%AFand%20follow%20the%20company%20on%E2%80%AFLinkedIn%2C%E2%80%AFX%20%28Twitter%29%E2%80%AFand%E2%80%AFFacebook.%0A%20About%20Guardant%E2%80%99s%20Early%20Careers%20Program%0A%20Join%20a%20collaborative%2C%20curious%2C%20and%20patient-focused%20company%20where%20teams%20work%20closely%20across%20functions.%20As%20an%20intern%2C%20you%E2%80%99ll%20build%20practical%20skills%20through%20meaningful%20projects%2C%20participate%20in%20team%20meetings%2C%20and%20present%20your%20work%20and%20insights%20to%20help%20inform%20thoughtful%20decisions.%20You%E2%80%99ll%20also%20explore%20opportunities%20to%20responsibly%20leverage%20AI%20to%20spark%20new%20ideas%2C%20improve%20workflows%2C%20and%20develop%20innovative%20solutions.%20With%20regular%20guidance%20from%20a%20dedicated%20mentor%20and%20opportunities%20to%20learn%20from%20cross-functional%20partners%2C%20you%E2%80%99ll%20receive%20support%20from%20experienced%20professionals%20invested%20in%20your%20learning%20and%20development.%0A%20Description%20Overview%0A%20Join%20Guardant%20Health%20as%20a%20Summer%202027%20Machine%20Learning%20Intern%2C%20working%2040%20hours%20per%20week%20in%20a%20hybrid%20role%20based%20in%20Palo%20Alto%2C%20California.%0AYou%E2%80%99ll%20explore%20how%20machine%20learning%20can%20turn%20clinical%20and%20patient%20history%20data%20into%20useful%20features%2C%20identify%20meaningful%20trends%2C%20and%20inform%20potential%20recommendations.%20Working%20alongside%20engineers%20and%20domain%20experts%2C%20you%E2%80%99ll%20help%20define%20an%20open-ended%20problem%2C%20investigate%20where%20machine%20learning%20could%20add%20value%2C%20and%20develop%20prototypes%20that%20could%20shape%20future%20capabilities.%0AThis%20internship%20offers%20the%20opportunity%20to%20strengthen%20your%20research%20judgment%2C%20learn%20from%20colleagues%20with%20technical%20and%20clinical%20domain%20expertise%2C%20and%20explore%20the%20possibilities%20and%20limitations%20of%20applying%20machine%20learning%20to%20real-world%20healthcare%20data.%0A%20Essential%20Duties%20And%20Responsibilities%0A%20%20%20Explore%20clinical%20and%20patient%20history%20datasets%20to%20identify%20trends%20and%20opportunities%20where%20machine%20learning%20could%20add%20value.%20%0A%20Collaborate%20with%20engineers%20and%20domain%20experts%20to%20frame%20a%20problem%2C%20develop%20research%20questions%2C%20and%20define%20a%20practical%20approach.%20%0A%20Develop%20features%20and%20build%20machine%20learning%20prototypes%20to%20investigate%20the%20selected%20opportunity.%20%0A%20Evaluate%20prototype%20results%2C%20question%20assumptions%2C%20and%20assess%20whether%20findings%20support%20potential%20recommendations%20or%20further%20exploration.%20%0A%20Discuss%20findings%2C%20limitations%2C%20and%20possible%20next%20steps%20with%20your%20collaborators%20to%20help%20inform%20future%20capabilities.%20%0A%20Approach%20data%20analysis%20and%20experimentation%20with%20respect%20for%20patient%20privacy%20and%20responsible%20AI%20use%20in%20healthcare.%20%0A%20%20Qualifications%0A%20%20%20We%20prefer%20candidates%20pursuing%20a%20master%E2%80%99s%20degree%20or%20in%20the%20early%20stages%20of%20a%20PhD%20in%20Computer%20Science%20or%20Machine%20Learning%2C%20Statistics%20or%20Biostatistics%2C%20Bioinformatics%20or%20Computational%20Biology%2C%20Data%20Science%2C%20Biomedical%20Engineering%2C%20or%20a%20closely%20related%20field.%20%0A%20Research%20experience%20is%20particularly%20valuable%20because%20the%20project%E2%80%99s%20problem%20is%20not%20yet%20defined.%0A%20%20We%E2%80%99re%20looking%20for%20someone%20who%20can%20help%20frame%20the%20problem%20and%20guide%20an%20investigation%2C%20drawing%20on%20experience%20beyond%20coursework.%20We%20welcome%20candidates%20from%20different%20academic%20backgrounds%2C%20including%20those%20who%20bring%20strong%20judgment%20about%20healthcare%20data%20through%20biostatistics%20or%20bioinformatics.%20%0A%20%20%20Relevant%20Experience%20May%20Include%0A%20%20%20NLP%20or%20large%20language%20models%2C%20including%20Hugging%20Face%20Transformers%2C%20embeddings%2C%20prompt%20engineering%2C%20retrieval-augmented%20generation%2C%20or%20LLM%20evaluation.%20%0A%20Work%20with%20real-world%20healthcare%20data%2C%20such%20as%20electronic%20health%20records%2C%20claims%2C%20or%20registries.%20%0A%20Exposure%20to%20genomics%20or%20oncology%20concepts%2C%20such%20as%20somatic%20variants%20or%20biomarkers.%20%0A%20Experience%20with%20cloud%20platforms%2C%20preferably%20AWS.%20%0A%20Publications%2C%20Kaggle%20work%2C%20open-source%20contributions%2C%20or%20research%20projects%20that%20demonstrate%20independent%20problem-solving.%20%0A%20You%20do%20not%20need%20experience%20in%20every%20area%20above.%20We%E2%80%99re%20interested%20in%20how%20you%20approach%20unfamiliar%20problems%2C%20evaluate%20evidence%2C%20and%20apply%20what%20you%E2%80%99ve%20learned.%0A%20What%20We%E2%80%99re%20Looking%20For%20Beyond%20Skills%0A%20%20%20Curiosity%20and%20healthy%20skepticism%20toward%20your%20own%20results.%20%0A%20Comfort%20with%20ambiguity%20and%20the%20initiative%20to%20help%20define%20a%20problem%20rather%20than%20wait%20for%20one.%20%0A%20Respect%20for%20patient%20privacy%20and%20a%20thoughtful%20approach%20to%20responsible%20AI%20use%20in%20healthcare.%0A%20%20We%20welcome%20applications%20over%20the%20holiday%20season.%20Application%20review%20and%20the%20interview%20process%20will%20begin%20on%20January%204%2C%202027.%20The%20Talent%20Acquisition%20team%20will%20begin%20contacting%20candidates%20for%20interviews%20beginning%20that%20week.%0A%20%20AI%20%26%20Digital%20Fluency%0A%20%20%20Demonstrate%20curiosity%2C%20sound%20judgment%2C%20and%20the%20ability%20to%20critically%20evaluate%20and%20responsibly%20leverage%20AI-enabled%20tools%20in%20accordance%20with%20company%20policies%2C%20ethical%20standards%2C%20and%20regulatory%20requirements%20to%20improve%20the%20efficiency%2C%20effectiveness%2C%20and%20quality%20of%20work.%0A%20%20Hybrid%20Work%20Model%3A%20%20%20This%20section%20is%20applicable%20to%20onsite%20employees%20who%20are%20eligible%20for%20hybrid%20work%20location%20as%20specified%20by%20management%20and%20related%20policies.%20Guardant%20has%20defined%20days%20for%20in-person/onsite%20collaboration%20and%20work-from-home%20days%20for%20individual-focused%20time.%20All%20U.S.%20employees%20who%20live%20within%2050%20miles%20of%20a%20Guardant%20facility%20will%20be%20required%20to%20be%20onsite%20on%20Mondays%2C%20Tuesdays%2C%20and%20Thursdays.%20We%20have%20found%20aligning%20our%20scheduled%20in-office%20days%20allows%20our%20teams%20to%20do%20the%20best%20work%20and%20creates%20the%20focused%20thinking%20time%20our%20innovative%20work%20requires.%20At%20Guardant%2C%20our%20work%20model%20has%20created%20flexibility%20for%20better%20work-life%20balance%20while%20keeping%20teams%20connected%20to%20advance%20our%20science%20for%20our%20patients.%0A%20%20Employee%20may%20be%20required%20to%20lift%20routine%20office%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "3972a9504dd0";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
