@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Research Assistant (Temporary) at Montclair State University</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Research Assistant (Temporary)</h1>
+<p class="meta">Montclair State University &middot; Montclair, NJ &middot; via LinkedIn &middot; alerted Dec 24, 2026, 5:31 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4506308758/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Important Application Instructions
+   Upload Resume or Curriculum Vitae for automatic population of information to the application.
+ The contact information, work experience, and education listed on your Resume/CV will be parsed and input into your Montclair application.
+ Review information and double-check all fields containing information that the system parsed – the software is intelligent, but you need to verify that the data is accurate.
+ In the “My Experience” section, you will find a Resume/CV upload option where you can submit your cover letter and all other supporting documents.
+  Note:  If you have an expansive CV, we recommend that you apply manually and only include the positions you have held in the last ten (10) years. You will then be able to attach your Resume/CV, as well as all other supporting documentation in the &quot;My Experience&quot; section of your application.
+ Summary
+  Job Description
+ Reporting to an Evaluation Associate in the Center for Research and Evaluation on Education and Human Services (CREEHS), the Research Assistant supports data collection, analysis, reporting, and related tasks for a statewide evaluation of substance use initiatives. The Research Assistant is responsible for supporting the day-to-day activities of the project, including developing instruments and data collection procedures, collecting and analyzing data, and contributing to reports and deliverables. This position is remote, and some travel and in-person project activities are expected. It is anticipated that the Research Assistant will work approximately 20 hours per week.
+CREEHS is a University-based research and evaluation center that provides independent and objective program evaluation, applied research, and program planning services to state and municipal agencies, school districts, colleges and universities, community organizations, and foundations to assist them in meeting their program improvement and accountability needs in the areas of education, public health, and human services. Since its inception in 2011, CREEHS’s goal has been to help our clients collect and use information in ways that improve their programs.
+ Principal Duties And Responsibilities
+   Collaborate with team members, clients, partners, and stakeholders to
+ contribute to the conceptualization and design of project work.
+  Carry out day-to-day activities of evaluation and applied research projects.
+ Support project documentation, scheduling, and record-keeping activities.
+ Assist with applications to and ensure compliance with the Institutional
+ Review Board (IRB).
+  Support the development and refinement of data collection instruments,
+ including surveys, focus group guides, interview protocols, and observation
+tools.
+  Recruit and communicate with participants following established protocols.
+ Support data collection and compilation activities, including surveys,
+ interviews, focus groups, observations, program data, and document reviews
+(e.g., scheduling, note-taking, logistics, and transcription or coding support).
+  Contribute to entry, organization, and management of quantitative and
+ qualitative data.
+  Assist with analyzing and summarizing quantitative and qualitative data.
+ Help synthesize findings from multiple data sources.
+ Contribute to the preparation of technical reports, evaluation reports, and
+ presentations, tailoring communication of project findings in multiple
+formats to varied audiences.
+  Assist with preparing and facilitating meetings, including data validation
+ activities, internal team meetings, and client meetings.
+  Performs other duties as assigned by senior leadership.
+ Management retains the right to add or change job duties at any time.
+  Qualifications
+  Required 
+   Bachelor’s degree in research/evaluation, public health, or a related social
+ science field
+  Minimum 1 year of post-degree professional experience providing applied
+ research, program evaluation, public health, or related services to clients or
+partners
+  Excellent written and verbal communication skills in English
+ Ability to travel in-state
+ Reliable internet access
+  Preferred
+   Bilingual Spanish proficiency
+ Experience working in substance use content area in an administrative or
+ research capacity
+  Experience with collecting data in multiple applied research or evaluation&#x27;
+ projects.
+  Strong problem-solving and interpersonal skills
+ Strengths both as a team player and a self-starter
+ Strong organizational, task, and time management skills
+ Demonstrated ability to work collaboratively and effectively in a team and
+ with diverse populations, including personnel in organizations and agencies
+inside and outside the university, as well as key stakeholders participating in
+the programs we support
+  Quick learner, flexible and willing to learn new ideas, content areas, and skills
+ Demonstrated ability to work in a fast-paced environment and maintain high-
+ quality standards
+ Pay
+   $35 per hour
+ Estimated up to 400 hours through March 31, 2027.
+  PROCEDURE FOR CANDIDACY
+ Applicants should include a resume and cover letter describing how their background, skills and education match the needs of the University. When applying, please take a moment to carefully read and follow the steps in the application instructions.
+ Salary Range
+ $35.00-$35.00 Hourly
+The position may also be eligible for comprehensive benefits, including health insurance, retirement plans, and tuition assistance. For further details, please visit: https://www.montclair.edu/human-resources/benefits/
+Montclair State University considers factors such as, but not limited to, scope and responsibilities of the position, candidate’s relevant work experience, education, skills, and internal equity, when extending an offer.
+Salary offers for internal employees who are part of a collective bargaining unit (CBU) and are applying to a position that is within a CBU will be determined in accordance with contractual provisions.
+ Department
+ CREEHS 2 (Temporary)
+ Position Type
+ Hourly - Temporary
+ Contact Information
+ For questions or concerns, please contact Human Resources&#x27; Workday Recruiting Support at  973-655-5000 (Option 2) , or email talent@montclair.edu.
+ Inclusion Statement
+ Montclair State University values access and educational excellence. We are committed to an environment of diverse perspectives which ensures that graduates will be civically engaged, committed to democracy, and prepared to thrive as global citizens. We foster a community that promotes varied experiences and voices. We seek applicants who will contribute diverse ideas and perspectives and who value an environment that promotes educational growth and advancement for all.
+ EEO/AA Statement
+ Montclair State University is an Equal Opportunity/Affirmative Action institution with a strong commitment to diversity.
+Additional information can be found on the website at
+www.montclair.edu/human-resources/about-us/eo-aa-and-diversity/
+ Title IX and 34 C.F.R. 106 Policy
+ Montclair State is required by Title IX and 34 C.F.R. 106 not to discriminate on the basis of sex or gender, and does not discriminate on the basis of sex or gender in the operation of education programs and activities. The requirement to not discriminate on the basis of sex or gender in the operation of education programs and activities extends to admission and employment. For further details, please visit: https://www.montclair.edu/human-resources/job-seekers/</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Research Assistant (Temporary)\nCompany: Montclair State University\nLocation: Montclair, NJ\nLink: https://www.linkedin.com/jobs/view/4506308758/\n\nJob description:\nImportant Application Instructions\n   Upload Resume or Curriculum Vitae for automatic population of information to the application.\n The contact information, work experience, and education listed on your Resume/CV will be parsed and input into your Montclair application.\n Review information and double-check all fields containing information that the system parsed \u2013 the software is intelligent, but you need to verify that the data is accurate.\n In the \u201cMy Experience\u201d section, you will find a Resume/CV upload option where you can submit your cover letter and all other supporting documents.\n  Note:  If you have an expansive CV, we recommend that you apply manually and only include the positions you have held in the last ten (10) years. You will then be able to attach your Resume/CV, as well as all other supporting documentation in the \"My Experience\" section of your application.\n Summary\n  Job Description\n Reporting to an Evaluation Associate in the Center for Research and Evaluation on Education and Human Services (CREEHS), the Research Assistant supports data collection, analysis, reporting, and related tasks for a statewide evaluation of substance use initiatives. The Research Assistant is responsible for supporting the day-to-day activities of the project, including developing instruments and data collection procedures, collecting and analyzing data, and contributing to reports and deliverables. This position is remote, and some travel and in-person project activities are expected. It is anticipated that the Research Assistant will work approximately 20 hours per week.\nCREEHS is a University-based research and evaluation center that provides independent and objective program evaluation, applied research, and program planning services to state and municipal agencies, school districts, colleges and universities, community organizations, and foundations to assist them in meeting their program improvement and accountability needs in the areas of education, public health, and human services. Since its inception in 2011, CREEHS\u2019s goal has been to help our clients collect and use information in ways that improve their programs.\n Principal Duties And Responsibilities\n   Collaborate with team members, clients, partners, and stakeholders to\n contribute to the conceptualization and design of project work.\n  Carry out day-to-day activities of evaluation and applied research projects.\n Support project documentation, scheduling, and record-keeping activities.\n Assist with applications to and ensure compliance with the Institutional\n Review Board (IRB).\n  Support the development and refinement of data collection instruments,\n including surveys, focus group guides, interview protocols, and observation\ntools.\n  Recruit and communicate with participants following established protocols.\n Support data collection and compilation activities, including surveys,\n interviews, focus groups, observations, program data, and document reviews\n(e.g., scheduling, note-taking, logistics, and transcription or coding support).\n  Contribute to entry, organization, and management of quantitative and\n qualitative data.\n  Assist with analyzing and summarizing quantitative and qualitative data.\n Help synthesize findings from multiple data sources.\n Contribute to the preparation of technical reports, evaluation reports, and\n presentations, tailoring communication of project findings in multiple\nformats to varied audiences.\n  Assist with preparing and facilitating meetings, including data validation\n activities, internal team meetings, and client meetings.\n  Performs other duties as assigned by senior leadership.\n Management retains the right to add or change job duties at any time.\n  Qualifications\n  Required \n   Bachelor\u2019s degree in research/evaluation, public health, or a related social\n science field\n  Minimum 1 year of post-degree professional experience providing applied\n research, program evaluation, public health, or related services to clients or\npartners\n  Excellent written and verbal communication skills in English\n Ability to travel in-state\n Reliable internet access\n  Preferred\n   Bilingual Spanish proficiency\n Experience working in substance use content area in an administrative or\n research capacity\n  Experience with collecting data in multiple applied research or evaluation'\n projects.\n  Strong problem-solving and interpersonal skills\n Strengths both as a team player and a self-starter\n Strong organizational, task, and time management skills\n Demonstrated ability to work collaboratively and effectively in a team and\n with diverse populations, including personnel in organizations and agencies\ninside and outside the university, as well as key stakeholders participating in\nthe programs we support\n  Quick learner, flexible and willing to learn new ideas, content areas, and skills\n Demonstrated ability to work in a fast-paced environment and maintain high-\n quality standards\n Pay\n   $35 per hour\n Estimated up to 400 hours through March 31, 2027.\n  PROCEDURE FOR CANDIDACY\n Applicants should include a resume and cover letter describing how their background, skills and education match the needs of the University. When applying, please take a moment to carefully read and follow the steps in the application instructions.\n Salary Range\n $35.00-$35.00 Hourly\nThe position may also be eligible for comprehensive benefits, including health insurance, retirement plans, and tuition assistance. For further details, please visit: https://www.montclair.edu/human-resources/benefits/\nMontclair State University considers factors such as, but not limited to, scope and responsibilities of the position, candidate\u2019s relevant work experience, education, skills, and internal equity, when extending an offer.\nSalary offers for internal employees who are part of a collective bargaining unit (CBU) and are applying to a position that is within a CBU will be determined in accordance with contractual provisions.\n Department\n CREEHS 2 (Temporary)\n Position Type\n Hourly - Temporary\n Contact Information\n For questions or concerns, please contact Human Resources' Workday Recruiting Support at  973-655-5000 (Option 2) , or email talent@montclair.edu.\n Inclusion Statement\n Montclair State University values access and educational excellence. We are committed to an environment of diverse perspectives which ensures that graduates will be civically engaged, committed to democracy, and prepared to thrive as global citizens. We foster a community that promotes varied experiences and voices. We seek applicants who will contribute diverse ideas and perspectives and who value an environment that promotes educational growth and advancement for all.\n EEO/AA Statement\n Montclair State University is an Equal Opportunity/Affirmative Action institution with a strong commitment to diversity.\nAdditional information can be found on the website at\nwww.montclair.edu/human-resources/about-us/eo-aa-and-diversity/\n Title IX and 34 C.F.R. 106 Policy\n Montclair State is required by Title IX and 34 C.F.R. 106 not to discriminate on the basis of sex or gender, and does not discriminate on the basis of sex or gender in the operation of education programs and activities. The requirement to not discriminate on the basis of sex or gender in the operation of education programs and activities extends to admission and employment. For further details, please visit: https://www.montclair.edu/human-resources/job-seekers/", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Research%20Assistant%20%28Temporary%29%0ACompany%3A%20Montclair%20State%20University%0ALocation%3A%20Montclair%2C%20NJ%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4506308758/%0A%0AJob%20description%3A%0AImportant%20Application%20Instructions%0A%20%20%20Upload%20Resume%20or%20Curriculum%20Vitae%20for%20automatic%20population%20of%20information%20to%20the%20application.%0A%20The%20contact%20information%2C%20work%20experience%2C%20and%20education%20listed%20on%20your%20Resume/CV%20will%20be%20parsed%20and%20input%20into%20your%20Montclair%20application.%0A%20Review%20information%20and%20double-check%20all%20fields%20containing%20information%20that%20the%20system%20parsed%20%E2%80%93%20the%20software%20is%20intelligent%2C%20but%20you%20need%20to%20verify%20that%20the%20data%20is%20accurate.%0A%20In%20the%20%E2%80%9CMy%20Experience%E2%80%9D%20section%2C%20you%20will%20find%20a%20Resume/CV%20upload%20option%20where%20you%20can%20submit%20your%20cover%20letter%20and%20all%20other%20supporting%20documents.%0A%20%20Note%3A%20%20If%20you%20have%20an%20expansive%20CV%2C%20we%20recommend%20that%20you%20apply%20manually%20and%20only%20include%20the%20positions%20you%20have%20held%20in%20the%20last%20ten%20%2810%29%20years.%20You%20will%20then%20be%20able%20to%20attach%20your%20Resume/CV%2C%20as%20well%20as%20all%20other%20supporting%20documentation%20in%20the%20%22My%20Experience%22%20section%20of%20your%20application.%0A%20Summary%0A%20%20Job%20Description%0A%20Reporting%20to%20an%20Evaluation%20Associate%20in%20the%20Center%20for%20Research%20and%20Evaluation%20on%20Education%20and%20Human%20Services%20%28CREEHS%29%2C%20the%20Research%20Assistant%20supports%20data%20collection%2C%20analysis%2C%20reporting%2C%20and%20related%20tasks%20for%20a%20statewide%20evaluation%20of%20substance%20use%20initiatives.%20The%20Research%20Assistant%20is%20responsible%20for%20supporting%20the%20day-to-day%20activities%20of%20the%20project%2C%20including%20developing%20instruments%20and%20data%20collection%20procedures%2C%20collecting%20and%20analyzing%20data%2C%20and%20contributing%20to%20reports%20and%20deliverables.%20This%20position%20is%20remote%2C%20and%20some%20travel%20and%20in-person%20project%20activities%20are%20expected.%20It%20is%20anticipated%20that%20the%20Research%20Assistant%20will%20work%20approximately%2020%20hours%20per%20week.%0ACREEHS%20is%20a%20University-based%20research%20and%20evaluation%20center%20that%20provides%20independent%20and%20objective%20program%20evaluation%2C%20applied%20research%2C%20and%20program%20planning%20services%20to%20state%20and%20municipal%20agencies%2C%20school%20districts%2C%20colleges%20and%20universities%2C%20community%20organizations%2C%20and%20foundations%20to%20assist%20them%20in%20meeting%20their%20program%20improvement%20and%20accountability%20needs%20in%20the%20areas%20of%20education%2C%20public%20health%2C%20and%20human%20services.%20Since%20its%20inception%20in%202011%2C%20CREEHS%E2%80%99s%20goal%20has%20been%20to%20help%20our%20clients%20collect%20and%20use%20information%20in%20ways%20that%20improve%20their%20programs.%0A%20Principal%20Duties%20And%20Responsibilities%0A%20%20%20Collaborate%20with%20team%20members%2C%20clients%2C%20partners%2C%20and%20stakeholders%20to%0A%20contribute%20to%20the%20conceptualization%20and%20design%20of%20project%20work.%0A%20%20Carry%20out%20day-to-day%20activities%20of%20evaluation%20and%20applied%20research%20projects.%0A%20Support%20project%20documentation%2C%20scheduling%2C%20and%20record-keeping%20activities.%0A%20Assist%20with%20applications%20to%20and%20ensure%20compliance%20with%20the%20Institutional%0A%20Review%20Board%20%28IRB%29.%0A%20%20Support%20the%20development%20and%20refinement%20of%20data%20collection%20instruments%2C%0A%20including%20surveys%2C%20focus%20group%20guides%2C%20interview%20protocols%2C%20and%20observation%0Atools.%0A%20%20Recruit%20and%20communicate%20with%20participants%20following%20established%20protocols.%0A%20Support%20data%20collection%20and%20compilation%20activities%2C%20including%20surveys%2C%0A%20interviews%2C%20focus%20groups%2C%20observations%2C%20program%20data%2C%20and%20document%20reviews%0A%28e.g.%2C%20scheduling%2C%20note-taking%2C%20logistics%2C%20and%20transcription%20or%20coding%20support%29.%0A%20%20Contribute%20to%20entry%2C%20organization%2C%20and%20management%20of%20quantitative%20and%0A%20qualitative%20data.%0A%20%20Assist%20with%20analyzing%20and%20summarizing%20quantitative%20and%20qualitative%20data.%0A%20Help%20synthesize%20findings%20from%20multiple%20data%20sources.%0A%20Contribute%20to%20the%20preparation%20of%20technical%20reports%2C%20evaluation%20reports%2C%20and%0A%20presentations%2C%20tailoring%20communication%20of%20project%20findings%20in%20multiple%0Aformats%20to%20varied%20audiences.%0A%20%20Assist%20with%20preparing%20and%20facilitating%20meetings%2C%20including%20data%20validation%0A%20activities%2C%20internal%20team%20meetings%2C%20and%20client%20meetings.%0A%20%20Performs%20other%20duties%20as%20assigned%20by%20senior%20leadership.%0A%20Management%20retains%20the%20right%20to%20add%20or%20change%20job%20duties%20at%20any%20time.%0A%20%20Qualifications%0A%20%20Required%20%0A%20%20%20Bachelor%E2%80%99s%20degree%20in%20research/evaluation%2C%20public%20health%2C%20or%20a%20related%20social%0A%20science%20field%0A%20%20Minimum%201%20year%20of%20post-degree%20professional%20experience%20providing%20applied%0A%20research%2C%20program%20evaluation%2C%20public%20health%2C%20or%20related%20services%20to%20clients%20or%0Apartners%0A%20%20Excellent%20written%20and%20verbal%20communication%20skills%20in%20English%0A%20Ability%20to%20travel%20in-state%0A%20Reliable%20internet%20access%0A%20%20Preferred%0A%20%20%20Bilingual%20Spanish%20proficiency%0A%20Experience%20working%20in%20substance%20use%20content%20area%20in%20an%20administrative%20or%0A%20research%20capacity%0A%20%20Experience%20with%20collecting%20data%20in%20multiple%20applied%20research%20or%20evaluation%27%0A%20projects.%0A%20%20Strong%20problem-solving%20and%20interpersonal%20skills%0A%20Strengths%20both%20as%20a%20team%20player%20and%20a%20self-starter%0A%20Strong%20organizational%2C%20task%2C%20and%20time%20management%20skills%0A%20Demonstrated%20ability%20to%20work%20collaboratively%20and%20effectively%20in%20a%20team%20and%0A%20with%20diverse%20populations%2C%20including%20personnel%20in%20organizations%20and%20agencies%0Ainside%20and%20outside%20the%20university%2C%20as%20well%20as%20key%20stakeholders%20participating%20in%0Athe%20programs%20we%20support%0A%20%20Quick%20learner%2C%20flexible%20and%20willing%20to%20learn%20new%20ideas%2C%20content%20areas%2C%20and%20skills%0A%20Demonstrated%20ability%20to%20work%20in%20a%20fast-paced%20environment%20and%20maintain%20high-%0A%20quality%20standards%0A%20Pay%0A%20%20%20%2435%20per%20hour%0A%20Estimated%20up%20to%20400%20hours%20through%20March%2031%2C%202027.%0A%20%20PROCEDURE%20FOR%20CANDIDACY%0A%20Applicants%20should%20include%20a%20resume%20and%20cover%20letter%20describing%20how%20their%20background%2C%20skills%20and%20education%20match%20the%20needs%20of%20the%20University.%20When%20applying%2C%20please%20take%20a%20moment%20to%20carefully%20read%20and%20follow%20the%20steps%20in%20the%20application%20instructions.%0A%20Salary%20Range%0A%20%2435.00-%2435.00%20Hourly%0AThe%20position%20may%20also%20be%20eligible%20for%20comprehensive%20benefits%2C%20including%20health%20insurance%2C%20retirement%20plans%2C%20and%20tuition%20assistance.%20For%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "85cf0d9ce6e5";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
