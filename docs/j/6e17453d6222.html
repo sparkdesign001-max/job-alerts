@@ -1,0 +1,245 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Financial Data Analyst at Community Behavioral Health</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Financial Data Analyst</h1>
+<p class="meta">Community Behavioral Health &middot; Philadelphia, PA &middot; via LinkedIn &middot; alerted Dec 24, 2026, 3:40 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4506316021/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">CBH is a dynamic organization dedicated to providing access to high-quality, accountable care to improve the health and mental wellness of our members. As part of our growth, we are seeking a detail-oriented Financial Data Analyst to join our team.
+  CBH Offers a Robust Compensation And Benefits Package, Including:
+    Family Planning, Fertility, Adoption Benefits
+ 403B Retirement Plan
+ PTO Days/Sick Days
+ Wellness Program
+ Employee Assistance Program
+ Health, Dental, Vision Insurance
+ Medical, Prescription Drug Insurance
+ Tuition Reimbursement
+ Commuter Benefits
+ Flexible Spending
+ The Financial Data Analyst is responsible for providing timely and accurate financial reports and analyses to improve financial decision-making across the organization. This position is responsible for the completion of various analysis and reporting. The Financial Data Analyst must be proficient in analyzing financial data and summarizing results to help guide management’s decision making to support Community Behavioral Health’s goals and objectives.
+  Position Requirements:
+    Prepare monthly, quarterly and annual reconciliations and reports as needed.
+ Query data sets, identify, analyze and interpret trends or patterns within the data to support decision making for different departments including but not limited to Finance, Claims, and Value Based Purchasing (VBP).
+ Develop any new analysis and reporting, or modify existing analysis and reporting, based upon the changes or new information available.
+ Identify and research any issues with the financial data and reports; bring issues to the attention of manager and follow through on issue resolution.
+ Provide claims data and analytical support as needed in response to requests, inquiries and subpoenas from internal departments and external state and federal government agencies.
+   Position Requirements:
+    Education: The successful candidate will have a minimum of Bachelor&#x27;s degree in Business Administration, Science (Finance, Accounting, Economics, Math, Statistics, Data analytics, etc.) or similar nature.
+ License/Certification: N/A
+ Relevant Work Experience: Minimum of 1 years of experience in a professional accounting or financial position, specifically in data manipulation and analyses; health care industry experience preferred
+   Skills:
+    Knowledge of Microsoft Office applications, SQL and statistical tools
+ Familiar with financial, accounting and statistics methodologies
+ Familiar with large complex data sets
+ Excellent problem-solving and troubleshooting skills
+ Effective time management and organizational skills with ability to multi-task
+ Effective communication and interpersonal skills
+ Detail-oriented
+   Work Conditions:
+    Requires ability to work non-traditional hours as needed to meet work demand.
+ Regularly requires walking, standing, stooping, bending, sitting, reaching, pushing, pulling and/or repetitive wrist/hand movements for various lengths of time throughout the day.
+ Ability to utilize computers and office equipment to complete daily work responsibilities.
+ Regularly works inside in areas that are adequately lighted and ventilated. Some fluctuation in temperature. No protective equipment routinely needed.
+ Must be able to adapt to continuous changes/demands of the job.
+   Philadelphia Residency Requirement:
+    The successful candidate must be a current Philadelphia resident or become a resident within six months of hire.
+   U.S. Authorization Requirement: 
+    CBH does not provide sponsorship for applicants requiring future work authorization. All candidates must be legally authorized to work in the United States without requiring sponsorship now or in the future.
+   Equal Employment Opportunity: 
+    We strive to promote and sustain a culture of diversity, inclusion and belonging every day. CBH is an equal opportunity employer. We do not discriminate in recruiting, hiring, promotion, or any other personnel action based on all qualified individuals. This is without regard to race, ethnicity, creed, color, religion, national origin, age, sex/gender, marital status, gender identity, sexual orientation, gender identity or expression, disability, protected veteran status, genetic information or any other characteristic protected individual genetic information, or non-disqualifying physical or mental handicap or disability in each aspect of the human resources function by applicable federal, state, or local law.
+   Requesting An Accommodation: 
+    CBH is committed to providing equal employment opportunities for individuals with disabilities or religious observance, including reasonable accommodation when needed. If you are hired by CBH and require an accommodation to perform the essential functions of your role, you will be asked to participate in our accommodation process. Accommodations made to facilitate the recruiting process are not a guarantee of future or continued accommodation once hired.
+ If you would like to be considered for employment opportunities with CBH and have accommodation needs for a disability or religious observance, please send us an email at CBH.Recruitment@Phila.gov</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Financial Data Analyst\nCompany: Community Behavioral Health\nLocation: Philadelphia, PA\nLink: https://www.linkedin.com/jobs/view/4506316021/\n\nJob description:\nCBH is a dynamic organization dedicated to providing access to high-quality, accountable care to improve the health and mental wellness of our members. As part of our growth, we are seeking a detail-oriented Financial Data Analyst to join our team.\n  CBH Offers a Robust Compensation And Benefits Package, Including:\n    Family Planning, Fertility, Adoption Benefits\n 403B Retirement Plan\n PTO Days/Sick Days\n Wellness Program\n Employee Assistance Program\n Health, Dental, Vision Insurance\n Medical, Prescription Drug Insurance\n Tuition Reimbursement\n Commuter Benefits\n Flexible Spending\n The Financial Data Analyst is responsible for providing timely and accurate financial reports and analyses to improve financial decision-making across the organization. This position is responsible for the completion of various analysis and reporting. The Financial Data Analyst must be proficient in analyzing financial data and summarizing results to help guide management\u2019s decision making to support Community Behavioral Health\u2019s goals and objectives.\n  Position Requirements:\n    Prepare monthly, quarterly and annual reconciliations and reports as needed.\n Query data sets, identify, analyze and interpret trends or patterns within the data to support decision making for different departments including but not limited to Finance, Claims, and Value Based Purchasing (VBP).\n Develop any new analysis and reporting, or modify existing analysis and reporting, based upon the changes or new information available.\n Identify and research any issues with the financial data and reports; bring issues to the attention of manager and follow through on issue resolution.\n Provide claims data and analytical support as needed in response to requests, inquiries and subpoenas from internal departments and external state and federal government agencies.\n   Position Requirements:\n    Education: The successful candidate will have a minimum of Bachelor's degree in Business Administration, Science (Finance, Accounting, Economics, Math, Statistics, Data analytics, etc.) or similar nature.\n License/Certification: N/A\n Relevant Work Experience: Minimum of 1 years of experience in a professional accounting or financial position, specifically in data manipulation and analyses; health care industry experience preferred\n   Skills:\n    Knowledge of Microsoft Office applications, SQL and statistical tools\n Familiar with financial, accounting and statistics methodologies\n Familiar with large complex data sets\n Excellent problem-solving and troubleshooting skills\n Effective time management and organizational skills with ability to multi-task\n Effective communication and interpersonal skills\n Detail-oriented\n   Work Conditions:\n    Requires ability to work non-traditional hours as needed to meet work demand.\n Regularly requires walking, standing, stooping, bending, sitting, reaching, pushing, pulling and/or repetitive wrist/hand movements for various lengths of time throughout the day.\n Ability to utilize computers and office equipment to complete daily work responsibilities.\n Regularly works inside in areas that are adequately lighted and ventilated. Some fluctuation in temperature. No protective equipment routinely needed.\n Must be able to adapt to continuous changes/demands of the job.\n   Philadelphia Residency Requirement:\n    The successful candidate must be a current Philadelphia resident or become a resident within six months of hire.\n   U.S. Authorization Requirement: \n    CBH does not provide sponsorship for applicants requiring future work authorization. All candidates must be legally authorized to work in the United States without requiring sponsorship now or in the future.\n   Equal Employment Opportunity: \n    We strive to promote and sustain a culture of diversity, inclusion and belonging every day. CBH is an equal opportunity employer. We do not discriminate in recruiting, hiring, promotion, or any other personnel action based on all qualified individuals. This is without regard to race, ethnicity, creed, color, religion, national origin, age, sex/gender, marital status, gender identity, sexual orientation, gender identity or expression, disability, protected veteran status, genetic information or any other characteristic protected individual genetic information, or non-disqualifying physical or mental handicap or disability in each aspect of the human resources function by applicable federal, state, or local law.\n   Requesting An Accommodation: \n    CBH is committed to providing equal employment opportunities for individuals with disabilities or religious observance, including reasonable accommodation when needed. If you are hired by CBH and require an accommodation to perform the essential functions of your role, you will be asked to participate in our accommodation process. Accommodations made to facilitate the recruiting process are not a guarantee of future or continued accommodation once hired.\n If you would like to be considered for employment opportunities with CBH and have accommodation needs for a disability or religious observance, please send us an email at CBH.Recruitment@Phila.gov", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Financial%20Data%20Analyst%0ACompany%3A%20Community%20Behavioral%20Health%0ALocation%3A%20Philadelphia%2C%20PA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4506316021/%0A%0AJob%20description%3A%0ACBH%20is%20a%20dynamic%20organization%20dedicated%20to%20providing%20access%20to%20high-quality%2C%20accountable%20care%20to%20improve%20the%20health%20and%20mental%20wellness%20of%20our%20members.%20As%20part%20of%20our%20growth%2C%20we%20are%20seeking%20a%20detail-oriented%20Financial%20Data%20Analyst%20to%20join%20our%20team.%0A%20%20CBH%20Offers%20a%20Robust%20Compensation%20And%20Benefits%20Package%2C%20Including%3A%0A%20%20%20%20Family%20Planning%2C%20Fertility%2C%20Adoption%20Benefits%0A%20403B%20Retirement%20Plan%0A%20PTO%20Days/Sick%20Days%0A%20Wellness%20Program%0A%20Employee%20Assistance%20Program%0A%20Health%2C%20Dental%2C%20Vision%20Insurance%0A%20Medical%2C%20Prescription%20Drug%20Insurance%0A%20Tuition%20Reimbursement%0A%20Commuter%20Benefits%0A%20Flexible%20Spending%0A%20The%20Financial%20Data%20Analyst%20is%20responsible%20for%20providing%20timely%20and%20accurate%20financial%20reports%20and%20analyses%20to%20improve%20financial%20decision-making%20across%20the%20organization.%20This%20position%20is%20responsible%20for%20the%20completion%20of%20various%20analysis%20and%20reporting.%20The%20Financial%20Data%20Analyst%20must%20be%20proficient%20in%20analyzing%20financial%20data%20and%20summarizing%20results%20to%20help%20guide%20management%E2%80%99s%20decision%20making%20to%20support%20Community%20Behavioral%20Health%E2%80%99s%20goals%20and%20objectives.%0A%20%20Position%20Requirements%3A%0A%20%20%20%20Prepare%20monthly%2C%20quarterly%20and%20annual%20reconciliations%20and%20reports%20as%20needed.%0A%20Query%20data%20sets%2C%20identify%2C%20analyze%20and%20interpret%20trends%20or%20patterns%20within%20the%20data%20to%20support%20decision%20making%20for%20different%20departments%20including%20but%20not%20limited%20to%20Finance%2C%20Claims%2C%20and%20Value%20Based%20Purchasing%20%28VBP%29.%0A%20Develop%20any%20new%20analysis%20and%20reporting%2C%20or%20modify%20existing%20analysis%20and%20reporting%2C%20based%20upon%20the%20changes%20or%20new%20information%20available.%0A%20Identify%20and%20research%20any%20issues%20with%20the%20financial%20data%20and%20reports%3B%20bring%20issues%20to%20the%20attention%20of%20manager%20and%20follow%20through%20on%20issue%20resolution.%0A%20Provide%20claims%20data%20and%20analytical%20support%20as%20needed%20in%20response%20to%20requests%2C%20inquiries%20and%20subpoenas%20from%20internal%20departments%20and%20external%20state%20and%20federal%20government%20agencies.%0A%20%20%20Position%20Requirements%3A%0A%20%20%20%20Education%3A%20The%20successful%20candidate%20will%20have%20a%20minimum%20of%20Bachelor%27s%20degree%20in%20Business%20Administration%2C%20Science%20%28Finance%2C%20Accounting%2C%20Economics%2C%20Math%2C%20Statistics%2C%20Data%20analytics%2C%20etc.%29%20or%20similar%20nature.%0A%20License/Certification%3A%20N/A%0A%20Relevant%20Work%20Experience%3A%20Minimum%20of%201%20years%20of%20experience%20in%20a%20professional%20accounting%20or%20financial%20position%2C%20specifically%20in%20data%20manipulation%20and%20analyses%3B%20health%20care%20industry%20experience%20preferred%0A%20%20%20Skills%3A%0A%20%20%20%20Knowledge%20of%20Microsoft%20Office%20applications%2C%20SQL%20and%20statistical%20tools%0A%20Familiar%20with%20financial%2C%20accounting%20and%20statistics%20methodologies%0A%20Familiar%20with%20large%20complex%20data%20sets%0A%20Excellent%20problem-solving%20and%20troubleshooting%20skills%0A%20Effective%20time%20management%20and%20organizational%20skills%20with%20ability%20to%20multi-task%0A%20Effective%20communication%20and%20interpersonal%20skills%0A%20Detail-oriented%0A%20%20%20Work%20Conditions%3A%0A%20%20%20%20Requires%20ability%20to%20work%20non-traditional%20hours%20as%20needed%20to%20meet%20work%20demand.%0A%20Regularly%20requires%20walking%2C%20standing%2C%20stooping%2C%20bending%2C%20sitting%2C%20reaching%2C%20pushing%2C%20pulling%20and/or%20repetitive%20wrist/hand%20movements%20for%20various%20lengths%20of%20time%20throughout%20the%20day.%0A%20Ability%20to%20utilize%20computers%20and%20office%20equipment%20to%20complete%20daily%20work%20responsibilities.%0A%20Regularly%20works%20inside%20in%20areas%20that%20are%20adequately%20lighted%20and%20ventilated.%20Some%20fluctuation%20in%20temperature.%20No%20protective%20equipment%20routinely%20needed.%0A%20Must%20be%20able%20to%20adapt%20to%20continuous%20changes/demands%20of%20the%20job.%0A%20%20%20Philadelphia%20Residency%20Requirement%3A%0A%20%20%20%20The%20successful%20candidate%20must%20be%20a%20current%20Philadelphia%20resident%20or%20become%20a%20resident%20within%20six%20months%20of%20hire.%0A%20%20%20U.S.%20Authorization%20Requirement%3A%20%0A%20%20%20%20CBH%20does%20not%20provide%20sponsorship%20for%20applicants%20requiring%20future%20work%20authorization.%20All%20candidates%20must%20be%20legally%20authorized%20to%20work%20in%20the%20United%20States%20without%20requiring%20sponsorship%20now%20or%20in%20the%20future.%0A%20%20%20Equal%20Employment%20Opportunity%3A%20%0A%20%20%20%20We%20strive%20to%20promote%20and%20sustain%20a%20culture%20of%20diversity%2C%20inclusion%20and%20belonging%20every%20day.%20CBH%20is%20an%20equal%20opportunity%20employer.%20We%20do%20not%20discriminate%20in%20recruiting%2C%20hiring%2C%20promotion%2C%20or%20any%20other%20personnel%20action%20based%20on%20all%20qualified%20individuals.%20This%20is%20without%20regard%20to%20race%2C%20ethnicity%2C%20creed%2C%20color%2C%20religion%2C%20national%20origin%2C%20age%2C%20sex/gender%2C%20marital%20status%2C%20gender%20identity%2C%20sexual%20orientation%2C%20gender%20identity%20or%20expression%2C%20disability%2C%20protected%20veteran%20status%2C%20genetic%20information%20or%20any%20other%20characteristic%20protected%20individual%20genetic%20information%2C%20or%20non-disqualifying%20physical%20or%20mental%20handicap%20or%20disability%20in%20each%20aspect%20of%20the%20human%20resources%20function%20by%20applicable%20federal%2C%20state%2C%20or%20local%20law.%0A%20%20%20Requesting%20An%20Accommodation%3A%20%0A%20%20%20%20CBH%20is%20committed%20to%20providing%20equal%20employment%20opportunities%20for%20individuals%20with%20disabilities%20or%20religious%20observance%2C%20including%20reasonable%20accommodation%20when%20needed.%20If%20you%20are%20hired%20by%20CBH%20and%20require%20an%20accommodation%20to%20perform%20the%20essential%20functions%20of%20your%20role%2C%20you%20will%20be%20asked%20to%20participate%20in%20our%20accommodation%20process.%20Accommodations%20made%20to%20facilitate%20the%20recruiting%20process%20are%20not%20a%20guarantee%20of%20future%20or%20continued%20accommodation%20once%20hired.%0A%20If%20you%20would%20like%20to%20be%20considered%20for%20employment%20opportunities%20with%20CBH%20and%20have%20accommodation%20needs%20for%20a%20disability%20or%20religious%20observance%2C%20please%20send%20us%20an%20email%20at%20CBH.Recruitment%40Phila.gov"};
+const PID = "6e17453d6222";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
