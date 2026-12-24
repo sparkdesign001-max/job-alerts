@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Clinical Analyst II at Episcopal Health Services, Inc.</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Clinical Analyst II</h1>
+<p class="meta">Episcopal Health Services, Inc. &middot; Queens, NY &middot; via LinkedIn &middot; alerted Dec 24, 2026, 1:20 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4506301436/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">EHS Overview :
+ Episcopal Health Services Inc. (EHS) is a health system located on the Rockaway Peninsula in Queens, New York. EHS provides inpatient, outpatient, and emergency care to the diverse populations of the Rockaways, Five Towns, South Nassau, and beyond. The system offers comprehensive preventive, diagnostic, and rehabilitative services to people of all faiths.
+ St. John’s Episcopal Hospital is accredited by The Joint Commission’s Health Facilities Accreditation Program and is approved by the New York State Department of Health. The hospital is a recipient of the Gold-Plus Get with the Guidelines®-Stroke Quality Achievement Award and the Gold-Plus Get with the Guidelines®-Heart Failure Quality Achievement Award from the American Heart Association. Additionally, St. John&#x27;s is proud to be redesignated as a Baby-Friendly® Hospital by Baby-Friendly USA – the accrediting body and national authority for the Baby-Friendly Hospital Initiative (BFHI) in the United States.
+  Come Grow With Us! 
+  Type:  Full-Time 75 Hours Bi-Weekly
+  Shift:  Days
+  Hours:  8:00AM - 4:30PM
+  Salary:  $110,000 - $125,000
+  Responsibilities: 
+  Clinical Systems Analysis: 
+  Evaluate healthcare operational processes to pinpoint operational friction points, system constraints, and targeted optimization opportunities
+ Capture and formulate functional specifications and end-user requirements for healthcare technologies utilizing process mapping and technical schematics
+ Engage key stakeholders via structured interviews, feedback assessments, and collaborative working sessions to extract business requirements
+ Examine, audit, and document current operational workflows within clinical units, assessing downstream interface and system integration effects
+ Develop targeted mitigation strategies based on operational evaluations to support system upgrades and application enhancements
+  System Build, Configuration, &amp; Maintenance: 
+  Build, maintain, and update MEDITECH laboratory dictionaries, including test definitions, reference ranges, specimen requirements, order sets, quick text, and billing/CPT codes
+ Manage dictionary and workflow settings across key modules
+  LAB (General Laboratory &amp; Chemistry):  Specimen collection rules, automated analyzer worksheets, auto-verification parameters, and lab order entry/result reporting workflows
+  MIC (Microbiology):  Organism definitions, susceptibility panels, culture workup templates, and public health reporting triggers
+  PATH (Anatomic Pathology/Histology):  Case management, specimen tracking/cassette logging, gross/microscopic reporting templates, stain requests, and digital pathology/voice recognition interfaces
+  BBK (Blood Bank/Transfusion Services):  Unit inventory management, crossmatch workflows, antigen/antibody screens, and unit modifications
+  Interface &amp; Integration Support: 
+  Build, test, and troubleshoot LIS interfaces, reference laboratory HL7 interfaces (Quest, LabCorp, local labs), and EHR order/result flows
+ Support specimen tracking and barcode label print drivers
+  Project Execution &amp; Workflow Optimization: 
+  Analyze existing lab operations and design optimized, compliant workflows within MEDITECH 6.0/Expanse
+ Participate in version upgrades, software ring updates, unit testing, integrated testing, and go-live command center support
+ Execute migration tasks for facilities upgrading from MEDITECH 6.0 to MEDITECH Expanse
+  Problem Resolution/Support: 
+  Provide technical support for end users, investigating LIS incidents, interface failures, and system errors
+ Act as a liaison between I.S., Software vendors, department management, and end-users; maintaining a current knowledge of customer ongoing needs and issues, current procedures, and use of information systems
+ Investigate and resolve system issues and defects
+ Provide ongoing support and troubleshooting assistance to users
+ participates in IT on-call rotation
+  Requirements: 
+  Bachelor&#x27;s Degree in Medical Technology, Medical Laboratory Science (MLS/MT), Health Informatics, Computer Science, or a related field (or equivalent clinical experience)
+ 3-5+ years of experience building and maintaining MEDITECH Laboratory modules (6.0 Expanse)
+ Direct experience with Blood Bank (BBK) dictionary builds and regulatory validation processes is strongly preferred
+ Practical clinical experience as a Medical Laboratory Scientist (MLS/MT), Histotechnologist, or Blood Bank Specialist is highly desirable
+ Deep understanding of MEDITECH dictionary hierarchy and cross-module integrations (e.g. MEDITECH Order Entry, Billing/BAR, Patient Care System/NPR)
+ Working knowledge of HL7 message structures, interface engines, and laboratory instrument communications
+ Experience transitioning a hospital from MEDITECH 6.0 to MEDITECH Expanse preferred
+ Knowledge of CPT/LOINC coding standards and lab billing processes
+ Strong analytic and problem-solving skills
+ Excellent written and verbal communication skills
+ Familiarity with healthcare industry standards and regulations (e.g. HIPAA)
+ Experience with project management methodologies</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Clinical Analyst II\nCompany: Episcopal Health Services, Inc.\nLocation: Queens, NY\nLink: https://www.linkedin.com/jobs/view/4506301436/\n\nJob description:\nEHS Overview :\n Episcopal Health Services Inc. (EHS) is a health system located on the Rockaway Peninsula in Queens, New York. EHS provides inpatient, outpatient, and emergency care to the diverse populations of the Rockaways, Five Towns, South Nassau, and beyond. The system offers comprehensive preventive, diagnostic, and rehabilitative services to people of all faiths.\n St. John\u2019s Episcopal Hospital is accredited by The Joint Commission\u2019s Health Facilities Accreditation Program and is approved by the New York State Department of Health. The hospital is a recipient of the Gold-Plus Get with the Guidelines\u00ae-Stroke Quality Achievement Award and the Gold-Plus Get with the Guidelines\u00ae-Heart Failure Quality Achievement Award from the American Heart Association. Additionally, St. John's is proud to be redesignated as a Baby-Friendly\u00ae Hospital by Baby-Friendly USA \u2013 the accrediting body and national authority for the Baby-Friendly Hospital Initiative (BFHI) in the United States.\n  Come Grow With Us! \n  Type:  Full-Time 75 Hours Bi-Weekly\n  Shift:  Days\n  Hours:  8:00AM - 4:30PM\n  Salary:  $110,000 - $125,000\n  Responsibilities: \n  Clinical Systems Analysis: \n  Evaluate healthcare operational processes to pinpoint operational friction points, system constraints, and targeted optimization opportunities\n Capture and formulate functional specifications and end-user requirements for healthcare technologies utilizing process mapping and technical schematics\n Engage key stakeholders via structured interviews, feedback assessments, and collaborative working sessions to extract business requirements\n Examine, audit, and document current operational workflows within clinical units, assessing downstream interface and system integration effects\n Develop targeted mitigation strategies based on operational evaluations to support system upgrades and application enhancements\n  System Build, Configuration, & Maintenance: \n  Build, maintain, and update MEDITECH laboratory dictionaries, including test definitions, reference ranges, specimen requirements, order sets, quick text, and billing/CPT codes\n Manage dictionary and workflow settings across key modules\n  LAB (General Laboratory & Chemistry):  Specimen collection rules, automated analyzer worksheets, auto-verification parameters, and lab order entry/result reporting workflows\n  MIC (Microbiology):  Organism definitions, susceptibility panels, culture workup templates, and public health reporting triggers\n  PATH (Anatomic Pathology/Histology):  Case management, specimen tracking/cassette logging, gross/microscopic reporting templates, stain requests, and digital pathology/voice recognition interfaces\n  BBK (Blood Bank/Transfusion Services):  Unit inventory management, crossmatch workflows, antigen/antibody screens, and unit modifications\n  Interface & Integration Support: \n  Build, test, and troubleshoot LIS interfaces, reference laboratory HL7 interfaces (Quest, LabCorp, local labs), and EHR order/result flows\n Support specimen tracking and barcode label print drivers\n  Project Execution & Workflow Optimization: \n  Analyze existing lab operations and design optimized, compliant workflows within MEDITECH 6.0/Expanse\n Participate in version upgrades, software ring updates, unit testing, integrated testing, and go-live command center support\n Execute migration tasks for facilities upgrading from MEDITECH 6.0 to MEDITECH Expanse\n  Problem Resolution/Support: \n  Provide technical support for end users, investigating LIS incidents, interface failures, and system errors\n Act as a liaison between I.S., Software vendors, department management, and end-users; maintaining a current knowledge of customer ongoing needs and issues, current procedures, and use of information systems\n Investigate and resolve system issues and defects\n Provide ongoing support and troubleshooting assistance to users\n participates in IT on-call rotation\n  Requirements: \n  Bachelor's Degree in Medical Technology, Medical Laboratory Science (MLS/MT), Health Informatics, Computer Science, or a related field (or equivalent clinical experience)\n 3-5+ years of experience building and maintaining MEDITECH Laboratory modules (6.0 Expanse)\n Direct experience with Blood Bank (BBK) dictionary builds and regulatory validation processes is strongly preferred\n Practical clinical experience as a Medical Laboratory Scientist (MLS/MT), Histotechnologist, or Blood Bank Specialist is highly desirable\n Deep understanding of MEDITECH dictionary hierarchy and cross-module integrations (e.g. MEDITECH Order Entry, Billing/BAR, Patient Care System/NPR)\n Working knowledge of HL7 message structures, interface engines, and laboratory instrument communications\n Experience transitioning a hospital from MEDITECH 6.0 to MEDITECH Expanse preferred\n Knowledge of CPT/LOINC coding standards and lab billing processes\n Strong analytic and problem-solving skills\n Excellent written and verbal communication skills\n Familiarity with healthcare industry standards and regulations (e.g. HIPAA)\n Experience with project management methodologies", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Clinical%20Analyst%20II%0ACompany%3A%20Episcopal%20Health%20Services%2C%20Inc.%0ALocation%3A%20Queens%2C%20NY%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4506301436/%0A%0AJob%20description%3A%0AEHS%20Overview%20%3A%0A%20Episcopal%20Health%20Services%20Inc.%20%28EHS%29%20is%20a%20health%20system%20located%20on%20the%20Rockaway%20Peninsula%20in%20Queens%2C%20New%20York.%20EHS%20provides%20inpatient%2C%20outpatient%2C%20and%20emergency%20care%20to%20the%20diverse%20populations%20of%20the%20Rockaways%2C%20Five%20Towns%2C%20South%20Nassau%2C%20and%20beyond.%20The%20system%20offers%20comprehensive%20preventive%2C%20diagnostic%2C%20and%20rehabilitative%20services%20to%20people%20of%20all%20faiths.%0A%20St.%20John%E2%80%99s%20Episcopal%20Hospital%20is%20accredited%20by%20The%20Joint%20Commission%E2%80%99s%20Health%20Facilities%20Accreditation%20Program%20and%20is%20approved%20by%20the%20New%20York%20State%20Department%20of%20Health.%20The%20hospital%20is%20a%20recipient%20of%20the%20Gold-Plus%20Get%20with%20the%20Guidelines%C2%AE-Stroke%20Quality%20Achievement%20Award%20and%20the%20Gold-Plus%20Get%20with%20the%20Guidelines%C2%AE-Heart%20Failure%20Quality%20Achievement%20Award%20from%20the%20American%20Heart%20Association.%20Additionally%2C%20St.%20John%27s%20is%20proud%20to%20be%20redesignated%20as%20a%20Baby-Friendly%C2%AE%20Hospital%20by%20Baby-Friendly%20USA%20%E2%80%93%20the%20accrediting%20body%20and%20national%20authority%20for%20the%20Baby-Friendly%20Hospital%20Initiative%20%28BFHI%29%20in%20the%20United%20States.%0A%20%20Come%20Grow%20With%20Us%21%20%0A%20%20Type%3A%20%20Full-Time%2075%20Hours%20Bi-Weekly%0A%20%20Shift%3A%20%20Days%0A%20%20Hours%3A%20%208%3A00AM%20-%204%3A30PM%0A%20%20Salary%3A%20%20%24110%2C000%20-%20%24125%2C000%0A%20%20Responsibilities%3A%20%0A%20%20Clinical%20Systems%20Analysis%3A%20%0A%20%20Evaluate%20healthcare%20operational%20processes%20to%20pinpoint%20operational%20friction%20points%2C%20system%20constraints%2C%20and%20targeted%20optimization%20opportunities%0A%20Capture%20and%20formulate%20functional%20specifications%20and%20end-user%20requirements%20for%20healthcare%20technologies%20utilizing%20process%20mapping%20and%20technical%20schematics%0A%20Engage%20key%20stakeholders%20via%20structured%20interviews%2C%20feedback%20assessments%2C%20and%20collaborative%20working%20sessions%20to%20extract%20business%20requirements%0A%20Examine%2C%20audit%2C%20and%20document%20current%20operational%20workflows%20within%20clinical%20units%2C%20assessing%20downstream%20interface%20and%20system%20integration%20effects%0A%20Develop%20targeted%20mitigation%20strategies%20based%20on%20operational%20evaluations%20to%20support%20system%20upgrades%20and%20application%20enhancements%0A%20%20System%20Build%2C%20Configuration%2C%20%26%20Maintenance%3A%20%0A%20%20Build%2C%20maintain%2C%20and%20update%20MEDITECH%20laboratory%20dictionaries%2C%20including%20test%20definitions%2C%20reference%20ranges%2C%20specimen%20requirements%2C%20order%20sets%2C%20quick%20text%2C%20and%20billing/CPT%20codes%0A%20Manage%20dictionary%20and%20workflow%20settings%20across%20key%20modules%0A%20%20LAB%20%28General%20Laboratory%20%26%20Chemistry%29%3A%20%20Specimen%20collection%20rules%2C%20automated%20analyzer%20worksheets%2C%20auto-verification%20parameters%2C%20and%20lab%20order%20entry/result%20reporting%20workflows%0A%20%20MIC%20%28Microbiology%29%3A%20%20Organism%20definitions%2C%20susceptibility%20panels%2C%20culture%20workup%20templates%2C%20and%20public%20health%20reporting%20triggers%0A%20%20PATH%20%28Anatomic%20Pathology/Histology%29%3A%20%20Case%20management%2C%20specimen%20tracking/cassette%20logging%2C%20gross/microscopic%20reporting%20templates%2C%20stain%20requests%2C%20and%20digital%20pathology/voice%20recognition%20interfaces%0A%20%20BBK%20%28Blood%20Bank/Transfusion%20Services%29%3A%20%20Unit%20inventory%20management%2C%20crossmatch%20workflows%2C%20antigen/antibody%20screens%2C%20and%20unit%20modifications%0A%20%20Interface%20%26%20Integration%20Support%3A%20%0A%20%20Build%2C%20test%2C%20and%20troubleshoot%20LIS%20interfaces%2C%20reference%20laboratory%20HL7%20interfaces%20%28Quest%2C%20LabCorp%2C%20local%20labs%29%2C%20and%20EHR%20order/result%20flows%0A%20Support%20specimen%20tracking%20and%20barcode%20label%20print%20drivers%0A%20%20Project%20Execution%20%26%20Workflow%20Optimization%3A%20%0A%20%20Analyze%20existing%20lab%20operations%20and%20design%20optimized%2C%20compliant%20workflows%20within%20MEDITECH%206.0/Expanse%0A%20Participate%20in%20version%20upgrades%2C%20software%20ring%20updates%2C%20unit%20testing%2C%20integrated%20testing%2C%20and%20go-live%20command%20center%20support%0A%20Execute%20migration%20tasks%20for%20facilities%20upgrading%20from%20MEDITECH%206.0%20to%20MEDITECH%20Expanse%0A%20%20Problem%20Resolution/Support%3A%20%0A%20%20Provide%20technical%20support%20for%20end%20users%2C%20investigating%20LIS%20incidents%2C%20interface%20failures%2C%20and%20system%20errors%0A%20Act%20as%20a%20liaison%20between%20I.S.%2C%20Software%20vendors%2C%20department%20management%2C%20and%20end-users%3B%20maintaining%20a%20current%20knowledge%20of%20customer%20ongoing%20needs%20and%20issues%2C%20current%20procedures%2C%20and%20use%20of%20information%20systems%0A%20Investigate%20and%20resolve%20system%20issues%20and%20defects%0A%20Provide%20ongoing%20support%20and%20troubleshooting%20assistance%20to%20users%0A%20participates%20in%20IT%20on-call%20rotation%0A%20%20Requirements%3A%20%0A%20%20Bachelor%27s%20Degree%20in%20Medical%20Technology%2C%20Medical%20Laboratory%20Science%20%28MLS/MT%29%2C%20Health%20Informatics%2C%20Computer%20Science%2C%20or%20a%20related%20field%20%28or%20equivalent%20clinical%20experience%29%0A%203-5%2B%20years%20of%20experience%20building%20and%20maintaining%20MEDITECH%20Laboratory%20modules%20%286.0%20Expanse%29%0A%20Direct%20experience%20with%20Blood%20Bank%20%28BBK%29%20dictionary%20builds%20and%20regulatory%20validation%20processes%20is%20strongly%20preferred%0A%20Practical%20clinical%20experience%20as%20a%20Medical%20Laboratory%20Scientist%20%28MLS/MT%29%2C%20Histotechnologist%2C%20or%20Blood%20Bank%20Specialist%20is%20highly%20desirable%0A%20Deep%20understanding%20of%20MEDITECH%20dictionary%20hierarchy%20and%20cross-module%20integrations%20%28e.g.%20MEDITECH%20Order%20Entry%2C%20Billing/BAR%2C%20Patient%20Care%20System/NPR%29%0A%20Working%20knowledge%20of%20HL7%20message%20structures%2C%20interface%20engines%2C%20and%20laboratory%20instrument%20communications%0A%20Experience%20transitioning%20a%20hospital%20from%20MEDITECH%206.0%20to%20MEDITECH%20Expanse%20preferred%0A%20Knowledge%20of%20CPT/LOINC%20coding%20standards%20and%20lab%20billing%20processes%0A%20Strong%20analytic%20and%20problem-solving%20skills%0A%20Excellent%20written%20and%20verbal%20communication%20skills%0A%20Familiarity%20with%20healthcare%20industry%20standards%20and%20regulations%20%28e.g.%20HIPAA%29%0A%20Experience%20with%20project%20management%20methodologies"};
+const PID = "ce0270e8aa7d";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
