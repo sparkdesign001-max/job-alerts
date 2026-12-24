@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Research Assistant (Research Professional 2) at University of Minnesota</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Research Assistant (Research Professional 2)</h1>
+<p class="meta">University of Minnesota &middot; Minneapolis, MN &middot; via LinkedIn &middot; alerted Dec 23, 2026, 9:37 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4503867459/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">About The Job
+ The Demro and Schallmo labs at the University of Minnesota are seeking to hire a full-time Research Assistant (Research Professional 2) responsible for data collection, processing, and analysis. The position would start immediately and involves supporting new and ongoing research studies in people with psychiatric and neurological conditions. These studies use behavioral and brain imaging measures to investigate relationships between neural and psychological functions. Primary data collection assessments include MRI scanning, EEG recording, and administering behavioral tasks. Other data collection tasks include supporting DSM structured clinical interviews and symptom assessments, neuropsychological, personality, cognitive and other related assessments. Responsibilities will also include data storage, processing, and analysis. Training on these duties will be provided, as needed.
+This position will involve in-person data collection at the Department of Psychiatry and Behavioral Sciences, and the Center for Magnetic Resonance Research at UMN. Research study visits will be scheduled primarily on weekdays, with possibility for evenings and weekends. The Research Assistant will review data to assure quality and prepare data for analysis and publication. This position will also involve screening and recruiting participants, obtaining informed consent, and supporting regulatory and grant management, as needed. They will work closely with the research participants and study team members.
+ Job Duties/Responsibilities
+ Data collection (50%)
+  Screening and enrollment of research participants, including assessing eligibility based on study inclusion / exclusion criteria (including over the phone), assessing capacity to provide informed consent, describing the study protocol and experience for participants, and obtaining written informed consent from research participants.
+ Coordinating scheduling with participants and study staff, as well as reserving scheduled equipment / facilities (e.g., MRI scanner time, laboratory testing space).
+ Administering clinical research measures (e.g., interviews, questionnaires, symptom assessments)
+ Administering computer based visual and cognitive tasks to collect data in the form of behavioral responses (i.e., button presses)
+ Collecting electroencephalography (EEG) and MRI scanning data. This will involve working with research participants and other study staff to prepare participants for scanning (e.g., preparation of EEG cap and electrodes, independently performing EEG capping, safety screening for MRI, performing first chair MRI duties).
+ Promptly communicating critical observations to study team leads, as required by safety protocols.
+ Assisting with participant reimbursement.
+ Conducting research in accordance with Good Clinical Practice (GCP).
+ Other tasks as assigned.
+ Data analysis 20%
+  Analyses will include data processing, data quality control, statistical analyses, and data visualization.
+ Computer programming for the above purposes in MATLAB, Python, and / or shell scripting.
+ Other tasks as assigned.
+ Research Administration (20%)
+  Participate in and prepare updates for regular study team meetings.
+ Collaborate with PI and other study staff on regulatory management: Preparing and managing IRB modifications, preparing documentation for monitoring visits, maintaining regulatory binder documents (e.g., protocol training log, delegation of authority log), tabulating study enrollment data.
+ Data quality (10%)
+  Assist with quality control protocols on data collection and management.
+ Assist with basic maintenance tasks related to general lab functioning.
+ Other related duties may also include assisting PI with preparations of grant applications / conference presentations, contributing to manuscripts, developing poster presentations, or similar tasks, depending on applicant interest and experience.
+ Qualifications
+ Required Qualifications:
+  BA/BS degree plus at least two (2) years of relevant experience or a combination of education and relevant work experience to equal at least six (6) years
+ ≥1 year of experience working with human patients / participants in a clinical and / or research setting
+ ≥1 year of experience in the fields of mental health, brain imaging, vision, and / or cognition
+ ≥1 year of experience with performing MRI and / or EEG experiments for data collection and analysis
+ ≥1 year of experience and proficiency with data processing and / or analysis in MATLAB and / or Python
+ Strong interpersonal skills, technical skills, problem-solving skills, and organizational skills
+ Ability to work independently and to coordinate efforts as part of a team initiative
+ Must be able to accommodate a flexible work schedule, which may include supporting occasional evening or weekend appointments.
+  Preferred Qualifications
+   Strong written and oral communication skills, and ability to build rapport with participants.
+ Prior experience working with serious mental illness, preferably psychosis spectrum illnesses. May be in the form of clinical and/or research experience.
+ Coursework in Abnormal Psychology and/or familiarity with DSM criteria and a conceptual understanding of the DSM.
+ Previous experience conducting clinical research interviews, including diagnostic interviews (MINI or SCID) and symptom ratings for psychosis spectrum illnesses (SANS/SAPS, BPRS, GFS/GFR).
+ Previous experience working in human subjects research, with active CITI Biomedical GCP certificate.
+  About The Department
+ The Department of Psychiatry &amp; Behavioral Sciences consists of an outstanding team of researchers, clinicians, and educators who provide world-class expertise in psychiatric illness, treatment, scholarship, and scientific discovery.
+ Our Mission Is To
+    Create and disseminate new knowledge in the science of mental health 
+  Provide effective and innovative clinical care programs to alleviate the suffering of mental illness and promote mental resilience 
+  Train the next generation of interprofessional experts who will be leaders in Minnesota and beyond 
+  Engage in compassionate and vigorous outreach and advocacy on issues relevant to psychiatric illness, treatment, and research 
+ You can find more information on our website at https://med.umn.edu/psychiatry .
+ Pay And Benefits
+  Pay Range:  Salary range is $52,000 - $58,000/year, depending on education/qualifications/experience
+ Time Appointment:  100% Appointment
+ Position Type : Civil-Service &amp; Non-Faculty Labor Represented Staff
+Please visit the Office of Human Resources website for more information regarding benefit eligibility.
+ The University Offers a Comprehensive Benefits Package That Includes
+    Competitive wages, paid holidays, and generous time off 
+  Continuous learning opportunities through professional training and degree-seeking programs supported by the Regents Tuition Benefit Program 
+  Low-cost medical, dental, and pharmacy plans 
+  Healthcare and dependent care flexible spending accounts 
+  University HSA contributions 
+  Disability and employer-paid life insurance 
+  Employee wellbeing program 
+  Excellent retirement plans with employer contribution 
+  Public Service Loan Forgiveness (PSLF) opportunity 
+  Financial counseling services 
+  Employee Assistance Program with eight sessions of counseling at no cost 
+  Employee Transit Pass with free or reduced rates in the Twin Cities metro area 
+ While our salary ranges provide a framework, it is important to note that most of the
+time, the initial pay may not reach the maximum of the range. This approach ensures
+that compensation reflects the value and unique contributions of each candidate while
+maintaining equity within our organization. As part of our commitment to fair and
+equitable compensation, please be aware that the salary offered to incoming candidates
+will be based on their individual credentials and experience.
+ How To Apply
+ Applications must be submitted online. To be considered for this position, please click the Apply button and follow the instructions. You will be given the opportunity to complete an online application for the position and attach a cover letter and resume.
+Additional documents may be attached after application by accessing your &quot;My Job Applications&quot; page and uploading documents in the &quot;My Cover Letters and Attachments&quot; section.
+To request an accommodation during the application process, please e-mail jobcentr@umn.edu.
+  Diversity 
+ The University recognizes and values the importance of diversity and inclusion in enriching the employment experience of its employees and in supporting the academic mission. The University is committed to attracting and retaining employees with varying identities and backgrounds.
+The University of Minnesota provides equal access to and opportunity in its programs, facilities, and employment without regard to race, color, creed, religion, national origin, gender, age, marital status, disability, public assistance status, veteran status, sexual orientation, gender identity, or gender expression. To learn more about diversity at the U: http://diversity.umn.edu
+ Employment Requirements
+ Any offer of employment is contingent upon the successful completion of a background check. Our presumption is that prospective employees are eligible to work here. Criminal convictions do not automatically disqualify finalists from employment.
+ About University Of Minnesota
+  The University of Minnesota, Twin Cities (UMTC)
+ The University of Minnesota, Twin Cities (UMTC), is among the largest public research universities in the country, offering undergraduate, graduate, and professional students a multitude of opportunities for study and research. Located at the heart of one of the nation&#x27;s most vibrant, diverse metropolitan communities, students on the campuses in Minneapolis and St. Paul benefit from extensive partnerships with world-renowned health centers, international corporations, government agencies, and arts, nonprofit, and public service organizations.
+At the University of Minnesota, we are proud to be recognized by Forbes as a Best Employer for Company Culture (2026), Best Employer for Women (2023, 2025, 2026), Best Employer by State (2022–2026), and one of America’s Dream Employers (2027). In 2026, we also received Culture Excellence &amp; Industry Awards recognition for employee appreciation and work-life flexibility.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Research Assistant (Research Professional 2)\nCompany: University of Minnesota\nLocation: Minneapolis, MN\nLink: https://www.linkedin.com/jobs/view/4503867459/\n\nJob description:\nAbout The Job\n The Demro and Schallmo labs at the University of Minnesota are seeking to hire a full-time Research Assistant (Research Professional 2) responsible for data collection, processing, and analysis. The position would start immediately and involves supporting new and ongoing research studies in people with psychiatric and neurological conditions. These studies use behavioral and brain imaging measures to investigate relationships between neural and psychological functions. Primary data collection assessments include MRI scanning, EEG recording, and administering behavioral tasks. Other data collection tasks include supporting DSM structured clinical interviews and symptom assessments, neuropsychological, personality, cognitive and other related assessments. Responsibilities will also include data storage, processing, and analysis. Training on these duties will be provided, as needed.\nThis position will involve in-person data collection at the Department of Psychiatry and Behavioral Sciences, and the Center for Magnetic Resonance Research at UMN. Research study visits will be scheduled primarily on weekdays, with possibility for evenings and weekends. The Research Assistant will review data to assure quality and prepare data for analysis and publication. This position will also involve screening and recruiting participants, obtaining informed consent, and supporting regulatory and grant management, as needed. They will work closely with the research participants and study team members.\n Job Duties/Responsibilities\n Data collection (50%)\n  Screening and enrollment of research participants, including assessing eligibility based on study inclusion / exclusion criteria (including over the phone), assessing capacity to provide informed consent, describing the study protocol and experience for participants, and obtaining written informed consent from research participants.\n Coordinating scheduling with participants and study staff, as well as reserving scheduled equipment / facilities (e.g., MRI scanner time, laboratory testing space).\n Administering clinical research measures (e.g., interviews, questionnaires, symptom assessments)\n Administering computer based visual and cognitive tasks to collect data in the form of behavioral responses (i.e., button presses)\n Collecting electroencephalography (EEG) and MRI scanning data. This will involve working with research participants and other study staff to prepare participants for scanning (e.g., preparation of EEG cap and electrodes, independently performing EEG capping, safety screening for MRI, performing first chair MRI duties).\n Promptly communicating critical observations to study team leads, as required by safety protocols.\n Assisting with participant reimbursement.\n Conducting research in accordance with Good Clinical Practice (GCP).\n Other tasks as assigned.\n Data analysis 20%\n  Analyses will include data processing, data quality control, statistical analyses, and data visualization.\n Computer programming for the above purposes in MATLAB, Python, and / or shell scripting.\n Other tasks as assigned.\n Research Administration (20%)\n  Participate in and prepare updates for regular study team meetings.\n Collaborate with PI and other study staff on regulatory management: Preparing and managing IRB modifications, preparing documentation for monitoring visits, maintaining regulatory binder documents (e.g., protocol training log, delegation of authority log), tabulating study enrollment data.\n Data quality (10%)\n  Assist with quality control protocols on data collection and management.\n Assist with basic maintenance tasks related to general lab functioning.\n Other related duties may also include assisting PI with preparations of grant applications / conference presentations, contributing to manuscripts, developing poster presentations, or similar tasks, depending on applicant interest and experience.\n Qualifications\n Required Qualifications:\n  BA/BS degree plus at least two (2) years of relevant experience or a combination of education and relevant work experience to equal at least six (6) years\n \u22651 year of experience working with human patients / participants in a clinical and / or research setting\n \u22651 year of experience in the fields of mental health, brain imaging, vision, and / or cognition\n \u22651 year of experience with performing MRI and / or EEG experiments for data collection and analysis\n \u22651 year of experience and proficiency with data processing and / or analysis in MATLAB and / or Python\n Strong interpersonal skills, technical skills, problem-solving skills, and organizational skills\n Ability to work independently and to coordinate efforts as part of a team initiative\n Must be able to accommodate a flexible work schedule, which may include supporting occasional evening or weekend appointments.\n  Preferred Qualifications\n   Strong written and oral communication skills, and ability to build rapport with participants.\n Prior experience working with serious mental illness, preferably psychosis spectrum illnesses. May be in the form of clinical and/or research experience.\n Coursework in Abnormal Psychology and/or familiarity with DSM criteria and a conceptual understanding of the DSM.\n Previous experience conducting clinical research interviews, including diagnostic interviews (MINI or SCID) and symptom ratings for psychosis spectrum illnesses (SANS/SAPS, BPRS, GFS/GFR).\n Previous experience working in human subjects research, with active CITI Biomedical GCP certificate.\n  About The Department\n The Department of Psychiatry & Behavioral Sciences consists of an outstanding team of researchers, clinicians, and educators who provide world-class expertise in psychiatric illness, treatment, scholarship, and scientific discovery.\n Our Mission Is To\n    Create and disseminate new knowledge in the science of mental health \n  Provide effective and innovative clinical care programs to alleviate the suffering of mental illness and promote mental resilience \n  Train the next generation of interprofessional experts who will be leaders in Minnesota and beyond \n  Engage in compassionate and vigorous outreach and advocacy on issues relevant to psychiatric illness, treatment, and research \n You can find more information on our website at https://med.umn.edu/psychiatry .\n Pay And Benefits\n  Pay Range:  Salary range is $52,000 - $58,000/year, depending on education/qualifications/experience\n Time Appointment:  100% Appointment\n Position Type : Civil-Service & Non-Faculty Labor Represented Staff\nPlease visit the Office of Human Resources website for more information regarding benefit eligibility.\n The University Offers a Comprehensive Benefits Package That Includes\n    Competitive wages, paid holidays, and generous time off \n  Continuous learning opportunities through professional training and degree-seeking programs supported by the Regents Tuition Benefit Program \n  Low-cost medical, dental, and pharmacy plans \n  Healthcare and dependent care flexible spending accounts \n  University HSA contributions \n  Disability and employer-paid life insurance \n  Employee wellbeing program \n  Excellent retirement plans with employer contribution \n  Public Service Loan Forgiveness (PSLF) opportunity \n  Financial counseling services \n  Employee Assistance Program with eight sessions of counseling at no cost \n  Employee Transit Pass with free or reduced rates in the Twin Cities metro area \n While our salary ranges provide a framework, it is important to note that most of the\ntime, the initial pay may not reach the maximum of the range. This approach ensures\nthat compensation reflects the value and unique contributions of each candidate while\nmaintaining equity within our organization. As part of our commitment to fair and\nequitable compensation, please be aware that the salary offered to incoming candidates\nwill be based on their individual credentials and experience.\n How To Apply\n Applications must be submitted online. To be considered for this position, please click the Apply button and follow the instructions. You will be given the opportunity to complete an online application for the position and attach a cover letter and resume.\nAdditional documents may be attached after application by accessing your \"My Job Applications\" page and uploading documents in the \"My Cover Letters and Attachments\" section.\nTo request an accommodation during the application process, please e-mail jobcentr@umn.edu.\n  Diversity \n The University recognizes and values the importance of diversity and inclusion in enriching the employment experience of its employees and in supporting the academic mission. The University is committed to attracting and retaining employees with varying identities and backgrounds.\nThe University of Minnesota provides equal access to and opportunity in its programs, facilities, and employment without regard to race, color, creed, religion, national origin, gender, age, marital status, disability, public assistance status, veteran status, sexual orientation, gender identity, or gender expression. To learn more about diversity at the U: http://diversity.umn.edu\n Employment Requirements\n Any offer of employment is contingent upon the successful completion of a background check. Our presumption is that prospective employees are eligible to work here. Criminal convictions do not automatically disqualify finalists from employment.\n About University Of Minnesota\n  The University of Minnesota, Twin Cities (UMTC)\n The University of Minnesota, Twin Cities (UMTC), is among the largest public research universities in the country, offering undergraduate, graduate, and professional students a multitude of opportunities for study and research. Located at the heart of one of the nation's most vibrant, diverse metropolitan communities, students on the campuses in Minneapolis and St. Paul benefit from extensive partnerships with world-renowned health centers, international corporations, government agencies, and arts, nonprofit, and public service organizations.\nAt the University of Minnesota, we are proud to be recognized by Forbes as a Best Employer for Company Culture (2026), Best Employer for Women (2023, 2025, 2026), Best Employer by State (2022\u20132026), and one of America\u2019s Dream Employers (2027). In 2026, we also received Culture Excellence & Industry Awards recognition for employee appreciation and work-life flexibility.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Research%20Assistant%20%28Research%20Professional%202%29%0ACompany%3A%20University%20of%20Minnesota%0ALocation%3A%20Minneapolis%2C%20MN%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4503867459/%0A%0AJob%20description%3A%0AAbout%20The%20Job%0A%20The%20Demro%20and%20Schallmo%20labs%20at%20the%20University%20of%20Minnesota%20are%20seeking%20to%20hire%20a%20full-time%20Research%20Assistant%20%28Research%20Professional%202%29%20responsible%20for%20data%20collection%2C%20processing%2C%20and%20analysis.%20The%20position%20would%20start%20immediately%20and%20involves%20supporting%20new%20and%20ongoing%20research%20studies%20in%20people%20with%20psychiatric%20and%20neurological%20conditions.%20These%20studies%20use%20behavioral%20and%20brain%20imaging%20measures%20to%20investigate%20relationships%20between%20neural%20and%20psychological%20functions.%20Primary%20data%20collection%20assessments%20include%20MRI%20scanning%2C%20EEG%20recording%2C%20and%20administering%20behavioral%20tasks.%20Other%20data%20collection%20tasks%20include%20supporting%20DSM%20structured%20clinical%20interviews%20and%20symptom%20assessments%2C%20neuropsychological%2C%20personality%2C%20cognitive%20and%20other%20related%20assessments.%20Responsibilities%20will%20also%20include%20data%20storage%2C%20processing%2C%20and%20analysis.%20Training%20on%20these%20duties%20will%20be%20provided%2C%20as%20needed.%0AThis%20position%20will%20involve%20in-person%20data%20collection%20at%20the%20Department%20of%20Psychiatry%20and%20Behavioral%20Sciences%2C%20and%20the%20Center%20for%20Magnetic%20Resonance%20Research%20at%20UMN.%20Research%20study%20visits%20will%20be%20scheduled%20primarily%20on%20weekdays%2C%20with%20possibility%20for%20evenings%20and%20weekends.%20The%20Research%20Assistant%20will%20review%20data%20to%20assure%20quality%20and%20prepare%20data%20for%20analysis%20and%20publication.%20This%20position%20will%20also%20involve%20screening%20and%20recruiting%20participants%2C%20obtaining%20informed%20consent%2C%20and%20supporting%20regulatory%20and%20grant%20management%2C%20as%20needed.%20They%20will%20work%20closely%20with%20the%20research%20participants%20and%20study%20team%20members.%0A%20Job%20Duties/Responsibilities%0A%20Data%20collection%20%2850%25%29%0A%20%20Screening%20and%20enrollment%20of%20research%20participants%2C%20including%20assessing%20eligibility%20based%20on%20study%20inclusion%20/%20exclusion%20criteria%20%28including%20over%20the%20phone%29%2C%20assessing%20capacity%20to%20provide%20informed%20consent%2C%20describing%20the%20study%20protocol%20and%20experience%20for%20participants%2C%20and%20obtaining%20written%20informed%20consent%20from%20research%20participants.%0A%20Coordinating%20scheduling%20with%20participants%20and%20study%20staff%2C%20as%20well%20as%20reserving%20scheduled%20equipment%20/%20facilities%20%28e.g.%2C%20MRI%20scanner%20time%2C%20laboratory%20testing%20space%29.%0A%20Administering%20clinical%20research%20measures%20%28e.g.%2C%20interviews%2C%20questionnaires%2C%20symptom%20assessments%29%0A%20Administering%20computer%20based%20visual%20and%20cognitive%20tasks%20to%20collect%20data%20in%20the%20form%20of%20behavioral%20responses%20%28i.e.%2C%20button%20presses%29%0A%20Collecting%20electroencephalography%20%28EEG%29%20and%20MRI%20scanning%20data.%20This%20will%20involve%20working%20with%20research%20participants%20and%20other%20study%20staff%20to%20prepare%20participants%20for%20scanning%20%28e.g.%2C%20preparation%20of%20EEG%20cap%20and%20electrodes%2C%20independently%20performing%20EEG%20capping%2C%20safety%20screening%20for%20MRI%2C%20performing%20first%20chair%20MRI%20duties%29.%0A%20Promptly%20communicating%20critical%20observations%20to%20study%20team%20leads%2C%20as%20required%20by%20safety%20protocols.%0A%20Assisting%20with%20participant%20reimbursement.%0A%20Conducting%20research%20in%20accordance%20with%20Good%20Clinical%20Practice%20%28GCP%29.%0A%20Other%20tasks%20as%20assigned.%0A%20Data%20analysis%2020%25%0A%20%20Analyses%20will%20include%20data%20processing%2C%20data%20quality%20control%2C%20statistical%20analyses%2C%20and%20data%20visualization.%0A%20Computer%20programming%20for%20the%20above%20purposes%20in%20MATLAB%2C%20Python%2C%20and%20/%20or%20shell%20scripting.%0A%20Other%20tasks%20as%20assigned.%0A%20Research%20Administration%20%2820%25%29%0A%20%20Participate%20in%20and%20prepare%20updates%20for%20regular%20study%20team%20meetings.%0A%20Collaborate%20with%20PI%20and%20other%20study%20staff%20on%20regulatory%20management%3A%20Preparing%20and%20managing%20IRB%20modifications%2C%20preparing%20documentation%20for%20monitoring%20visits%2C%20maintaining%20regulatory%20binder%20documents%20%28e.g.%2C%20protocol%20training%20log%2C%20delegation%20of%20authority%20log%29%2C%20tabulating%20study%20enrollment%20data.%0A%20Data%20quality%20%2810%25%29%0A%20%20Assist%20with%20quality%20control%20protocols%20on%20data%20collection%20and%20management.%0A%20Assist%20with%20basic%20maintenance%20tasks%20related%20to%20general%20lab%20functioning.%0A%20Other%20related%20duties%20may%20also%20include%20assisting%20PI%20with%20preparations%20of%20grant%20applications%20/%20conference%20presentations%2C%20contributing%20to%20manuscripts%2C%20developing%20poster%20presentations%2C%20or%20similar%20tasks%2C%20depending%20on%20applicant%20interest%20and%20experience.%0A%20Qualifications%0A%20Required%20Qualifications%3A%0A%20%20BA/BS%20degree%20plus%20at%20least%20two%20%282%29%20years%20of%20relevant%20experience%20or%20a%20combination%20of%20education%20and%20relevant%20work%20experience%20to%20equal%20at%20least%20six%20%286%29%20years%0A%20%E2%89%A51%20year%20of%20experience%20working%20with%20human%20patients%20/%20participants%20in%20a%20clinical%20and%20/%20or%20research%20setting%0A%20%E2%89%A51%20year%20of%20experience%20in%20the%20fields%20of%20mental%20health%2C%20brain%20imaging%2C%20vision%2C%20and%20/%20or%20cognition%0A%20%E2%89%A51%20year%20of%20experience%20with%20performing%20MRI%20and%20/%20or%20EEG%20experiments%20for%20data%20collection%20and%20analysis%0A%20%E2%89%A51%20year%20of%20experience%20and%20proficiency%20with%20data%20processing%20and%20/%20or%20analysis%20in%20MATLAB%20and%20/%20or%20Python%0A%20Strong%20interpersonal%20skills%2C%20technical%20skills%2C%20problem-solving%20skills%2C%20and%20organizational%20skills%0A%20Ability%20to%20work%20independently%20and%20to%20coordinate%20efforts%20as%20part%20of%20a%20team%20initiative%0A%20Must%20be%20able%20to%20accommodate%20a%20flexible%20work%20schedule%2C%20which%20may%20include%20supporting%20occasional%20evening%20or%20weekend%20appointments.%0A%20%20Preferred%20Qualifications%0A%20%20%20Strong%20written%20and%20oral%20communication%20skills%2C%20and%20ability%20to%20build%20rapport%20with%20participants.%0A%20Prior%20experience%20working%20with%20serious%20mental%20illness%2C%20preferably%20psychosis%20spectrum%20illnesses.%20May%20be%20in%20the%20form%20of%20clinical%20and/or%20research%20experience.%0A%20Coursework%20in%20Abnormal%20Psychology%20and/or%20familiarity%20with%20DSM%20criteria%20and%20a%20conceptual%20understanding%20of%20the%20DSM.%0A%20Previous%20experience%20conducting%20clinical%20research%20interviews%2C%20including%20diagnostic%20interviews%20%28MINI%20or%20SCID%29%20and%20symptom%20ratings%20for%20psychosis%20spectrum%20illnesses%20%28SANS/SAPS%2C%20BPRS%2C%20GFS/GFR%29.%0A%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "2881da64abfb";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
