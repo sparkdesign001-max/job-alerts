@@ -1,5 +1,37 @@
 [
 {
+"pid": "3598aef3b7c4",
+"title": "Heart Institute - Clinical Research Data Specialist I, Susan Cheng Team",
+"company": "Cedars-Sinai",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1798117179.8492088
+},
+{
+"pid": "bfde24b3d4da",
+"title": "Healthcare Data Analyst (MedInsight)",
+"company": "Milliman",
+"location": "Seattle, WA",
+"intern": false,
+"alerted_at": 1798117179.8492088
+},
+{
+"pid": "8ee4afc08026",
+"title": "Sr. Clinical Informaticist - Full Time Days",
+"company": "MLK Community Healthcare",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1798117179.8492088
+},
+{
+"pid": "179436c96e19",
+"title": "Population Health IT Specialty Analyst - Remote",
+"company": "Sentara Health",
+"location": "Virginia Beach, VA",
+"intern": false,
+"alerted_at": 1798117179.8492088
+},
+{
 "pid": "0c389ddaf290",
 "title": "Senior Data Analyst, Performance Guarantees - Remote",
 "company": "Optum",
