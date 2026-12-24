@@ -1,5 +1,21 @@
 [
 {
+"pid": "61351d34e4b9",
+"title": "HEDIS Quality Analyst (On-Site)",
+"company": "Saint Agnes Medical Center",
+"location": "Fresno, CA",
+"intern": false,
+"alerted_at": 1798152671.08133
+},
+{
+"pid": "c7f7b2061bf7",
+"title": "HEDIS Quality Analyst (On-Site)",
+"company": "Trinity Health",
+"location": "Fresno, CA",
+"intern": false,
+"alerted_at": 1798152671.08133
+},
+{
 "pid": "85cf0d9ce6e5",
 "title": "Research Assistant (Temporary)",
 "company": "Montclair State University",
