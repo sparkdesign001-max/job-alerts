@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Consultant - Health Analytics at BRG</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Consultant - Health Analytics</h1>
+<p class="meta">BRG &middot; New York, NY &middot; via LinkedIn &middot; alerted Dec 24, 2026, 9:39 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4497108422/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">We Do Consulting Differently
+ BRG Healthcare Analytics helps clients solve complex legal, regulatory, and business problems by turning large healthcare datasets into clear, defensible findings. We bring deep industry experience and independent judgment to our work with payors, providers, life sciences companies, pharmacy benefit managers, and the legal and financial firms that serve them.
+ About The Roles
+ Both positions are  hands-on, data-intensive consulting roles . A substantial part of your work will involve writing code in  SQL, Python, and/or R  to query, clean, and validate large datasets; perform statistical and financial analyses; and translate results into client deliverables. You’ll work on complex, often unstructured questions in healthcare, litigation, disputes, and investigations. Quantitative analysis is central to both roles, though some engagements also involve qualitative research.
+  Senior Associate: This is a junior consulting role for candidates with at least two years of relevant experience or an educational background in data analytics. You’ll execute analyses within engagement workstreams, validate your own work, conduct industry research, and contribute to client deliverables and reports.
+ Consultant: This is a mid-level consulting role requiring at least four years of relevant work experience. You’ll remain hands-on with the data and code while taking greater ownership of analytical design, complex workstreams, and client deliverables. You’ll also delegate tasks to junior staff and review their work.
+ These positions are based in one of our BRG offices: Boston, Chicago, Washington, DC, New York, Nashville, or Tampa. Team members work in the office three to four days per week on average.
+ Responsibilities
+   Use SQL, Python, and/or R to extract, join, clean, and validate large healthcare, transactional, and financial datasets.
+ Design and execute statistical and financial analyses, document methods and assumptions, and check your work for accuracy and reproducibility.
+ Develop and maintain project databases, spreadsheets, and other analytical files.
+ Research industry issues and gather and assess information from client data, public records, published literature, and commercial databases.
+ Translate analytical findings into clear exhibits, client deliverables, and contributions to expert reports.
+ Support small to midsize engagements and discrete workstreams within larger projects, meeting client deadlines and quality expectations.
+  At The Consultant Level, You’ll Also
+   Lead the design and execution of analyses and financial models using transactional and financial data.
+ Prioritize workstream assignments, delegate tasks to junior staff, and mentor team members.
+ Review junior staff’s code, methods, and outputs for completeness and accuracy.
+ Participate in practice meetings and contribute to staff training and recruiting.
+  Qualifications
+   Bachelor’s degree in a quantitative or related field, such as accounting, finance, economics, information systems, or mathematics.
+ Senior Associate: At least two years of relevant work experience or an educational background in data analytics. Consultant: At least four years of relevant work experience. Prior experience in healthcare or litigation consulting is highly preferred.
+ Advanced proficiency in at least one of SQL, Python, or R, with the ability to independently write code and execute complex analyses on large datasets. Proficiency in more than one of these tools, or experience with Stata or SAS, is a plus.
+ Prior experience mentoring junior team members and delegating project tasks.
+ Strong attention to detail and a commitment to producing accurate, high-quality analysis.
+ Interest in economic or financial analysis and research.
+ Strong written and verbal communication skills, including the ability to explain analytical methods and findings clearly.
+ Ability to work collaboratively in a team environment.
+ Consultant Salary Range: $110,000 – $145,000 per year
+Senior Associate Salary Range: $80,000 – $115,000 per year
+Job title and compensation to be determined based on qualifications and experience.  
+Candidate must be able to submit verification of his/her legal right to work in the U.S., without company sponsorship.
+ About BRG
+ BRG combines world-leading academic credentials with world-tested business expertise and purpose-built emerging technologies. Our culture centers on agility and connectivity which sets us apart and gets you ahead.
+At BRG, our professionals include specialist consultants, industry experts, renowned academics, and leading-edge data scientists. Together, they bring a diversity of real-world experience, data, and human and artificial intelligence, to economics, disputes, and investigations; corporate finance; and performance improvement services that address the most complex challenges facing organizations across the globe.
+Our unique structure nurtures the interdisciplinary relationships that give us the edge, laying the groundwork for more informed insights and more original, incisive thinking. When paired with our global reach and resources, our diverse perspectives and technical capabilities make us uniquely capable to address our clients’ challenges. We get results because we know how to apply our thinking to your world.
+At BRG, we don’t just show you what’s possible. We’re built to help you make it happen.
+BRG is proud to be an Equal Opportunity Employer. Our hiring practices provide equal opportunity for employment without regard to race, religion, color, sex, gender, national origin, age, United States military veteran status, ancestry, sexual orientation, marital status, family structure, medical condition including genetic characteristics or information, veteran status, or mental or physical disability so long as the essential functions of the job can be performed with or without reasonable accommodation, or any other protected category under federal, state, or local law.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Consultant - Health Analytics\nCompany: BRG\nLocation: New York, NY\nLink: https://www.linkedin.com/jobs/view/4497108422/\n\nJob description:\nWe Do Consulting Differently\n BRG Healthcare Analytics helps clients solve complex legal, regulatory, and business problems by turning large healthcare datasets into clear, defensible findings. We bring deep industry experience and independent judgment to our work with payors, providers, life sciences companies, pharmacy benefit managers, and the legal and financial firms that serve them.\n About The Roles\n Both positions are  hands-on, data-intensive consulting roles . A substantial part of your work will involve writing code in  SQL, Python, and/or R  to query, clean, and validate large datasets; perform statistical and financial analyses; and translate results into client deliverables. You\u2019ll work on complex, often unstructured questions in healthcare, litigation, disputes, and investigations. Quantitative analysis is central to both roles, though some engagements also involve qualitative research.\n  Senior Associate: This is a junior consulting role for candidates with at least two years of relevant experience or an educational background in data analytics. You\u2019ll execute analyses within engagement workstreams, validate your own work, conduct industry research, and contribute to client deliverables and reports.\n Consultant: This is a mid-level consulting role requiring at least four years of relevant work experience. You\u2019ll remain hands-on with the data and code while taking greater ownership of analytical design, complex workstreams, and client deliverables. You\u2019ll also delegate tasks to junior staff and review their work.\n These positions are based in one of our BRG offices: Boston, Chicago, Washington, DC, New York, Nashville, or Tampa. Team members work in the office three to four days per week on average.\n Responsibilities\n   Use SQL, Python, and/or R to extract, join, clean, and validate large healthcare, transactional, and financial datasets.\n Design and execute statistical and financial analyses, document methods and assumptions, and check your work for accuracy and reproducibility.\n Develop and maintain project databases, spreadsheets, and other analytical files.\n Research industry issues and gather and assess information from client data, public records, published literature, and commercial databases.\n Translate analytical findings into clear exhibits, client deliverables, and contributions to expert reports.\n Support small to midsize engagements and discrete workstreams within larger projects, meeting client deadlines and quality expectations.\n  At The Consultant Level, You\u2019ll Also\n   Lead the design and execution of analyses and financial models using transactional and financial data.\n Prioritize workstream assignments, delegate tasks to junior staff, and mentor team members.\n Review junior staff\u2019s code, methods, and outputs for completeness and accuracy.\n Participate in practice meetings and contribute to staff training and recruiting.\n  Qualifications\n   Bachelor\u2019s degree in a quantitative or related field, such as accounting, finance, economics, information systems, or mathematics.\n Senior Associate: At least two years of relevant work experience or an educational background in data analytics. Consultant: At least four years of relevant work experience. Prior experience in healthcare or litigation consulting is highly preferred.\n Advanced proficiency in at least one of SQL, Python, or R, with the ability to independently write code and execute complex analyses on large datasets. Proficiency in more than one of these tools, or experience with Stata or SAS, is a plus.\n Prior experience mentoring junior team members and delegating project tasks.\n Strong attention to detail and a commitment to producing accurate, high-quality analysis.\n Interest in economic or financial analysis and research.\n Strong written and verbal communication skills, including the ability to explain analytical methods and findings clearly.\n Ability to work collaboratively in a team environment.\n Consultant Salary Range: $110,000 \u2013 $145,000 per year\nSenior Associate Salary Range: $80,000 \u2013 $115,000 per year\nJob title and compensation to be determined based on\u202fqualifications and experience.\u202f\u202f\nCandidate must be able to submit verification of his/her legal right to work in the U.S., without company sponsorship.\n About BRG\n BRG combines world-leading academic credentials with world-tested business expertise and purpose-built emerging technologies. Our culture centers on agility and connectivity which sets us apart and gets you ahead.\nAt BRG, our professionals include specialist consultants, industry experts, renowned academics, and leading-edge data scientists. Together, they bring a diversity of real-world experience, data, and human and artificial intelligence, to economics, disputes, and investigations; corporate finance; and performance improvement services that address the most complex challenges facing organizations across the globe.\nOur unique structure nurtures the interdisciplinary relationships that give us the edge, laying the groundwork for more informed insights and more original, incisive thinking. When paired with our global reach and resources, our diverse perspectives and technical capabilities make us uniquely capable to address our clients\u2019 challenges. We get results because we know how to apply our thinking to your world.\nAt BRG, we don\u2019t just show you what\u2019s possible. We\u2019re built to help you make it happen.\nBRG is proud to be an Equal Opportunity Employer. Our hiring practices provide equal opportunity for employment without regard to race, religion, color, sex, gender, national origin, age, United States military veteran status, ancestry, sexual orientation, marital status, family structure, medical condition including genetic characteristics or information, veteran status, or mental or physical disability so long as the essential functions of the job can be performed with or without reasonable accommodation, or any other protected category under federal, state, or local law.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Consultant%20-%20Health%20Analytics%0ACompany%3A%20BRG%0ALocation%3A%20New%20York%2C%20NY%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4497108422/%0A%0AJob%20description%3A%0AWe%20Do%20Consulting%20Differently%0A%20BRG%20Healthcare%20Analytics%20helps%20clients%20solve%20complex%20legal%2C%20regulatory%2C%20and%20business%20problems%20by%20turning%20large%20healthcare%20datasets%20into%20clear%2C%20defensible%20findings.%20We%20bring%20deep%20industry%20experience%20and%20independent%20judgment%20to%20our%20work%20with%20payors%2C%20providers%2C%20life%20sciences%20companies%2C%20pharmacy%20benefit%20managers%2C%20and%20the%20legal%20and%20financial%20firms%20that%20serve%20them.%0A%20About%20The%20Roles%0A%20Both%20positions%20are%20%20hands-on%2C%20data-intensive%20consulting%20roles%20.%20A%20substantial%20part%20of%20your%20work%20will%20involve%20writing%20code%20in%20%20SQL%2C%20Python%2C%20and/or%20R%20%20to%20query%2C%20clean%2C%20and%20validate%20large%20datasets%3B%20perform%20statistical%20and%20financial%20analyses%3B%20and%20translate%20results%20into%20client%20deliverables.%20You%E2%80%99ll%20work%20on%20complex%2C%20often%20unstructured%20questions%20in%20healthcare%2C%20litigation%2C%20disputes%2C%20and%20investigations.%20Quantitative%20analysis%20is%20central%20to%20both%20roles%2C%20though%20some%20engagements%20also%20involve%20qualitative%20research.%0A%20%20Senior%20Associate%3A%20This%20is%20a%20junior%20consulting%20role%20for%20candidates%20with%20at%20least%20two%20years%20of%20relevant%20experience%20or%20an%20educational%20background%20in%20data%20analytics.%20You%E2%80%99ll%20execute%20analyses%20within%20engagement%20workstreams%2C%20validate%20your%20own%20work%2C%20conduct%20industry%20research%2C%20and%20contribute%20to%20client%20deliverables%20and%20reports.%0A%20Consultant%3A%20This%20is%20a%20mid-level%20consulting%20role%20requiring%20at%20least%20four%20years%20of%20relevant%20work%20experience.%20You%E2%80%99ll%20remain%20hands-on%20with%20the%20data%20and%20code%20while%20taking%20greater%20ownership%20of%20analytical%20design%2C%20complex%20workstreams%2C%20and%20client%20deliverables.%20You%E2%80%99ll%20also%20delegate%20tasks%20to%20junior%20staff%20and%20review%20their%20work.%0A%20These%20positions%20are%20based%20in%20one%20of%20our%20BRG%20offices%3A%20Boston%2C%20Chicago%2C%20Washington%2C%20DC%2C%20New%20York%2C%20Nashville%2C%20or%20Tampa.%20Team%20members%20work%20in%20the%20office%20three%20to%20four%20days%20per%20week%20on%20average.%0A%20Responsibilities%0A%20%20%20Use%20SQL%2C%20Python%2C%20and/or%20R%20to%20extract%2C%20join%2C%20clean%2C%20and%20validate%20large%20healthcare%2C%20transactional%2C%20and%20financial%20datasets.%0A%20Design%20and%20execute%20statistical%20and%20financial%20analyses%2C%20document%20methods%20and%20assumptions%2C%20and%20check%20your%20work%20for%20accuracy%20and%20reproducibility.%0A%20Develop%20and%20maintain%20project%20databases%2C%20spreadsheets%2C%20and%20other%20analytical%20files.%0A%20Research%20industry%20issues%20and%20gather%20and%20assess%20information%20from%20client%20data%2C%20public%20records%2C%20published%20literature%2C%20and%20commercial%20databases.%0A%20Translate%20analytical%20findings%20into%20clear%20exhibits%2C%20client%20deliverables%2C%20and%20contributions%20to%20expert%20reports.%0A%20Support%20small%20to%20midsize%20engagements%20and%20discrete%20workstreams%20within%20larger%20projects%2C%20meeting%20client%20deadlines%20and%20quality%20expectations.%0A%20%20At%20The%20Consultant%20Level%2C%20You%E2%80%99ll%20Also%0A%20%20%20Lead%20the%20design%20and%20execution%20of%20analyses%20and%20financial%20models%20using%20transactional%20and%20financial%20data.%0A%20Prioritize%20workstream%20assignments%2C%20delegate%20tasks%20to%20junior%20staff%2C%20and%20mentor%20team%20members.%0A%20Review%20junior%20staff%E2%80%99s%20code%2C%20methods%2C%20and%20outputs%20for%20completeness%20and%20accuracy.%0A%20Participate%20in%20practice%20meetings%20and%20contribute%20to%20staff%20training%20and%20recruiting.%0A%20%20Qualifications%0A%20%20%20Bachelor%E2%80%99s%20degree%20in%20a%20quantitative%20or%20related%20field%2C%20such%20as%20accounting%2C%20finance%2C%20economics%2C%20information%20systems%2C%20or%20mathematics.%0A%20Senior%20Associate%3A%20At%20least%20two%20years%20of%20relevant%20work%20experience%20or%20an%20educational%20background%20in%20data%20analytics.%20Consultant%3A%20At%20least%20four%20years%20of%20relevant%20work%20experience.%20Prior%20experience%20in%20healthcare%20or%20litigation%20consulting%20is%20highly%20preferred.%0A%20Advanced%20proficiency%20in%20at%20least%20one%20of%20SQL%2C%20Python%2C%20or%20R%2C%20with%20the%20ability%20to%20independently%20write%20code%20and%20execute%20complex%20analyses%20on%20large%20datasets.%20Proficiency%20in%20more%20than%20one%20of%20these%20tools%2C%20or%20experience%20with%20Stata%20or%20SAS%2C%20is%20a%20plus.%0A%20Prior%20experience%20mentoring%20junior%20team%20members%20and%20delegating%20project%20tasks.%0A%20Strong%20attention%20to%20detail%20and%20a%20commitment%20to%20producing%20accurate%2C%20high-quality%20analysis.%0A%20Interest%20in%20economic%20or%20financial%20analysis%20and%20research.%0A%20Strong%20written%20and%20verbal%20communication%20skills%2C%20including%20the%20ability%20to%20explain%20analytical%20methods%20and%20findings%20clearly.%0A%20Ability%20to%20work%20collaboratively%20in%20a%20team%20environment.%0A%20Consultant%20Salary%20Range%3A%20%24110%2C000%20%E2%80%93%20%24145%2C000%20per%20year%0ASenior%20Associate%20Salary%20Range%3A%20%2480%2C000%20%E2%80%93%20%24115%2C000%20per%20year%0AJob%20title%20and%20compensation%20to%20be%20determined%20based%20on%E2%80%AFqualifications%20and%20experience.%E2%80%AF%E2%80%AF%0ACandidate%20must%20be%20able%20to%20submit%20verification%20of%20his/her%20legal%20right%20to%20work%20in%20the%20U.S.%2C%20without%20company%20sponsorship.%0A%20About%20BRG%0A%20BRG%20combines%20world-leading%20academic%20credentials%20with%20world-tested%20business%20expertise%20and%20purpose-built%20emerging%20technologies.%20Our%20culture%20centers%20on%20agility%20and%20connectivity%20which%20sets%20us%20apart%20and%20gets%20you%20ahead.%0AAt%20BRG%2C%20our%20professionals%20include%20specialist%20consultants%2C%20industry%20experts%2C%20renowned%20academics%2C%20and%20leading-edge%20data%20scientists.%20Together%2C%20they%20bring%20a%20diversity%20of%20real-world%20experience%2C%20data%2C%20and%20human%20and%20artificial%20intelligence%2C%20to%20economics%2C%20disputes%2C%20and%20investigations%3B%20corporate%20finance%3B%20and%20performance%20improvement%20services%20that%20address%20the%20most%20complex%20challenges%20facing%20organizations%20across%20the%20globe.%0AOur%20unique%20structure%20nurtures%20the%20interdisciplinary%20relationships%20that%20give%20us%20the%20edge%2C%20laying%20the%20groundwork%20for%20more%20informed%20insights%20and%20more%20original%2C%20incisive%20thinking.%20When%20paired%20with%20our%20global%20reach%20and%20resources%2C%20our%20diverse%20perspectives%20and%20technical%20capabilities%20make%20us%20uniquely%20capable%20to%20address%20our%20clients%E2%80%99%20challenges.%20We%20get%20results%20because%20we%20know%20how%20to%20apply%20our%20thinking%20to%20your%20world.%0AAt%20BRG%2C%20we%20don%E2%80%99t%20just%20show%20you%20what%E2%80%99s%20possible.%20We%E2%80%99re%20built%20to%20help%20you%20make%20it%20happen.%0ABRG%20is%20proud%20to%20be%20an%20Equal%20Opportunity%20Employer.%20Our%20hiring%20practices%20provide%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "56e972431133";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
