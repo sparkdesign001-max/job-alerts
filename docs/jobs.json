@@ -1,5 +1,29 @@
 [
 {
+"pid": "4b77316f711b",
+"title": "Data Scientist - Genomics - Research & Clinical Management",
+"company": "CHOC Children's",
+"location": "San Diego, CA",
+"intern": false,
+"alerted_at": 1798301205.34085
+},
+{
+"pid": "b12bef6852c1",
+"title": "Clinical Informaticist - Epic Ambulatory and Outpatient Services - IT EHR Applications Corp",
+"company": "CHOC Children's",
+"location": "Sacramento, CA",
+"intern": false,
+"alerted_at": 1798301205.34085
+},
+{
+"pid": "246fc4a058c8",
+"title": "Clinical Informaticist (EPIC) - Health Information Systems - IT-Clinical",
+"company": "CHOC Children's",
+"location": "San Diego, CA",
+"intern": false,
+"alerted_at": 1798301205.34085
+},
+{
 "pid": "1425a63430dc",
 "title": "Research Associate I - Yin Lab",
 "company": "Tufts Medicine",
