@@ -1,5 +1,29 @@
 [
 {
+"pid": "d60ed16c0bd8",
+"title": "Veeva Clinical Analyst",
+"company": "ImmunityBio, Inc.",
+"location": "San Diego, CA",
+"intern": false,
+"alerted_at": 1798293339.4722896
+},
+{
+"pid": "a9fb67d21ff5",
+"title": "Research Data Analyst/Developer-EPIC EHR Platform",
+"company": "Shepherd Center",
+"location": "Atlanta, GA",
+"intern": false,
+"alerted_at": 1798293339.4722896
+},
+{
+"pid": "0384a8391891",
+"title": "Informaticist / Clinical Informatics",
+"company": "Hartford HealthCare",
+"location": "Farmington, CT",
+"intern": false,
+"alerted_at": 1798293339.4722896
+},
+{
 "pid": "89db91c55bf6",
 "title": "Senior RWE (Real World Evidence) Expert",
 "company": "UCB",
