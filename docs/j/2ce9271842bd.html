@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Biostatistician I at The University of Texas at Austin</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Biostatistician I</h1>
+<p class="meta">The University of Texas at Austin &middot; Austin, TX &middot; via LinkedIn &middot; alerted Dec 26, 2026, 6:05 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4506390651/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Posting Title:
+ Biostatistician I
+ Hiring Department:
+ Department of Medicine
+ Position Open To:
+ All Applicants
+ Weekly Scheduled Hours:
+ 40
+ FLSA Status:
+ Exempt from FLSA
+ Earliest Start Date:
+ Immediately
+ Position Duration:
+ Expected to Continue Until Aug 31, 2029
+ Location:
+ AUSTIN, TX
+ Job Details:
+  General Notes
+ Dell Medical School is seeking a Bisostatistician I
+ This is a grant-funded position with funding currently anticipated through August 31, 2029.
+  Purpose
+ The Biostatistician I supports translational cancer resesearch within the Department of Medicine’s Division of Oncology by performing statisticcal analyses, managing clinical and molecular datasets, and contributing to computational workflows under the supervision of senior statisticiansd and research faculty. This role assist with study design, data integration, reproducibility, and interpretation of results for projects involving molecular, genomic, and clinical cancer datasets.
+ Responsibilities
+  Designs and Implements Statistical Studies
+   Assists in developing statistical analysis plans for translational cancer research studies.
+ Supports sample size estimations, methodology selection, and workflow design for molecular and clinical datasets.
+ Applies standard statistical techniques to multi-omnics, genomic, and clinical outcome data.
+ Ensures statistical approaches align with regulatory and research rigor expectations.
+  Analyzes and Interprets Data
+   Performs statistical analyses of cancer genomics, molecular profiling, and clinical datasets using R, Python, SAS, or similar tools.
+ Validates data integrity and reproduces results using documented analytic workflows.
+ Interprets analytic outputs with guidance from senior statisticians and faculty.
+ Prepares statistical summaries, tables, and figures of manuscripts, grants, and reports.
+  Collaborates with Cross-Functional Teams 
+   Works with faculty, clinicians, and computational researchers to interpret statistical results and refine analyses.
+ Participates in study meetings and contributes to data-driven decision-making.
+ Supports protocol development, data requests, and integration of molecular and clinical datasets.
+  Manages Data Systems and Tools 
+   Maintains, cleans, and curates research databases containing molecular, genomic, and clinical data.
+ Creates reproducible workflows and basic data visualizations.
+ Integrates datasets from public domain sources, institutional repositories, and structured internal pipelines.
+ Documents all data preparation steps to ensure scientific rigor.
+  Supports Regulatory and Ethical Compliance 
+   Follows HIPAA, IRB protocols, and institutional guidelines for human subjects research and genomic data handling.
+ Ensures secure and ethnical management of patient-derived molecular data.
+ Participates in audits or compliance reviews when required.
+  Contributes to Scientific Communication 
+   Develops tables, figures, and code-generated outputs for manuscripts, conference presentations, progress reports, and grant applications.
+ Supports drafting components of statistical or computational methods section.
+  Other Related Duties As Assigned.
+  MARGINAL OR PERIODIC FUNCTIONS:
+   Adheres to internal controls, reporting structure, and departmental requirements.
+ Performs other related duties as assigned.
+  Knowledge/Skills/Abilities
+  Analytical Skills 
+   Able to analyze large, complex genomic, molecular, and clinical datasets and derive meaningful insights. Skilled: Analyzes complex data sets to derive meaningful insights.
+  Technical Expertise
+   Proficient in R, Python, SAS, SQL, or comparable tools for statistical and computational analysis.
+ Familiar with data visualization, reproducible research practices, and version control tools (e.g., Git).
+  Collaboration 
+   Works effectively with interdisciplinary scientific and clinical teams.
+  Attention to Detail 
+   Ensures accuracy and reproducibility in data processing, statsitical modeling, and documentation.
+  Problem Solving
+   Idenitifies statistical challenges, recommends solutions, and contributes to refinement of analytic workfows.
+  Education &amp; Experience
+  MINIMUM QUALIFICATIONS:
+   Master&#x27;s Degree in Statistics or Biostatistics or a closely related field; or
+ Equivalent combination of education and experience with major coursework in statistics.
+ Proficiency in at least two statistical software packages such as SAS, R, Stata, or SPSS. 
+  PREFERRED QUALIFICATIONS:
+   Experience with clinical, molecular, or genomic data analysis in a biomedical research environment.
+ Familiarity with cancer research, translational pipelines, or multi-omiics analysis.
+ Experience developing analytic workflows, supporting manuscripts, or contributing to grant submissions.
+  Salary Range
+ $66,229+ depending on qualifications
+ WORKING ENVIRONMENT/EQUIPMENT
+   May work around standard office conditions.
+ Repetitive use of a keyboard at a workstation.
+  Required Materials
+   Resume/CV
+ 3 work references with their contact information; at least one reference should be from a supervisor
+ Letter of interest
+  Important   for applicants who are NOT current university employees or contingent workers:  You will be prompted to submit your resume the first time you apply, then you will be provided an option to upload a new Resume for subsequent applications. Any additional Required Materials (letter of interest, references, etc.) will be uploaded in the Application Questions section; you will be able to multi-select additional files. Before submitting your online job application, ensure that ALL Required Materials have been uploaded. Once your job application has been submitted, you cannot make changes.
+ Important for Current university employees and contingent workers:  As a current university employee or contingent worker, you MUST apply within Workday by searching for Find UT Jobs. If you are a current University employee, log-in to Workday, navigate to your Worker Profile, click the Career link in the left hand navigation menu and then update the sections in your Professional Profile before you apply. This information will be pulled in to your application. The application is one page and you will be prompted to upload your resume. In addition, you must respond to the application questions presented to upload any additional Required Materials (letter of interest, references, etc.) that were noted above.
+ Employment Eligibility:
+ Regular staff who have been employed in their current position for the last six continuous months are eligible for openings being recruited for through University-Wide or Open Recruiting, to include both promotional opportunities and lateral transfers. Staff who are promotion/transfer eligible may apply for positions without supervisor approval.
+ Retirement Plan Eligibility:
+ The retirement plan for this position is Teacher Retirement System of Texas (TRS), subject to the position being at least 20 hours per week and at least 135 days in length.
+ Background Checks:
+ A criminal history background check will be required for finalist(s) under consideration for this position.
+ Equal Opportunity Employer:
+ The University of Texas at Austin, as an equal opportunity/affirmative action employer, complies with all applicable federal and state laws regarding nondiscrimination and affirmative action. The University is committed to a policy of equal opportunity for all persons and does not discriminate on the basis of race, color, national origin, age, marital status, sex, sexual orientation, gender identity, gender expression, disability, religion, or veteran status in employment, educational programs and activities, and admissions.
+ Pay Transparency:
+ The University of Texas at Austin will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information.
+ Employment Eligibility Verification:
+ If hired, you will be required to complete the federal Employment Eligibility Verification I-9 form. You will be required to present acceptable and original documents to prove your identity and authorization to work in the United States. Documents need to be presented no later than the third day of employment. Failure to do so will result in loss of employment at the university.
+ E-Verify:
+ The University of Texas at Austin use E-Verify to check the work authorization of all new hires effective May 2015. The university’s company ID number for purposes of E-Verify is 854197. For more information about E-Verify, please see the following:
+  E-Verify Poster (English and Spanish) [PDF]
+ Right to Work Poster (English) [PDF]
+ Right to Work Poster (Spanish) [PDF]
+ Compliance:
+ Employees may be required to report violations of law under Title IX and the Jeanne Clery Disclosure of Campus Security Policy and Crime Statistics Act (Clery Act). If this position is identified a Campus Security Authority (Clery Act), you will be notified and provided resources for reporting. Responsible employees under Title IX are defined and outlined in HOP-3031.
+The Clery Act requires all prospective employees be notified of the availability of the Annual Security and Fire Safety report. You may access the most recent report here or obtain a copy at University Compliance Services, 1616 Guadalupe Street, UTA 2.206, Austin, Texas 78701.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Biostatistician I\nCompany: The University of Texas at Austin\nLocation: Austin, TX\nLink: https://www.linkedin.com/jobs/view/4506390651/\n\nJob description:\nJob Posting Title:\n Biostatistician I\n Hiring Department:\n Department of Medicine\n Position Open To:\n All Applicants\n Weekly Scheduled Hours:\n 40\n FLSA Status:\n Exempt from FLSA\n Earliest Start Date:\n Immediately\n Position Duration:\n Expected to Continue Until Aug 31, 2029\n Location:\n AUSTIN, TX\n Job Details:\n  General Notes\n Dell Medical School is seeking a Bisostatistician I\n This is a grant-funded position with funding currently anticipated through August 31, 2029.\n  Purpose\n The Biostatistician I supports translational cancer resesearch within the Department of Medicine\u2019s Division of Oncology by performing statisticcal analyses, managing clinical and molecular datasets, and contributing to computational workflows under the supervision of senior statisticiansd and research faculty. This role assist with study design, data integration, reproducibility, and interpretation of results for projects involving molecular, genomic, and clinical cancer datasets.\n Responsibilities\n  Designs and Implements Statistical Studies\n   Assists in developing statistical analysis plans for translational cancer research studies.\n Supports sample size estimations, methodology selection, and workflow design for molecular and clinical datasets.\n Applies standard statistical techniques to multi-omnics, genomic, and clinical outcome data.\n Ensures statistical approaches align with regulatory and research rigor expectations.\n  Analyzes and Interprets Data\n   Performs statistical analyses of cancer genomics, molecular profiling, and clinical datasets using R, Python, SAS, or similar tools.\n Validates data integrity and reproduces results using documented analytic workflows.\n Interprets analytic outputs with guidance from senior statisticians and faculty.\n Prepares statistical summaries, tables, and figures of manuscripts, grants, and reports.\n  Collaborates with Cross-Functional Teams \n   Works with faculty, clinicians, and computational researchers to interpret statistical results and refine analyses.\n Participates in study meetings and contributes to data-driven decision-making.\n Supports protocol development, data requests, and integration of molecular and clinical datasets.\n  Manages Data Systems and Tools \n   Maintains, cleans, and curates research databases containing molecular, genomic, and clinical data.\n Creates reproducible workflows and basic data visualizations.\n Integrates datasets from public domain sources, institutional repositories, and structured internal pipelines.\n Documents all data preparation steps to ensure scientific rigor.\n  Supports Regulatory and Ethical Compliance \n   Follows HIPAA, IRB protocols, and institutional guidelines for human subjects research and genomic data handling.\n Ensures secure and ethnical management of patient-derived molecular data.\n Participates in audits or compliance reviews when required.\n  Contributes to Scientific Communication \n   Develops tables, figures, and code-generated outputs for manuscripts, conference presentations, progress reports, and grant applications.\n Supports drafting components of statistical or computational methods section.\n  Other Related Duties As Assigned.\n  MARGINAL OR PERIODIC FUNCTIONS:\n   Adheres to internal controls, reporting structure, and departmental requirements.\n Performs other related duties as assigned.\n  Knowledge/Skills/Abilities\n  Analytical Skills \n   Able to analyze large, complex genomic, molecular, and clinical datasets and derive meaningful insights. Skilled: Analyzes complex data sets to derive meaningful insights.\n  Technical Expertise\n   Proficient in R, Python, SAS, SQL, or comparable tools for statistical and computational analysis.\n Familiar with data visualization, reproducible research practices, and version control tools (e.g., Git).\n  Collaboration \n   Works effectively with interdisciplinary scientific and clinical teams.\n  Attention to Detail \n   Ensures accuracy and reproducibility in data processing, statsitical modeling, and documentation.\n  Problem Solving\n   Idenitifies statistical challenges, recommends solutions, and contributes to refinement of analytic workfows.\n  Education & Experience\n  MINIMUM QUALIFICATIONS:\n   Master's Degree in Statistics or Biostatistics or a closely related field; or\n Equivalent combination of education and experience with major coursework in statistics.\n Proficiency in at least two statistical software packages such as SAS, R, Stata, or SPSS. \n  PREFERRED QUALIFICATIONS:\n   Experience with clinical, molecular, or genomic data analysis in a biomedical research environment.\n Familiarity with cancer research, translational pipelines, or multi-omiics analysis.\n Experience developing analytic workflows, supporting manuscripts, or contributing to grant submissions.\n  Salary Range\n $66,229+ depending on qualifications\n WORKING ENVIRONMENT/EQUIPMENT\n   May work around standard office conditions.\n Repetitive use of a keyboard at a workstation.\n  Required Materials\n   Resume/CV\n 3 work references with their contact information; at least one reference should be from a supervisor\n Letter of interest\n  Important   for applicants who are NOT current university employees or contingent workers:  You will be prompted to submit your resume the first time you apply, then you will be provided an option to upload a new Resume for subsequent applications. Any additional Required Materials (letter of interest, references, etc.) will be uploaded in the Application Questions section; you will be able to multi-select additional files. Before submitting your online job application, ensure that ALL Required Materials have been uploaded. Once your job application has been submitted, you cannot make changes.\n Important for Current university employees and contingent workers:  As a current university employee or contingent worker, you MUST apply within Workday by searching for Find UT Jobs. If you are a current University employee, log-in to Workday, navigate to your Worker Profile, click the Career link in the left hand navigation menu and then update the sections in your Professional Profile before you apply. This information will be pulled in to your application. The application is one page and you will be prompted to upload your resume. In addition, you must respond to the application questions presented to upload any additional Required Materials (letter of interest, references, etc.) that were noted above.\n Employment Eligibility:\n Regular staff who have been employed in their current position for the last six continuous months are eligible for openings being recruited for through University-Wide or Open Recruiting, to include both promotional opportunities and lateral transfers. Staff who are promotion/transfer eligible may apply for positions without supervisor approval.\n Retirement Plan Eligibility:\n The retirement plan for this position is Teacher Retirement System of Texas (TRS), subject to the position being at least 20 hours per week and at least 135 days in length.\n Background Checks:\n A criminal history background check will be required for finalist(s) under consideration for this position.\n Equal Opportunity Employer:\n The University of Texas at Austin, as an equal opportunity/affirmative action employer, complies with all applicable federal and state laws regarding nondiscrimination and affirmative action. The University is committed to a policy of equal opportunity for all persons and does not discriminate on the basis of race, color, national origin, age, marital status, sex, sexual orientation, gender identity, gender expression, disability, religion, or veteran status in employment, educational programs and activities, and admissions.\n Pay Transparency:\n The University of Texas at Austin will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor\u2019s legal duty to furnish information.\n Employment Eligibility Verification:\n If hired, you will be required to complete the federal Employment Eligibility Verification I-9 form. You will be required to present acceptable and original documents to prove your identity and authorization to work in the United States. Documents need to be presented no later than the third day of employment. Failure to do so will result in loss of employment at the university.\n E-Verify:\n The University of Texas at Austin use E-Verify to check the work authorization of all new hires effective May 2015. The university\u2019s company ID number for purposes of E-Verify is 854197. For more information about E-Verify, please see the following:\n  E-Verify Poster (English and Spanish) [PDF]\n Right to Work Poster (English) [PDF]\n Right to Work Poster (Spanish) [PDF]\n Compliance:\n Employees may be required to report violations of law under Title IX and the Jeanne Clery Disclosure of Campus Security Policy and Crime Statistics Act (Clery Act). If this position is identified a Campus Security Authority (Clery Act), you will be notified and provided resources for reporting. Responsible employees under Title IX are defined and outlined in HOP-3031.\nThe Clery Act requires all prospective employees be notified of the availability of the Annual Security and Fire Safety report. You may access the most recent report here or obtain a copy at University Compliance Services, 1616 Guadalupe Street, UTA 2.206, Austin, Texas 78701.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Biostatistician%20I%0ACompany%3A%20The%20University%20of%20Texas%20at%20Austin%0ALocation%3A%20Austin%2C%20TX%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4506390651/%0A%0AJob%20description%3A%0AJob%20Posting%20Title%3A%0A%20Biostatistician%20I%0A%20Hiring%20Department%3A%0A%20Department%20of%20Medicine%0A%20Position%20Open%20To%3A%0A%20All%20Applicants%0A%20Weekly%20Scheduled%20Hours%3A%0A%2040%0A%20FLSA%20Status%3A%0A%20Exempt%20from%20FLSA%0A%20Earliest%20Start%20Date%3A%0A%20Immediately%0A%20Position%20Duration%3A%0A%20Expected%20to%20Continue%20Until%20Aug%2031%2C%202029%0A%20Location%3A%0A%20AUSTIN%2C%20TX%0A%20Job%20Details%3A%0A%20%20General%20Notes%0A%20Dell%20Medical%20School%20is%20seeking%20a%20Bisostatistician%20I%0A%20This%20is%20a%20grant-funded%20position%20with%20funding%20currently%20anticipated%20through%20August%2031%2C%202029.%0A%20%20Purpose%0A%20The%20Biostatistician%20I%20supports%20translational%20cancer%20resesearch%20within%20the%20Department%20of%20Medicine%E2%80%99s%20Division%20of%20Oncology%20by%20performing%20statisticcal%20analyses%2C%20managing%20clinical%20and%20molecular%20datasets%2C%20and%20contributing%20to%20computational%20workflows%20under%20the%20supervision%20of%20senior%20statisticiansd%20and%20research%20faculty.%20This%20role%20assist%20with%20study%20design%2C%20data%20integration%2C%20reproducibility%2C%20and%20interpretation%20of%20results%20for%20projects%20involving%20molecular%2C%20genomic%2C%20and%20clinical%20cancer%20datasets.%0A%20Responsibilities%0A%20%20Designs%20and%20Implements%20Statistical%20Studies%0A%20%20%20Assists%20in%20developing%20statistical%20analysis%20plans%20for%20translational%20cancer%20research%20studies.%0A%20Supports%20sample%20size%20estimations%2C%20methodology%20selection%2C%20and%20workflow%20design%20for%20molecular%20and%20clinical%20datasets.%0A%20Applies%20standard%20statistical%20techniques%20to%20multi-omnics%2C%20genomic%2C%20and%20clinical%20outcome%20data.%0A%20Ensures%20statistical%20approaches%20align%20with%20regulatory%20and%20research%20rigor%20expectations.%0A%20%20Analyzes%20and%20Interprets%20Data%0A%20%20%20Performs%20statistical%20analyses%20of%20cancer%20genomics%2C%20molecular%20profiling%2C%20and%20clinical%20datasets%20using%20R%2C%20Python%2C%20SAS%2C%20or%20similar%20tools.%0A%20Validates%20data%20integrity%20and%20reproduces%20results%20using%20documented%20analytic%20workflows.%0A%20Interprets%20analytic%20outputs%20with%20guidance%20from%20senior%20statisticians%20and%20faculty.%0A%20Prepares%20statistical%20summaries%2C%20tables%2C%20and%20figures%20of%20manuscripts%2C%20grants%2C%20and%20reports.%0A%20%20Collaborates%20with%20Cross-Functional%20Teams%20%0A%20%20%20Works%20with%20faculty%2C%20clinicians%2C%20and%20computational%20researchers%20to%20interpret%20statistical%20results%20and%20refine%20analyses.%0A%20Participates%20in%20study%20meetings%20and%20contributes%20to%20data-driven%20decision-making.%0A%20Supports%20protocol%20development%2C%20data%20requests%2C%20and%20integration%20of%20molecular%20and%20clinical%20datasets.%0A%20%20Manages%20Data%20Systems%20and%20Tools%20%0A%20%20%20Maintains%2C%20cleans%2C%20and%20curates%20research%20databases%20containing%20molecular%2C%20genomic%2C%20and%20clinical%20data.%0A%20Creates%20reproducible%20workflows%20and%20basic%20data%20visualizations.%0A%20Integrates%20datasets%20from%20public%20domain%20sources%2C%20institutional%20repositories%2C%20and%20structured%20internal%20pipelines.%0A%20Documents%20all%20data%20preparation%20steps%20to%20ensure%20scientific%20rigor.%0A%20%20Supports%20Regulatory%20and%20Ethical%20Compliance%20%0A%20%20%20Follows%20HIPAA%2C%20IRB%20protocols%2C%20and%20institutional%20guidelines%20for%20human%20subjects%20research%20and%20genomic%20data%20handling.%0A%20Ensures%20secure%20and%20ethnical%20management%20of%20patient-derived%20molecular%20data.%0A%20Participates%20in%20audits%20or%20compliance%20reviews%20when%20required.%0A%20%20Contributes%20to%20Scientific%20Communication%20%0A%20%20%20Develops%20tables%2C%20figures%2C%20and%20code-generated%20outputs%20for%20manuscripts%2C%20conference%20presentations%2C%20progress%20reports%2C%20and%20grant%20applications.%0A%20Supports%20drafting%20components%20of%20statistical%20or%20computational%20methods%20section.%0A%20%20Other%20Related%20Duties%20As%20Assigned.%0A%20%20MARGINAL%20OR%20PERIODIC%20FUNCTIONS%3A%0A%20%20%20Adheres%20to%20internal%20controls%2C%20reporting%20structure%2C%20and%20departmental%20requirements.%0A%20Performs%20other%20related%20duties%20as%20assigned.%0A%20%20Knowledge/Skills/Abilities%0A%20%20Analytical%20Skills%20%0A%20%20%20Able%20to%20analyze%20large%2C%20complex%20genomic%2C%20molecular%2C%20and%20clinical%20datasets%20and%20derive%20meaningful%20insights.%20Skilled%3A%20Analyzes%20complex%20data%20sets%20to%20derive%20meaningful%20insights.%0A%20%20Technical%20Expertise%0A%20%20%20Proficient%20in%20R%2C%20Python%2C%20SAS%2C%20SQL%2C%20or%20comparable%20tools%20for%20statistical%20and%20computational%20analysis.%0A%20Familiar%20with%20data%20visualization%2C%20reproducible%20research%20practices%2C%20and%20version%20control%20tools%20%28e.g.%2C%20Git%29.%0A%20%20Collaboration%20%0A%20%20%20Works%20effectively%20with%20interdisciplinary%20scientific%20and%20clinical%20teams.%0A%20%20Attention%20to%20Detail%20%0A%20%20%20Ensures%20accuracy%20and%20reproducibility%20in%20data%20processing%2C%20statsitical%20modeling%2C%20and%20documentation.%0A%20%20Problem%20Solving%0A%20%20%20Idenitifies%20statistical%20challenges%2C%20recommends%20solutions%2C%20and%20contributes%20to%20refinement%20of%20analytic%20workfows.%0A%20%20Education%20%26%20Experience%0A%20%20MINIMUM%20QUALIFICATIONS%3A%0A%20%20%20Master%27s%20Degree%20in%20Statistics%20or%20Biostatistics%20or%20a%20closely%20related%20field%3B%20or%0A%20Equivalent%20combination%20of%20education%20and%20experience%20with%20major%20coursework%20in%20statistics.%0A%20Proficiency%20in%20at%20least%20two%20statistical%20software%20packages%20such%20as%20SAS%2C%20R%2C%20Stata%2C%20or%20SPSS.%20%0A%20%20PREFERRED%20QUALIFICATIONS%3A%0A%20%20%20Experience%20with%20clinical%2C%20molecular%2C%20or%20genomic%20data%20analysis%20in%20a%20biomedical%20research%20environment.%0A%20Familiarity%20with%20cancer%20research%2C%20translational%20pipelines%2C%20or%20multi-omiics%20analysis.%0A%20Experience%20developing%20analytic%20workflows%2C%20supporting%20manuscripts%2C%20or%20contributing%20to%20grant%20submissions.%0A%20%20Salary%20Range%0A%20%2466%2C229%2B%20depending%20on%20qualifications%0A%20WORKING%20ENVIRONMENT/EQUIPMENT%0A%20%20%20May%20work%20around%20standard%20office%20conditions.%0A%20Repetitive%20use%20of%20a%20keyboard%20at%20a%20workstation.%0A%20%20Required%20Materials%0A%20%20%20Resume/CV%0A%203%20work%20references%20with%20their%20contact%20information%3B%20at%20least%20one%20reference%20should%20be%20from%20a%20supervisor%0A%20Letter%20of%20interest%0A%20%20Important%20%20%20for%20applicants%20who%20are%20NOT%20current%20university%20employees%20or%20contingent%20workers%3A%20%20You%20will%20be%20prompted%20to%20submit%20your%20resume%20the%20first%20time%20you%20apply%2C%20then%20you%20will%20be%20provided%20an%20option%20to%20upload%20a%20new%20Resume%20for%20subsequent%20applications.%20Any%20additional%20Required%20Materials%20%28letter%20of%20interest%2C%20references%2C%20etc.%29%20will%20be%20uploaded%20in%20the%20Application%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "2ce9271842bd";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
