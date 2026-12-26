@@ -1,5 +1,29 @@
 [
 {
+"pid": "d771f0f4dcc2",
+"title": "Senior Data Scientist",
+"company": "Blue Cross Blue Shield Association",
+"location": "Chicago, IL",
+"intern": false,
+"alerted_at": 1798281320.0552602
+},
+{
+"pid": "4ce4d5c54c6c",
+"title": "Data Analyst, Center of Surgical and Transplant Applied Research (CSTAR)",
+"company": "NYU Langone Health",
+"location": "New York, NY",
+"intern": false,
+"alerted_at": 1798281320.0552602
+},
+{
+"pid": "ebd32553d2af",
+"title": "Clinical Informatics Systems Analyst I - Epic Analyst - OpTime/Anesthesia",
+"company": "CHRISTUS Health",
+"location": "Tyler, TX",
+"intern": false,
+"alerted_at": 1798281320.0552602
+},
+{
 "pid": "a16b6eac0b55",
 "title": "SHS-POPULATION HEALTH QUALITY SPECIALIST-MED ASST",
 "company": "University of Michigan Health-Sparrow",
