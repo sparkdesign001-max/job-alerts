@@ -1,5 +1,21 @@
 [
 {
+"pid": "1425a63430dc",
+"title": "Research Associate I - Yin Lab",
+"company": "Tufts Medicine",
+"location": "Boston, MA",
+"intern": false,
+"alerted_at": 1798296983.1096268
+},
+{
+"pid": "53b274131233",
+"title": "Integration Solutions Engineer (Clinical Data Exchange)",
+"company": "Nemours Children's Health",
+"location": "Jacksonville, FL",
+"intern": false,
+"alerted_at": 1798296983.1096268
+},
+{
 "pid": "d60ed16c0bd8",
 "title": "Veeva Clinical Analyst",
 "company": "ImmunityBio, Inc.",
