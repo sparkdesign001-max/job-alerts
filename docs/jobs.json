@@ -1,5 +1,13 @@
 [
 {
+"pid": "faa0a1d015f7",
+"title": "Senior Data Analyst I, Medical Affairs",
+"company": "Spring Health",
+"location": "New York, NY",
+"intern": false,
+"alerted_at": 1798375108.2436583
+},
+{
 "pid": "ddf54b651441",
 "title": "Clinical Data Scientist",
 "company": "Xtalks",
