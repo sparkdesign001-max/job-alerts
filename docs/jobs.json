@@ -1,5 +1,29 @@
 [
 {
+"pid": "b6f6b327e519",
+"title": "Associate, Clinical Data Management (RID00216)",
+"company": "Red Nucleus",
+"location": "Yardley, PA",
+"intern": false,
+"alerted_at": 1798377016.32084
+},
+{
+"pid": "7d79775aa3d9",
+"title": "Revenue Cycle Informaticist",
+"company": "Children's Hospital of The King's Daughters",
+"location": "Norfolk, VA",
+"intern": false,
+"alerted_at": 1798377016.32084
+},
+{
+"pid": "55a88004b655",
+"title": "Clinical Informatics Liaison, Greenville, FT, Days",
+"company": "Prisma Health",
+"location": "Greenville, SC",
+"intern": false,
+"alerted_at": 1798377016.32084
+},
+{
 "pid": "faa0a1d015f7",
 "title": "Senior Data Analyst I, Medical Affairs",
 "company": "Spring Health",
