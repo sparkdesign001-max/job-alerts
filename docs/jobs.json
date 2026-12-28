@@ -1,5 +1,21 @@
 [
 {
+"pid": "037554c0424b",
+"title": "Research Assistant II, Home Hospital",
+"company": "Brigham and Women's Hospital",
+"location": "Somerville, MA",
+"intern": false,
+"alerted_at": 1798453377.4429798
+},
+{
+"pid": "2e2dc5fcc015",
+"title": "Research Assistant",
+"company": "McLean Hospital",
+"location": "Belmont, MA",
+"intern": false,
+"alerted_at": 1798453377.4429798
+},
+{
 "pid": "681caa816472",
 "title": "Clinical Informaticist - Epic Ambulatory and Outpatient Services - IT EHR Applications Corp",
 "company": "Jobgether",
