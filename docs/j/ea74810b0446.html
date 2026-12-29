@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Healthcare Analyst at Ascendient Healthcare Advisors</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Healthcare Analyst</h1>
+<p class="meta">Ascendient Healthcare Advisors &middot; North Carolina, United States &middot; via LinkedIn &middot; alerted Dec 29, 2026, 9:17 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4507047481/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">The Role in One Sentence 
+ Build the analysis behind healthcare strategy and planning engagements as well as Certificate of Need applications, and turn it into a story that helps clients make their biggest decisions.
+  Why This Role, Why Now 
+ You&#x27;ll work across our Regulatory and Strategy practices, going deep on the rigor that wins approvals and stretching into the thinking that shapes where health systems go next. We&#x27;re hiring at the Consultant or Senior Consultant level, depending on experience. Consultants build strong, accurate work and grow their client presence. Senior Consultants move faster and more independently, present to clients, and can review and coach others.
+  About Ascendient 
+ We exist to bridge the gap between what healthcare could be and what it is, turning strategic insight into real improvements in community health. Ascendient is a boutique healthcare consulting firm based in Chapel Hill, NC, with an office in Washington, DC. We work across three divisions (Regulatory, Strategy, and Public Health) for clients in more than 30 states. Hospital systems and healthcare organizations come to us when planning their most important growth moves: new hospitals, service line expansions, major capital investments, and market entry. Many have worked with us for decades. Here, being small is a feature. Your work is visible and decisions get made by people you know.
+  What You&#x27;ll Do 
+  Analysis 
+  Build financial models, utilization projections, and market analyses that hold up to scrutiny
+ Pull, verify, and interpret national, state, and client data
+ Create maps that make market and access questions easy to see
+ Check your own work so errors are caught before anyone else sees them
+ We use AI tools to work smarter, while staying accountable for every source, assumption, and result
+   Delivery and communication 
+  Turn findings into clear, polished PowerPoint slides and written narratives
+ Join client meetings and explain your work; at the Senior Consultant level, present and defend it
+ Manage deadlines across several engagements and raise risks early
+   Growth and contribution 
+  Build expertise in healthcare strategy and health planning, as well as CON regulation
+ Senior Consultants review colleagues&#x27; work and help improve our models, templates, and processes
+  What Success Looks Like 
+ Project leads trust your numbers. Your slides need little rework and clients follow them. You ask the right questions before you build, and you bring value to clients on both a CON application and a strategy engagement.
+  Our Values 
+   Aligning for Purpose:  You connect your analysis to what the client is trying to achieve and the community it will serve.
+  Investing in Excellence:  You verify before you submit.
+  Elevating Relationships:  Your team and clients can rely on you.
+  Humanizing Integrity:  You do what you say, raise risks early, and own mistakes without defensiveness.
+  You&#x27;ll Thrive Here If You 
+  Keep an organized system for your work
+ Treat details as the work, and can still see the big picture
+ Finish what you start, even when the deadline gets tight
+ Take ownership, including of your mistakes
+ Adapt when priorities shift between projects
+ Would rather contribute to a great team result than chase individual credit
+ Are curious about how healthcare works and keep learning
+  What You Bring 
+  Consultant: 2+ years in a hospital or health system, healthcare consulting, health planning, or healthcare analytics. You must bring an understanding of how hospitals and health systems operate. 
+ Senior Consultant: 5+ years in the same
+ Strong Excel and financial modeling skills
+ Strong PowerPoint skills and a knack for telling a story with data
+ Clear, precise writing
+ Ability to manage multiple projects and deadlines at once
+ Bachelor&#x27;s degree in business, healthcare administration, public health, analytics, or a related field (MHA, MPH, or MBA a plus)
+  Nice to have:  Certificate of Need experience, healthcare utilization data experience, and GIS or mapping tools such as ArcGIS.
+  This Probably Isn&#x27;t the Right Fit If You 
+  Want to specialize in one particular type of work work
+ Want every step spelled out before you start
+ Prefer to hand off work and let someone else check it
+  What We Offer 
+   Salary:  $73,000 to $117,000 base, based on level and experience
+ Comprehensive benefits and leave packages
+ Remote-first role (US-based candidates), with periodic travel to client sites and our Chapel Hill office
+ Work across two practices, with regular exposure to Partners and firm leadership
+  Our Hiring Process 
+  Screening call
+ Timed Excel case study
+ TriMetrix competencies, acumen, and strengths assessment
+ Up to three rounds of Zoom interviews with the hiring committee
+ Offer, contingent on background and reference checks
+   As part of your application, please submit a thoughtful cover letter explaining why you are interested in this role and in Ascendient.  
+  Timeline:  We&#x27;re accepting applications through Sunday, January 17, 2027. Interviews may stretch into February. We&#x27;re targeting a start date in early 2027 and will keep you informed at every step.
+   Ascendient is an equal opportunity employer. We believe diverse perspectives make us stronger and are committed to building an inclusive team.  l.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Healthcare Analyst\nCompany: Ascendient Healthcare Advisors\nLocation: North Carolina, United States\nLink: https://www.linkedin.com/jobs/view/4507047481/\n\nJob description:\nThe Role in One Sentence \n Build the analysis behind healthcare strategy and planning engagements as well as Certificate of Need applications, and turn it into a story that helps clients make their biggest decisions.\n  Why This Role, Why Now \n You'll work across our Regulatory and Strategy practices, going deep on the rigor that wins approvals and stretching into the thinking that shapes where health systems go next. We're hiring at the Consultant or Senior Consultant level, depending on experience. Consultants build strong, accurate work and grow their client presence. Senior Consultants move faster and more independently, present to clients, and can review and coach others.\n  About Ascendient \n We exist to bridge the gap between what healthcare could be and what it is, turning strategic insight into real improvements in community health. Ascendient is a boutique healthcare consulting firm based in Chapel Hill, NC, with an office in Washington, DC. We work across three divisions (Regulatory, Strategy, and Public Health) for clients in more than 30 states. Hospital systems and healthcare organizations come to us when planning their most important growth moves: new hospitals, service line expansions, major capital investments, and market entry. Many have worked with us for decades. Here, being small is a feature. Your work is visible and decisions get made by people you know.\n  What You'll Do \n  Analysis \n  Build financial models, utilization projections, and market analyses that hold up to scrutiny\n Pull, verify, and interpret national, state, and client data\n Create maps that make market and access questions easy to see\n Check your own work so errors are caught before anyone else sees them\n We use AI tools to work smarter, while staying accountable for every source, assumption, and result\n   Delivery and communication \n  Turn findings into clear, polished PowerPoint slides and written narratives\n Join client meetings and explain your work; at the Senior Consultant level, present and defend it\n Manage deadlines across several engagements and raise risks early\n   Growth and contribution \n  Build expertise in healthcare strategy and health planning, as well as CON regulation\n Senior Consultants review colleagues' work and help improve our models, templates, and processes\n  What Success Looks Like \n Project leads trust your numbers. Your slides need little rework and clients follow them. You ask the right questions before you build, and you bring value to clients on both a CON application and a strategy engagement.\n  Our Values \n   Aligning for Purpose:  You connect your analysis to what the client is trying to achieve and the community it will serve.\n  Investing in Excellence:  You verify before you submit.\n  Elevating Relationships:  Your team and clients can rely on you.\n  Humanizing Integrity:  You do what you say, raise risks early, and own mistakes without defensiveness.\n  You'll Thrive Here If You \n  Keep an organized system for your work\n Treat details as the work, and can still see the big picture\n Finish what you start, even when the deadline gets tight\n Take ownership, including of your mistakes\n Adapt when priorities shift between projects\n Would rather contribute to a great team result than chase individual credit\n Are curious about how healthcare works and keep learning\n  What You Bring \n  Consultant: 2+ years in a hospital or health system, healthcare consulting, health planning, or healthcare analytics. You must bring an understanding of how hospitals and health systems operate.\u00a0\n Senior Consultant: 5+ years in the same\n Strong Excel and financial modeling skills\n Strong PowerPoint skills and a knack for telling a story with data\n Clear, precise writing\n Ability to manage multiple projects and deadlines at once\n Bachelor's degree in business, healthcare administration, public health, analytics, or a related field (MHA, MPH, or MBA a plus)\n  Nice to have:  Certificate of Need experience, healthcare utilization data experience, and GIS or mapping tools such as ArcGIS.\n  This Probably Isn't the Right Fit If You \n  Want to specialize in one particular type of work work\n Want every step spelled out before you start\n Prefer to hand off work and let someone else check it\n  What We Offer \n   Salary:  $73,000 to $117,000 base, based on level and experience\n Comprehensive benefits and leave packages\n Remote-first role (US-based candidates), with periodic travel to client sites and our Chapel Hill office\n Work across two practices, with regular exposure to Partners and firm leadership\n  Our Hiring Process \n  Screening call\n Timed Excel case study\n TriMetrix competencies, acumen, and strengths assessment\n Up to three rounds of Zoom interviews with the hiring committee\n Offer, contingent on background and reference checks\n   As part of your application, please submit a thoughtful cover letter explaining why you are interested in this role and in Ascendient.  \n  Timeline:  We're accepting applications through Sunday, January 17, 2027.\u00a0Interviews may stretch into February. We're targeting a start date in early 2027 and will keep you informed at every step.\n   Ascendient is an equal opportunity employer. We believe diverse perspectives make us stronger and are committed to building an inclusive team.  l.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Healthcare%20Analyst%0ACompany%3A%20Ascendient%20Healthcare%20Advisors%0ALocation%3A%20North%20Carolina%2C%20United%20States%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4507047481/%0A%0AJob%20description%3A%0AThe%20Role%20in%20One%20Sentence%20%0A%20Build%20the%20analysis%20behind%20healthcare%20strategy%20and%20planning%20engagements%20as%20well%20as%20Certificate%20of%20Need%20applications%2C%20and%20turn%20it%20into%20a%20story%20that%20helps%20clients%20make%20their%20biggest%20decisions.%0A%20%20Why%20This%20Role%2C%20Why%20Now%20%0A%20You%27ll%20work%20across%20our%20Regulatory%20and%20Strategy%20practices%2C%20going%20deep%20on%20the%20rigor%20that%20wins%20approvals%20and%20stretching%20into%20the%20thinking%20that%20shapes%20where%20health%20systems%20go%20next.%20We%27re%20hiring%20at%20the%20Consultant%20or%20Senior%20Consultant%20level%2C%20depending%20on%20experience.%20Consultants%20build%20strong%2C%20accurate%20work%20and%20grow%20their%20client%20presence.%20Senior%20Consultants%20move%20faster%20and%20more%20independently%2C%20present%20to%20clients%2C%20and%20can%20review%20and%20coach%20others.%0A%20%20About%20Ascendient%20%0A%20We%20exist%20to%20bridge%20the%20gap%20between%20what%20healthcare%20could%20be%20and%20what%20it%20is%2C%20turning%20strategic%20insight%20into%20real%20improvements%20in%20community%20health.%20Ascendient%20is%20a%20boutique%20healthcare%20consulting%20firm%20based%20in%20Chapel%20Hill%2C%20NC%2C%20with%20an%20office%20in%20Washington%2C%20DC.%20We%20work%20across%20three%20divisions%20%28Regulatory%2C%20Strategy%2C%20and%20Public%20Health%29%20for%20clients%20in%20more%20than%2030%20states.%20Hospital%20systems%20and%20healthcare%20organizations%20come%20to%20us%20when%20planning%20their%20most%20important%20growth%20moves%3A%20new%20hospitals%2C%20service%20line%20expansions%2C%20major%20capital%20investments%2C%20and%20market%20entry.%20Many%20have%20worked%20with%20us%20for%20decades.%20Here%2C%20being%20small%20is%20a%20feature.%20Your%20work%20is%20visible%20and%20decisions%20get%20made%20by%20people%20you%20know.%0A%20%20What%20You%27ll%20Do%20%0A%20%20Analysis%20%0A%20%20Build%20financial%20models%2C%20utilization%20projections%2C%20and%20market%20analyses%20that%20hold%20up%20to%20scrutiny%0A%20Pull%2C%20verify%2C%20and%20interpret%20national%2C%20state%2C%20and%20client%20data%0A%20Create%20maps%20that%20make%20market%20and%20access%20questions%20easy%20to%20see%0A%20Check%20your%20own%20work%20so%20errors%20are%20caught%20before%20anyone%20else%20sees%20them%0A%20We%20use%20AI%20tools%20to%20work%20smarter%2C%20while%20staying%20accountable%20for%20every%20source%2C%20assumption%2C%20and%20result%0A%20%20%20Delivery%20and%20communication%20%0A%20%20Turn%20findings%20into%20clear%2C%20polished%20PowerPoint%20slides%20and%20written%20narratives%0A%20Join%20client%20meetings%20and%20explain%20your%20work%3B%20at%20the%20Senior%20Consultant%20level%2C%20present%20and%20defend%20it%0A%20Manage%20deadlines%20across%20several%20engagements%20and%20raise%20risks%20early%0A%20%20%20Growth%20and%20contribution%20%0A%20%20Build%20expertise%20in%20healthcare%20strategy%20and%20health%20planning%2C%20as%20well%20as%20CON%20regulation%0A%20Senior%20Consultants%20review%20colleagues%27%20work%20and%20help%20improve%20our%20models%2C%20templates%2C%20and%20processes%0A%20%20What%20Success%20Looks%20Like%20%0A%20Project%20leads%20trust%20your%20numbers.%20Your%20slides%20need%20little%20rework%20and%20clients%20follow%20them.%20You%20ask%20the%20right%20questions%20before%20you%20build%2C%20and%20you%20bring%20value%20to%20clients%20on%20both%20a%20CON%20application%20and%20a%20strategy%20engagement.%0A%20%20Our%20Values%20%0A%20%20%20Aligning%20for%20Purpose%3A%20%20You%20connect%20your%20analysis%20to%20what%20the%20client%20is%20trying%20to%20achieve%20and%20the%20community%20it%20will%20serve.%0A%20%20Investing%20in%20Excellence%3A%20%20You%20verify%20before%20you%20submit.%0A%20%20Elevating%20Relationships%3A%20%20Your%20team%20and%20clients%20can%20rely%20on%20you.%0A%20%20Humanizing%20Integrity%3A%20%20You%20do%20what%20you%20say%2C%20raise%20risks%20early%2C%20and%20own%20mistakes%20without%20defensiveness.%0A%20%20You%27ll%20Thrive%20Here%20If%20You%20%0A%20%20Keep%20an%20organized%20system%20for%20your%20work%0A%20Treat%20details%20as%20the%20work%2C%20and%20can%20still%20see%20the%20big%20picture%0A%20Finish%20what%20you%20start%2C%20even%20when%20the%20deadline%20gets%20tight%0A%20Take%20ownership%2C%20including%20of%20your%20mistakes%0A%20Adapt%20when%20priorities%20shift%20between%20projects%0A%20Would%20rather%20contribute%20to%20a%20great%20team%20result%20than%20chase%20individual%20credit%0A%20Are%20curious%20about%20how%20healthcare%20works%20and%20keep%20learning%0A%20%20What%20You%20Bring%20%0A%20%20Consultant%3A%202%2B%20years%20in%20a%20hospital%20or%20health%20system%2C%20healthcare%20consulting%2C%20health%20planning%2C%20or%20healthcare%20analytics.%20You%20must%20bring%20an%20understanding%20of%20how%20hospitals%20and%20health%20systems%20operate.%C2%A0%0A%20Senior%20Consultant%3A%205%2B%20years%20in%20the%20same%0A%20Strong%20Excel%20and%20financial%20modeling%20skills%0A%20Strong%20PowerPoint%20skills%20and%20a%20knack%20for%20telling%20a%20story%20with%20data%0A%20Clear%2C%20precise%20writing%0A%20Ability%20to%20manage%20multiple%20projects%20and%20deadlines%20at%20once%0A%20Bachelor%27s%20degree%20in%20business%2C%20healthcare%20administration%2C%20public%20health%2C%20analytics%2C%20or%20a%20related%20field%20%28MHA%2C%20MPH%2C%20or%20MBA%20a%20plus%29%0A%20%20Nice%20to%20have%3A%20%20Certificate%20of%20Need%20experience%2C%20healthcare%20utilization%20data%20experience%2C%20and%20GIS%20or%20mapping%20tools%20such%20as%20ArcGIS.%0A%20%20This%20Probably%20Isn%27t%20the%20Right%20Fit%20If%20You%20%0A%20%20Want%20to%20specialize%20in%20one%20particular%20type%20of%20work%20work%0A%20Want%20every%20step%20spelled%20out%20before%20you%20start%0A%20Prefer%20to%20hand%20off%20work%20and%20let%20someone%20else%20check%20it%0A%20%20What%20We%20Offer%20%0A%20%20%20Salary%3A%20%20%2473%2C000%20to%20%24117%2C000%20base%2C%20based%20on%20level%20and%20experience%0A%20Comprehensive%20benefits%20and%20leave%20packages%0A%20Remote-first%20role%20%28US-based%20candidates%29%2C%20with%20periodic%20travel%20to%20client%20sites%20and%20our%20Chapel%20Hill%20office%0A%20Work%20across%20two%20practices%2C%20with%20regular%20exposure%20to%20Partners%20and%20firm%20leadership%0A%20%20Our%20Hiring%20Process%20%0A%20%20Screening%20call%0A%20Timed%20Excel%20case%20study%0A%20TriMetrix%20competencies%2C%20acumen%2C%20and%20strengths%20assessment%0A%20Up%20to%20three%20rounds%20of%20Zoom%20interviews%20with%20the%20hiring%20committee%0A%20Offer%2C%20contingent%20on%20background%20and%20reference%20checks%0A%20%20%20As%20part%20of%20your%20application%2C%20please%20submit%20a%20thoughtful%20cover%20letter%20explaining%20why%20you%20are%20interested%20in%20this%20role%20and%20in%20Ascendient.%20%20%0A%20%20Timeline%3A%20%20We%27re%20accepting%20applications%20through%20Sunday%2C%20January%2017%2C%202027.%C2%A0Interviews%20may%20stretch%20into%20February.%20We%27re%20targeting%20a%20start%20date%20in%20early%202027%20and%20will%20keep%20you%20informed%20at%20every%20step.%0A%20%20%20Ascendient%20is%20an%20equal%20opportunity%20employer.%20We%20believe%20diverse%20perspectives%20make%20us%20stronger%20and%20are%20committed%20to%20building%20an%20inclusive%20team.%20%20l."};
+const PID = "ea74810b0446";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
