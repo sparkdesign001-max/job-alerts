@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Medical Informatics Analyst, Consultant at Blue Shield of California</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Medical Informatics Analyst, Consultant</h1>
+<p class="meta">Blue Shield of California &middot; California, United States &middot; via LinkedIn &middot; alerted Dec 29, 2026, 12:06 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4454416771/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Description
+  Your Role
+ The AI &amp; Analytics (AI&amp;A) team sits within the enterprise Growth organization, specifically aligned to the Risk Adjustment vertical. While situated within Risk Adjustment, this is strictly an advanced Medical Informatics and data architecture role. The Consultant will serve as a critical semantic bridge and analytical lead supporting the Individual &amp; Family Plan (IFP) Line of Business under the Government Markets Organization.
+Reporting to the Sr Manager of Medical Informatics, this role is responsible for acting as an AI &amp; Analytics partner to key leaders and cross-functional stakeholders across IFP, Actuarial, HQA, Network Operations, and Finance to achieve their Growth-related business objectives. The successful candidate will act as &quot;two-in-a-box&quot; collaborator to share LOB Membership Retention &amp; Growth goals, and Covered CA regulatory reporting, translate complex business problems into structured analytical approaches, design smart analytical tools, and leverage internal data structures to uncover CoHC optimization and member acquisition opportunities.
+ Responsibilities
+  Your Work
+ In this role, you will:
+   Use deep understanding of underlying business requirements to conceptualize and develop analytical systems that meet important business needs 
+  Design and develop these systems so that they can be used by lower-level analysts thereby promoting company-wide efficiencies 
+  Lead the architectural transition of legacy, on-premise analytic workflows and data pipelines into modern, cloud-native environments, utilizing Databricks, Snowflake, and other enterprise-governed cloud tools to ensure scalable, automated business logic. 
+  Coordinate activities with other internal departments to maximize overall efficiency and resolve conflicts 
+  Communicate project status, progress, and outcomes to executive management 
+  Fulfill a leadership role in the critical review and ongoing development of data management and analytical systems for strategically important enterprise-wide analysis and reporting 
+  Serve as a technical mentor by reviewing SQL, SAS, and Python code of junior staff while working independently to drive complex portfolios forward with limited supervision. Integrate AI-assisted development tools (such as GitHub Copilot) into daily coding workflows to accelerate deployment timelines, enhance code quality, and support automated pre-peer-review safety nets. Be adept at creating new reusable assets 
+  Lead complex medical claims analysis to support Cost of Health Care (CoHC) analytics, dissecting trends, cost drivers, and billing methodologies to identify optimization and recover opportunities 
+  Design, develop, and optimize Tableau dashboards and self-service reporting tools, including broker-facing performance and membership dashboards, translating business requirements into scalable reporting solutions that improve visibility into sales, enrollment, retention, and operational metrics 
+  Support Covered California Transparency in Coverage (TiC) reporting and compliance initiatives by coordinating data collection, validating source-to-target lineage, documenting transformation logic, facilitating stakeholder review and sign-off processes, and producing auditable regulatory submission deliverables 
+  Improve member retention &amp; conversion rates by collaborating with business partners to design and report from outreach tracking systems (e.g., PEGA, Salesforce) and conduct plan cost/value studies. 
+  Improve Acquisition by leveraging data from Markets, Provider, Geo, and Operations tracking to target and execute strategies that drive multi-product growth as customers transition through different life stages 
+  Identify drivers of membership both internally and externally, as well as conversions from one product to another as customers transition through different life stages 
+  Qualifications
+  Your Knowledge and Experience
+   Requires a bachelor’s degree or High School Diploma/GED and 4 years of additional relevant experience in lieu of a degree . Master’s degree preferred
+ Requires 7 years of relevant experience delivering healthcare analytics(cost, quality, utilization, and/or outcomes)
+ Requires 5+ years advanced experience working with complex Medical Claims, Membership and Provider data architectures
+ Requires advanced coding proficiency in SQL &amp; Python, with strong applied experience in SAS and a working knowledge of modern cloud-native data stacks (Snowflake, Databricks, RDBMS etc.) for pipeline automation
+ Requires familiarity with AI coding assistants (e.g. GitHub Copilot, Codex) or a strong, demonstrated willingness to quickly learn and adopt AI tooling to optimize engineering efficiency
+ Requires deep domain fluency with IFP lines of business (On Exchange, Off Exchange, Covered CA Small Business) and standard enrollment and claims data structures
+ Requires high degree of fluency with PEGA, Salesforce and similar enterprise CRM/outreach applications 
+ Requires high degree of proficiency with interpersonal communication, verbal/written presentations, math, analytical problem-solving, and the ability to adapt quickly to shifting or competing priorities 
+  Hybrid
+ This role requires employees to be in-office based on our hybrid workplace model, balancing purposeful in-person collaboration with flexibility. For most teams, this means coming into the office two days each week. Employees living more than 50 miles from an office location will work with their manager to determine in-office time based on business need.
+ About Us
+  About Blue Shield of California
+ As of January 2025, Blue Shield of California became a subsidiary of Ascendiun. Ascendiun is a nonprofit corporate entity that is the parent to a family of organizations including Blue Shield of California and its subsidiary, Blue Shield of California Promise Health Plan; Altais, a clinical services company; and Stellarus, a company designed to scale healthcare solutions. Together, these organizations are referred to as the Ascendiun Family of Companies.
+At Blue Shield of California, our mission is to create a healthcare system worthy of our family and friends and sustainably affordable. We are transforming health care in a way that genuinely serves our nonprofit mission by lowering costs, improving quality, and enhancing the member and physician experience.
+To achieve our mission, we foster an environment where all employees can thrive and contribute fully to address the needs of the various communities we serve. We are committed to creating and maintaining a supportive workplace that upholds our values and advances our goals.
+Blue Shield is a U.S. News Best Company to work for, a Deloitte U.S. Best Managed Company and a Top 100 Inspiring Workplace. We were recognized by Fair360 as a Top Regional Company, and one of the 50 most community-minded companies in the United States by Points of Light. Here at Blue Shield, we strive to make a positive change across our industry and communities – join us!
+ Our Values: 
+   Honest. We hold ourselves to the highest ethical and integrity standards. We build trust by doing what we say we&#x27;re going to do and by acknowledging and correcting where we fall short. 
+ Human. We strive to listen and communicate effectively, showing empathy by understanding others&#x27; perspectives. 
+ Courageous. We stand up for what we believe in and are committed to the hard work necessary to achieve our ambitious goals. 
+  Our Workplace Model
+ We believe in fostering a workplace environment that balances purposeful in-person collaboration with flexibility - providing clear expectations while respecting the diverse needs of our workforce. Our workplace model is designed around intentional in-person interaction, collaboration, connection, creativity and flexibility:
+  For most teams, this means coming into the office two days per week. 
+ Employees living more than 50 miles from an office location, out of state employees, and employees in certain member-facing roles should work with their manager to determine in-office time based on business need. 
+ For employees with medical conditions that may impact their ability to work in-office, we are committed to engaging in an interactive process and providing reasonable accommodations to ensure their work environment is conducive to their success and well-being. 
+ The Company reserves the right to require more presence in the office based on business needs, and requirements are subject to change with periodic reviews.
+ Physical Requirements:
+ Office Environment - roles involving part to full time schedule in Office Environment. Based in our physical offices and work from home office/deskwork - Activity level: Sedentary, frequency most of work day.
+Please click here for further physical requirement detail.
+ Equal Employment Opportunity:
+ External hires must pass a background check/drug screen. Qualified applicants with arrest records and/or conviction records will be considered for employment in a manner consistent with Federal, State and local laws, including but not limited to the San Francisco Fair Chance Ordinance. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, national origin, sexual orientation, gender identity, protected veteran status or disability status and any other classification protected by Federal, State and local laws.
+ JOB INFO 
+ Job Identification : 20261550
+Job Category : Business and Data Analysis
+Posting Date : 2026-08-17T17:57:02+00:00
+Job Schedule : Full time
+Locations :
+Oakland, CA, United States
+Long Beach, CA, United States
+El Dorado Hills, CA, United States
+Lodi, CA, United States
+Redding, CA, United States
+Sacramento, CA, United States
+San Diego, CA, United States
+Woodland Hills, CA, United States
+Pay Range for California : $123090.00 to $184800.00
+Pay Range for Bay Area : $138756.00 to $208320.00
+Note : Please note that this range represents the pay range for this and many other positions at Blue Shield that fall into this pay grade. Blue Shield salaries are based on a variety of factors, including the candidate experience, location (California, Bay Area, or outside California), and current employee salaries for similar roles.
+Role can be filled by a candidate requiring sponsorship : No</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Medical Informatics Analyst, Consultant\nCompany: Blue Shield of California\nLocation: California, United States\nLink: https://www.linkedin.com/jobs/view/4454416771/\n\nJob description:\nJob Description\n  Your Role\n The AI & Analytics (AI&A) team sits within the enterprise Growth organization, specifically aligned to the Risk Adjustment vertical. While situated within Risk Adjustment, this is strictly an advanced Medical Informatics and data architecture role. The Consultant will serve as a critical semantic bridge and analytical lead supporting the Individual & Family Plan (IFP) Line of Business under the Government Markets Organization.\nReporting to the Sr Manager of Medical Informatics, this role is responsible for acting as an AI & Analytics partner to key leaders and cross-functional stakeholders across IFP, Actuarial, HQA, Network Operations, and Finance to achieve their Growth-related business objectives. The successful candidate will act as \"two-in-a-box\" collaborator to share LOB Membership Retention & Growth goals, and Covered CA regulatory reporting, translate complex business problems into structured analytical approaches, design smart analytical tools, and leverage internal data structures to uncover CoHC optimization and member acquisition opportunities.\n Responsibilities\n  Your Work\n In this role, you will:\n   Use deep understanding of underlying business requirements to conceptualize and develop analytical systems that meet important business needs \n  Design and develop these systems so that they can be used by lower-level analysts thereby promoting company-wide efficiencies \n  Lead the architectural transition of legacy, on-premise analytic workflows and data pipelines into modern, cloud-native environments, utilizing Databricks, Snowflake, and other enterprise-governed cloud tools to ensure scalable, automated business logic. \n  Coordinate activities with other internal departments to maximize overall efficiency and resolve conflicts \n  Communicate project status, progress, and outcomes to executive management \n  Fulfill a leadership role in the critical review and ongoing development of data management and analytical systems for strategically important enterprise-wide analysis and reporting \n  Serve as a technical mentor by reviewing SQL, SAS, and Python code of junior staff while working independently to drive complex portfolios forward with limited supervision. Integrate AI-assisted development tools (such as GitHub Copilot) into daily coding workflows to accelerate deployment timelines, enhance code quality, and support automated pre-peer-review safety nets. Be adept at creating new reusable assets \n  Lead complex medical claims analysis to support Cost of Health Care (CoHC) analytics, dissecting trends, cost drivers, and billing methodologies to identify optimization and recover opportunities \n  Design, develop, and optimize Tableau dashboards and self-service reporting tools, including broker-facing performance and membership dashboards, translating business requirements into scalable reporting solutions that improve visibility into sales, enrollment, retention, and operational metrics \n  Support Covered California Transparency in Coverage (TiC) reporting and compliance initiatives by coordinating data collection, validating source-to-target lineage, documenting transformation logic, facilitating stakeholder review and sign-off processes, and producing auditable regulatory submission deliverables \n  Improve member retention & conversion rates by collaborating with business partners to design and report from outreach tracking systems (e.g., PEGA, Salesforce) and conduct plan cost/value studies. \n  Improve Acquisition by leveraging data from Markets, Provider, Geo, and Operations tracking to target and execute strategies that drive multi-product growth as customers transition through different life stages \n  Identify drivers of membership both internally and externally, as well as conversions from one product to another as customers transition through different life stages \n  Qualifications\n  Your Knowledge and Experience\n   Requires a bachelor\u2019s degree or High School Diploma/GED and 4 years of additional relevant experience in lieu of a degree . Master\u2019s degree preferred\n Requires 7 years of relevant experience delivering healthcare analytics(cost, quality, utilization, and/or outcomes)\n Requires 5+ years advanced experience working with complex Medical Claims, Membership and Provider data architectures\n Requires advanced coding proficiency in SQL & Python, with strong applied experience in SAS and a working knowledge of modern cloud-native data stacks (Snowflake, Databricks, RDBMS etc.) for pipeline automation\n Requires familiarity with AI coding assistants (e.g. GitHub Copilot, Codex) or a strong, demonstrated willingness to quickly learn and adopt AI tooling to optimize engineering efficiency\n Requires deep domain fluency with IFP lines of business (On Exchange, Off Exchange, Covered CA Small Business) and standard enrollment and claims data structures\n Requires high degree of fluency with PEGA, Salesforce and similar enterprise CRM/outreach applications \n Requires high degree of proficiency with interpersonal communication, verbal/written presentations, math, analytical problem-solving, and the ability to adapt quickly to shifting or competing priorities \n  Hybrid\n This role requires employees to be in-office based on our hybrid workplace model, balancing purposeful in-person collaboration with flexibility. For most teams, this means coming into the office two days each week. Employees living more than 50 miles from an office location will work with their manager to determine in-office time based on business need.\n About Us\n  About Blue Shield of California\n As of January 2025, Blue Shield of California became a subsidiary of Ascendiun. Ascendiun is a nonprofit corporate entity that is the parent to a family of organizations including Blue Shield of California and its subsidiary, Blue Shield of California Promise Health Plan; Altais, a clinical services company; and Stellarus, a company designed to scale healthcare solutions. Together, these organizations are referred to as the Ascendiun Family of Companies.\nAt Blue Shield of California, our mission is to create a healthcare system worthy of our family and friends and sustainably affordable. We are transforming health care in a way that genuinely serves our nonprofit mission by lowering costs, improving quality, and enhancing the member and physician experience.\nTo achieve our mission, we foster an environment where all employees can thrive and contribute fully to address the needs of the various communities we serve. We are committed to creating and maintaining a supportive workplace that upholds our values and advances our goals.\nBlue Shield is a U.S. News Best Company to work for, a Deloitte U.S. Best Managed Company and a Top 100 Inspiring Workplace. We were recognized by Fair360 as a Top Regional Company, and one of the 50 most community-minded companies in the United States by Points of Light. Here at Blue Shield, we strive to make a positive change across our industry and communities \u2013 join us!\n Our Values: \n   Honest. We hold ourselves to the highest ethical and integrity standards. We build trust by doing what we say we're going to do and by acknowledging and correcting where we fall short. \n Human. We strive to listen and communicate effectively, showing empathy by understanding others' perspectives. \n Courageous. We stand up for what we believe in and are committed to the hard work necessary to achieve our ambitious goals. \n  Our Workplace Model\n We believe in fostering a workplace environment that balances purposeful in-person collaboration with flexibility - providing clear expectations while respecting the diverse needs of our workforce. Our workplace model is designed around intentional in-person interaction, collaboration, connection, creativity and flexibility:\n  For most teams, this means coming into the office two days per week. \n Employees living more than 50 miles from an office location, out of state employees, and employees in certain member-facing roles should work with their manager to determine in-office time based on business need. \n For employees with medical conditions that may impact their ability to work in-office, we are committed to engaging in an interactive process and providing reasonable accommodations to ensure their work environment is conducive to their success and well-being. \n The Company reserves the right to require more presence in the office based on business needs, and requirements are subject to change with periodic reviews.\n Physical Requirements:\n Office Environment - roles involving part to full time schedule in Office Environment. Based in our physical offices and work from home office/deskwork - Activity level: Sedentary, frequency most of work day.\nPlease click here for further physical requirement detail.\n Equal Employment Opportunity:\n External hires must pass a background check/drug screen. Qualified applicants with arrest records and/or conviction records will be considered for employment in a manner consistent with Federal, State and local laws, including but not limited to the San Francisco Fair Chance Ordinance. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, national origin, sexual orientation, gender identity, protected veteran status or disability status and any other classification protected by Federal, State and local laws.\n JOB INFO \n Job Identification : 20261550\nJob Category : Business and Data Analysis\nPosting Date : 2026-08-17T17:57:02+00:00\nJob Schedule : Full time\nLocations :\nOakland, CA, United States\nLong Beach, CA, United States\nEl Dorado Hills, CA, United States\nLodi, CA, United States\nRedding, CA, United States\nSacramento, CA, United States\nSan Diego, CA, United States\nWoodland Hills, CA, United States\nPay Range for California : $123090.00 to $184800.00\nPay Range for Bay Area : $138756.00 to $208320.00\nNote : Please note that this range represents the pay range for this and many other positions at Blue Shield that fall into this pay grade. Blue Shield salaries are based on a variety of factors, including the candidate experience, location (California, Bay Area, or outside California), and current employee salaries for similar roles.\nRole can be filled by a candidate requiring sponsorship : No", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Medical%20Informatics%20Analyst%2C%20Consultant%0ACompany%3A%20Blue%20Shield%20of%20California%0ALocation%3A%20California%2C%20United%20States%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4454416771/%0A%0AJob%20description%3A%0AJob%20Description%0A%20%20Your%20Role%0A%20The%20AI%20%26%20Analytics%20%28AI%26A%29%20team%20sits%20within%20the%20enterprise%20Growth%20organization%2C%20specifically%20aligned%20to%20the%20Risk%20Adjustment%20vertical.%20While%20situated%20within%20Risk%20Adjustment%2C%20this%20is%20strictly%20an%20advanced%20Medical%20Informatics%20and%20data%20architecture%20role.%20The%20Consultant%20will%20serve%20as%20a%20critical%20semantic%20bridge%20and%20analytical%20lead%20supporting%20the%20Individual%20%26%20Family%20Plan%20%28IFP%29%20Line%20of%20Business%20under%20the%20Government%20Markets%20Organization.%0AReporting%20to%20the%20Sr%20Manager%20of%20Medical%20Informatics%2C%20this%20role%20is%20responsible%20for%20acting%20as%20an%20AI%20%26%20Analytics%20partner%20to%20key%20leaders%20and%20cross-functional%20stakeholders%20across%20IFP%2C%20Actuarial%2C%20HQA%2C%20Network%20Operations%2C%20and%20Finance%20to%20achieve%20their%20Growth-related%20business%20objectives.%20The%20successful%20candidate%20will%20act%20as%20%22two-in-a-box%22%20collaborator%20to%20share%20LOB%20Membership%20Retention%20%26%20Growth%20goals%2C%20and%20Covered%20CA%20regulatory%20reporting%2C%20translate%20complex%20business%20problems%20into%20structured%20analytical%20approaches%2C%20design%20smart%20analytical%20tools%2C%20and%20leverage%20internal%20data%20structures%20to%20uncover%20CoHC%20optimization%20and%20member%20acquisition%20opportunities.%0A%20Responsibilities%0A%20%20Your%20Work%0A%20In%20this%20role%2C%20you%20will%3A%0A%20%20%20Use%20deep%20understanding%20of%20underlying%20business%20requirements%20to%20conceptualize%20and%20develop%20analytical%20systems%20that%20meet%20important%20business%20needs%20%0A%20%20Design%20and%20develop%20these%20systems%20so%20that%20they%20can%20be%20used%20by%20lower-level%20analysts%20thereby%20promoting%20company-wide%20efficiencies%20%0A%20%20Lead%20the%20architectural%20transition%20of%20legacy%2C%20on-premise%20analytic%20workflows%20and%20data%20pipelines%20into%20modern%2C%20cloud-native%20environments%2C%20utilizing%20Databricks%2C%20Snowflake%2C%20and%20other%20enterprise-governed%20cloud%20tools%20to%20ensure%20scalable%2C%20automated%20business%20logic.%20%0A%20%20Coordinate%20activities%20with%20other%20internal%20departments%20to%20maximize%20overall%20efficiency%20and%20resolve%20conflicts%20%0A%20%20Communicate%20project%20status%2C%20progress%2C%20and%20outcomes%20to%20executive%20management%20%0A%20%20Fulfill%20a%20leadership%20role%20in%20the%20critical%20review%20and%20ongoing%20development%20of%20data%20management%20and%20analytical%20systems%20for%20strategically%20important%20enterprise-wide%20analysis%20and%20reporting%20%0A%20%20Serve%20as%20a%20technical%20mentor%20by%20reviewing%20SQL%2C%20SAS%2C%20and%20Python%20code%20of%20junior%20staff%20while%20working%20independently%20to%20drive%20complex%20portfolios%20forward%20with%20limited%20supervision.%20Integrate%20AI-assisted%20development%20tools%20%28such%20as%20GitHub%20Copilot%29%20into%20daily%20coding%20workflows%20to%20accelerate%20deployment%20timelines%2C%20enhance%20code%20quality%2C%20and%20support%20automated%20pre-peer-review%20safety%20nets.%20Be%20adept%20at%20creating%20new%20reusable%20assets%20%0A%20%20Lead%20complex%20medical%20claims%20analysis%20to%20support%20Cost%20of%20Health%20Care%20%28CoHC%29%20analytics%2C%20dissecting%20trends%2C%20cost%20drivers%2C%20and%20billing%20methodologies%20to%20identify%20optimization%20and%20recover%20opportunities%20%0A%20%20Design%2C%20develop%2C%20and%20optimize%20Tableau%20dashboards%20and%20self-service%20reporting%20tools%2C%20including%20broker-facing%20performance%20and%20membership%20dashboards%2C%20translating%20business%20requirements%20into%20scalable%20reporting%20solutions%20that%20improve%20visibility%20into%20sales%2C%20enrollment%2C%20retention%2C%20and%20operational%20metrics%20%0A%20%20Support%20Covered%20California%20Transparency%20in%20Coverage%20%28TiC%29%20reporting%20and%20compliance%20initiatives%20by%20coordinating%20data%20collection%2C%20validating%20source-to-target%20lineage%2C%20documenting%20transformation%20logic%2C%20facilitating%20stakeholder%20review%20and%20sign-off%20processes%2C%20and%20producing%20auditable%20regulatory%20submission%20deliverables%20%0A%20%20Improve%20member%20retention%20%26%20conversion%20rates%20by%20collaborating%20with%20business%20partners%20to%20design%20and%20report%20from%20outreach%20tracking%20systems%20%28e.g.%2C%20PEGA%2C%20Salesforce%29%20and%20conduct%20plan%20cost/value%20studies.%20%0A%20%20Improve%20Acquisition%20by%20leveraging%20data%20from%20Markets%2C%20Provider%2C%20Geo%2C%20and%20Operations%20tracking%20to%20target%20and%20execute%20strategies%20that%20drive%20multi-product%20growth%20as%20customers%20transition%20through%20different%20life%20stages%20%0A%20%20Identify%20drivers%20of%20membership%20both%20internally%20and%20externally%2C%20as%20well%20as%20conversions%20from%20one%20product%20to%20another%20as%20customers%20transition%20through%20different%20life%20stages%20%0A%20%20Qualifications%0A%20%20Your%20Knowledge%20and%20Experience%0A%20%20%20Requires%20a%20bachelor%E2%80%99s%20degree%20or%20High%20School%20Diploma/GED%20and%204%20years%20of%20additional%20relevant%20experience%20in%20lieu%20of%20a%20degree%20.%20Master%E2%80%99s%20degree%20preferred%0A%20Requires%207%20years%20of%20relevant%20experience%20delivering%20healthcare%20analytics%28cost%2C%20quality%2C%20utilization%2C%20and/or%20outcomes%29%0A%20Requires%205%2B%20years%20advanced%20experience%20working%20with%20complex%20Medical%20Claims%2C%20Membership%20and%20Provider%20data%20architectures%0A%20Requires%20advanced%20coding%20proficiency%20in%20SQL%20%26%20Python%2C%20with%20strong%20applied%20experience%20in%20SAS%20and%20a%20working%20knowledge%20of%20modern%20cloud-native%20data%20stacks%20%28Snowflake%2C%20Databricks%2C%20RDBMS%20etc.%29%20for%20pipeline%20automation%0A%20Requires%20familiarity%20with%20AI%20coding%20assistants%20%28e.g.%20GitHub%20Copilot%2C%20Codex%29%20or%20a%20strong%2C%20demonstrated%20willingness%20to%20quickly%20learn%20and%20adopt%20AI%20tooling%20to%20optimize%20engineering%20efficiency%0A%20Requires%20deep%20domain%20fluency%20with%20IFP%20lines%20of%20business%20%28On%20Exchange%2C%20Off%20Exchange%2C%20Covered%20CA%20Small%20Business%29%20and%20standard%20enrollment%20and%20claims%20data%20structures%0A%20Requires%20high%20degree%20of%20fluency%20with%20PEGA%2C%20Salesforce%20and%20similar%20enterprise%20CRM/outreach%20applications%20%0A%20Requires%20high%20degree%20of%20proficiency%20with%20interpersonal%20communication%2C%20verbal/written%20presentations%2C%20math%2C%20analytical%20problem-solving%2C%20and%20the%20ability%20to%20adapt%20quickly%20to%20shifting%20or%20competing%20priorities%20%0A%20%20Hybrid%0A%20This%20role%20requires%20employees%20to%20be%20in-office%20based%20on%20our%20hybrid%20workplace%20model%2C%20balancing%20purposeful%20in-person%20collaboration%20with%20flexibility.%20For%20most%20teams%2C%20this%20means%20coming%20into%20the%20office%20two%20days%20each%20week.%20Employees%20living%20more%20than%2050%20miles%20from%20an%20office%20location%20will%20work%20with%20their%20manager%20to%20determine%20in-office%20time%20based%20on%20business%20need.%0A%20About%20Us%0A%20%20About%20Blue%20Shield%20of%20California%0A%20As%20of%20January%202025%2C%20Blue%20Shield%20of%20California%20became%20a%20subsidiary%20of%20Ascendiun.%20Ascendiun%20is%20a%20nonprofit%20corporate%20entity%20that%20is%20the%20parent%20to%20a%20family%20of%20organizations%20including%20Blue%20Shield%20of%20California%20and%20its%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "34e4b47afd10";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
