@@ -1,5 +1,21 @@
 [
 {
+"pid": "a20e3b2369f1",
+"title": "Associate Data Scientist (Population Health)",
+"company": "University Hospitals",
+"location": "Shaker Heights, OH",
+"intern": false,
+"alerted_at": 1798570759.1466737
+},
+{
+"pid": "984abf91e26f",
+"title": "Nursing Informatics Specialist and Trainer",
+"company": "Lake Health District Hospital",
+"location": "Lakeview, OR",
+"intern": false,
+"alerted_at": 1798570759.1466737
+},
+{
 "pid": "f0986681c455",
 "title": "Clinical Data Quality Associate",
 "company": "ICON plc",

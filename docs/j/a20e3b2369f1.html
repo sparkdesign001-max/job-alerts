@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Associate Data Scientist (Population Health) at University Hospitals</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Associate Data Scientist (Population Health)</h1>
+<p class="meta">University Hospitals &middot; Shaker Heights, OH &middot; via LinkedIn &middot; alerted Dec 29, 2026, 1:59 PM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4507085617/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">A Brief Overview
+ Responsible for receiving, informing, and executing projects that entail the entire scope of the data science pipeline which include, but are not limited to: integrating disparate and centralized data into data marts, developing statistical models, designing and automating report distribution while continuously presenting and re-assessing results in support of department initiatives. This position will both lead and support interdisciplinary collaboration to identify opportunities and deploy adaptive analytic strategies to provide measurable improvements in the value of care delivered by University Hospitals to current and future patient populations.
+ What You Will Do
+   Lead the discovery and requirements gathering process with key clinical and business stakeholders to inform analytic plans
+ Collaboratively co-create the discovery, design, development, deployment, optimization, and maintenance of advanced analytics and data science techniques to enrich disparate datasets to craft data-driven interventions aimed at achieving the Quadruple Aim.
+ Research, design, develop and implement statistical models, and advanced analytics to support key strategic initiatives.
+ Develop and deploy innovative analytic solutions for simplistic Analytics-As-A-Service Business Intelligence dashboards, rapid-fire flash reports directly to clinical and operational colleagues and/or other customized reporting distribution solutions.
+ Visualize data in creative ways that brings data and insights to life and is consumable in the business and operational workflow of end-users
+ Creatively utilize diverse data sources, such as electronic health record data, insurance claims data, scheduling and financial data, social determinants of health data and any other relevant sources that help support UH Clinical Transformation and System Operations Strategy.
+ Develop purpose-driven data marts in Alteryx and SQL environments (on premise and Microsoft Azure).
+ Assess the effectiveness and accuracy of new data sources and data gathering techniques
+ Collaborate with IT to support data architecture of diverse datasets that support clinical integration by converging these disparate data systems into repositories fit for algorithmic development and model training.
+ Evaluate business performance and dynamically monitor critical operational measures related to shared savings arrangements and other value-based programs with governmental and commercial payors.
+ Propose and develop novel solutions to UH data science problems, demonstrate and evaluate the feasibility of these solutions and continuously adapt these solutions to integrate into the context of real-world clinical care.
+ Support the creation of analytics and scientific exploration related to risk modeling, financial performance and quality of care for managed populations.
+ Create technical interfacing to deploy simplified analytics directly to provider portal(s), / websites, or mobile applications to enhance the UH Clinical Transformation and System Operations Strategy.
+ Develop documentation, software, support tools, and technology infrastructure to enhance the ability of analysts and operational leaders across the clinical enterprise to effectively and rapidly extract meaning from health care data.
+ Develop processes and tools to monitor and analyze analytical model performance and data accuracy; provide ad-hoc analysis and visualizations.
+ Engage, mentor, co-create, cross-train, and learn from data science and analytical colleagues to promote a collaborative environment with applied process learning.
+  Additional Responsibilities
+   Performs other duties as assigned.
+ Complies with all policies and standards.
+ For specific duties and responsibilities, refer to documentation provided by the department during orientation.
+ Must abide by all requirements to safely and securely maintain Protected Health Information (PHI) for our patients. Annual training, the UH Code of Conduct and UH policies and procedures are in place to address appropriate use of PHI in the workplace.
+  Primary Location
+ United States-Ohio-Shaker_Heights
+ Work Locations
+ 3605 Warrensville Center Road
+ Job
+ Administrative Support
+ Organization
+ UHHS_Sys_Operations
+ Schedule
+ Full-time
+ Employee Status
+ Regular
+ Job Type
+ Standard
+ Job Level
+ Professional
+ Travel
+ Yes, 10 % of the Time
+ Remote Work
+ Hybrid
+ Job Posting
+ Dec 29, 2026, 10:49:45 AM
+ Education
+   Bachelor&#x27;s Degree in Math, Statistics, Computer Science, Economics, Sociology, Public Health, or related Quantitative of Social Science discipline (Required)
+ Master&#x27;s Degree in related field (Preferred)
+  Work Experience
+   less than 1 year working with complex analytic situations or big data environments (Required)
+ Healthcare (Hospital/Health System, Payor, or Life Sciences) experience (Preferred)
+   Population Health Experience (Strongly Preferred) 
+   Knowledge, Skills, &amp; Abilities
+   Experience with statistics, geospatial analytics or business intelligence development, report automation, and applied ETL development (Required proficiency)
+ Experience with at least 1 advanced programming method (e.g. Python, R, etc.) (Required proficiency)
+ Experience with relational databases and SQL queries (Required proficiency)
+ Experience in data visualization and ability to communicate results to a non-technical audience (Required proficiency)
+ Experience being part of strategic projects with high visibility and impact with many internal and external teams involved. (Required proficiency)
+ Experience providing insights to executive stakeholders (Required proficiency)
+ Experience managing collaborative data science projects (Required proficiency)
+ Experience providing analytics that have a major impact on company’s strategic imperatives and business results. (Required proficiency)
+ At least one scientific computing language such as Python (e.g. pandas, scikit-learn, genism, seaborn, tensorflow) or R (e.g. caret, dplyr, ggplot2) (Required proficiency)
+ SQL/complex SQL queries (Required proficiency)
+ Knowledge of Microsoft Azure (Required proficiency)
+ Ability to work independently and use creative approaches to problem-solving but know when to seek help from other team members (Required proficiency)
+ Optimistic, self-directed performer capable of complex decision making and communication (Required proficiency)
+ Capable of turning questions into testable hypotheses, extracting data from complex databases, creating and evaluating statistical models (Required proficiency)
+ Capable of gathering and validating requirements, articulating the pros and cons of different analytic approaches, estimating timelines for completion of work, and predicting potential challenges to producing accurate time estimates and analytic plans. (Required proficiency)
+ Working knowledge of emerging technology platforms (Required proficiency)
+ Experience and working knowledge of Electronic Health Records (Epic and Allscripts), claims-based reporting, and fluency with healthcare coding. (Preferred proficiency)
+  Physical Demands
+   Standing Occasionally
+ Walking Occasionally
+ Sitting Constantly
+ Lifting Rarely up to 20 lbs
+ Carrying Rarely up to 20 lbs
+ Pushing Rarely up to 20 lbs
+ Pulling Rarely up to 20 lbs
+ Climbing Rarely up to 20 lbs
+ Balancing Rarely
+ Stooping Rarely
+ Kneeling Rarely
+ Crouching Rarely
+ Crawling Rarely
+ Reaching Rarely
+ Handling Occasionally
+ Grasping Occasionally
+ Feeling Rarely
+ Talking Constantly
+ Hearing Constantly
+ Repetitive Motions Frequently
+ Eye/Hand/Foot Coordination Frequently
+  Travel Requirements
+   10%</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Associate Data Scientist (Population Health)\nCompany: University Hospitals\nLocation: Shaker Heights, OH\nLink: https://www.linkedin.com/jobs/view/4507085617/\n\nJob description:\nA Brief Overview\n Responsible for receiving, informing, and executing projects that entail the entire scope of the data science pipeline which include, but are not limited to: integrating disparate and centralized data into data marts, developing statistical models, designing and automating report distribution while continuously presenting and re-assessing results in support of department initiatives. This position will both lead and support interdisciplinary collaboration to identify opportunities and deploy adaptive analytic strategies to provide measurable improvements in the value of care delivered by University Hospitals to current and future patient populations.\n What You Will Do\n   Lead the discovery and requirements gathering process with key clinical and business stakeholders to inform analytic plans\n Collaboratively co-create the discovery, design, development, deployment, optimization, and maintenance of advanced analytics and data science techniques to enrich disparate datasets to craft data-driven interventions aimed at achieving the Quadruple Aim.\n Research, design, develop and implement statistical models, and advanced analytics to support key strategic initiatives.\n Develop and deploy innovative analytic solutions for simplistic Analytics-As-A-Service Business Intelligence dashboards, rapid-fire flash reports directly to clinical and operational colleagues and/or other customized reporting distribution solutions.\n Visualize data in creative ways that brings data and insights to life and is consumable in the business and operational workflow of end-users\n Creatively utilize diverse data sources, such as electronic health record data, insurance claims data, scheduling and financial data, social determinants of health data and any other relevant sources that help support UH Clinical Transformation and System Operations Strategy.\n Develop purpose-driven data marts in Alteryx and SQL environments (on premise and Microsoft Azure).\n Assess the effectiveness and accuracy of new data sources and data gathering techniques\n Collaborate with IT to support data architecture of diverse datasets that support clinical integration by converging these disparate data systems into repositories fit for algorithmic development and model training.\n Evaluate business performance and dynamically monitor critical operational measures related to shared savings arrangements and other value-based programs with governmental and commercial payors.\n Propose and develop novel solutions to UH data science problems, demonstrate and evaluate the feasibility of these solutions and continuously adapt these solutions to integrate into the context of real-world clinical care.\n Support the creation of analytics and scientific exploration related to risk modeling, financial performance and quality of care for managed populations.\n Create technical interfacing to deploy simplified analytics directly to provider portal(s), / websites, or mobile applications to enhance the UH Clinical Transformation and System Operations Strategy.\n Develop documentation, software, support tools, and technology infrastructure to enhance the ability of analysts and operational leaders across the clinical enterprise to effectively and rapidly extract meaning from health care data.\n Develop processes and tools to monitor and analyze analytical model performance and data accuracy; provide ad-hoc analysis and visualizations.\n Engage, mentor, co-create, cross-train, and learn from data science and analytical colleagues to promote a collaborative environment with applied process learning.\n  Additional Responsibilities\n   Performs other duties as assigned.\n Complies with all policies and standards.\n For specific duties and responsibilities, refer to documentation provided by the department during orientation.\n Must abide by all requirements to safely and securely maintain Protected Health Information (PHI) for our patients. Annual training, the UH Code of Conduct and UH policies and procedures are in place to address appropriate use of PHI in the workplace.\n  Primary Location\n United States-Ohio-Shaker_Heights\n Work Locations\n 3605 Warrensville Center Road\n Job\n Administrative Support\n Organization\n UHHS_Sys_Operations\n Schedule\n Full-time\n Employee Status\n Regular\n Job Type\n Standard\n Job Level\n Professional\n Travel\n Yes, 10 % of the Time\n Remote Work\n Hybrid\n Job Posting\n Dec 29, 2026, 10:49:45 AM\n Education\n   Bachelor's Degree in Math, Statistics, Computer Science, Economics, Sociology, Public Health, or related Quantitative of Social Science discipline (Required)\n Master's Degree in related field (Preferred)\n  Work Experience\n   less than 1 year working with complex analytic situations or big data environments (Required)\n Healthcare (Hospital/Health System, Payor, or Life Sciences) experience (Preferred)\n   Population Health Experience (Strongly Preferred) \n   Knowledge, Skills, & Abilities\n   Experience with statistics, geospatial analytics or business intelligence development, report automation, and applied ETL development (Required proficiency)\n Experience with at least 1 advanced programming method (e.g. Python, R, etc.) (Required proficiency)\n Experience with relational databases and SQL queries (Required proficiency)\n Experience in data visualization and ability to communicate results to a non-technical audience (Required proficiency)\n Experience being part of strategic projects with high visibility and impact with many internal and external teams involved. (Required proficiency)\n Experience providing insights to executive stakeholders (Required proficiency)\n Experience managing collaborative data science projects (Required proficiency)\n Experience providing analytics that have a major impact on company\u2019s strategic imperatives and business results. (Required proficiency)\n At least one scientific computing language such as Python (e.g. pandas, scikit-learn, genism, seaborn, tensorflow) or R (e.g. caret, dplyr, ggplot2) (Required proficiency)\n SQL/complex SQL queries (Required proficiency)\n Knowledge of Microsoft Azure (Required proficiency)\n Ability to work independently and use creative approaches to problem-solving but know when to seek help from other team members (Required proficiency)\n Optimistic, self-directed performer capable of complex decision making and communication (Required proficiency)\n Capable of turning questions into testable hypotheses, extracting data from complex databases, creating and evaluating statistical models (Required proficiency)\n Capable of gathering and validating requirements, articulating the pros and cons of different analytic approaches, estimating timelines for completion of work, and predicting potential challenges to producing accurate time estimates and analytic plans. (Required proficiency)\n Working knowledge of emerging technology platforms (Required proficiency)\n Experience and working knowledge of Electronic Health Records (Epic and Allscripts), claims-based reporting, and fluency with healthcare coding. (Preferred proficiency)\n  Physical Demands\n   Standing Occasionally\n Walking Occasionally\n Sitting Constantly\n Lifting Rarely up to 20 lbs\n Carrying Rarely up to 20 lbs\n Pushing Rarely up to 20 lbs\n Pulling Rarely up to 20 lbs\n Climbing Rarely up to 20 lbs\n Balancing Rarely\n Stooping Rarely\n Kneeling Rarely\n Crouching Rarely\n Crawling Rarely\n Reaching Rarely\n Handling Occasionally\n Grasping Occasionally\n Feeling Rarely\n Talking Constantly\n Hearing Constantly\n Repetitive Motions Frequently\n Eye/Hand/Foot Coordination Frequently\n  Travel Requirements\n   10%", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Associate%20Data%20Scientist%20%28Population%20Health%29%0ACompany%3A%20University%20Hospitals%0ALocation%3A%20Shaker%20Heights%2C%20OH%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4507085617/%0A%0AJob%20description%3A%0AA%20Brief%20Overview%0A%20Responsible%20for%20receiving%2C%20informing%2C%20and%20executing%20projects%20that%20entail%20the%20entire%20scope%20of%20the%20data%20science%20pipeline%20which%20include%2C%20but%20are%20not%20limited%20to%3A%20integrating%20disparate%20and%20centralized%20data%20into%20data%20marts%2C%20developing%20statistical%20models%2C%20designing%20and%20automating%20report%20distribution%20while%20continuously%20presenting%20and%20re-assessing%20results%20in%20support%20of%20department%20initiatives.%20This%20position%20will%20both%20lead%20and%20support%20interdisciplinary%20collaboration%20to%20identify%20opportunities%20and%20deploy%20adaptive%20analytic%20strategies%20to%20provide%20measurable%20improvements%20in%20the%20value%20of%20care%20delivered%20by%20University%20Hospitals%20to%20current%20and%20future%20patient%20populations.%0A%20What%20You%20Will%20Do%0A%20%20%20Lead%20the%20discovery%20and%20requirements%20gathering%20process%20with%20key%20clinical%20and%20business%20stakeholders%20to%20inform%20analytic%20plans%0A%20Collaboratively%20co-create%20the%20discovery%2C%20design%2C%20development%2C%20deployment%2C%20optimization%2C%20and%20maintenance%20of%20advanced%20analytics%20and%20data%20science%20techniques%20to%20enrich%20disparate%20datasets%20to%20craft%20data-driven%20interventions%20aimed%20at%20achieving%20the%20Quadruple%20Aim.%0A%20Research%2C%20design%2C%20develop%20and%20implement%20statistical%20models%2C%20and%20advanced%20analytics%20to%20support%20key%20strategic%20initiatives.%0A%20Develop%20and%20deploy%20innovative%20analytic%20solutions%20for%20simplistic%20Analytics-As-A-Service%20Business%20Intelligence%20dashboards%2C%20rapid-fire%20flash%20reports%20directly%20to%20clinical%20and%20operational%20colleagues%20and/or%20other%20customized%20reporting%20distribution%20solutions.%0A%20Visualize%20data%20in%20creative%20ways%20that%20brings%20data%20and%20insights%20to%20life%20and%20is%20consumable%20in%20the%20business%20and%20operational%20workflow%20of%20end-users%0A%20Creatively%20utilize%20diverse%20data%20sources%2C%20such%20as%20electronic%20health%20record%20data%2C%20insurance%20claims%20data%2C%20scheduling%20and%20financial%20data%2C%20social%20determinants%20of%20health%20data%20and%20any%20other%20relevant%20sources%20that%20help%20support%20UH%20Clinical%20Transformation%20and%20System%20Operations%20Strategy.%0A%20Develop%20purpose-driven%20data%20marts%20in%20Alteryx%20and%20SQL%20environments%20%28on%20premise%20and%20Microsoft%20Azure%29.%0A%20Assess%20the%20effectiveness%20and%20accuracy%20of%20new%20data%20sources%20and%20data%20gathering%20techniques%0A%20Collaborate%20with%20IT%20to%20support%20data%20architecture%20of%20diverse%20datasets%20that%20support%20clinical%20integration%20by%20converging%20these%20disparate%20data%20systems%20into%20repositories%20fit%20for%20algorithmic%20development%20and%20model%20training.%0A%20Evaluate%20business%20performance%20and%20dynamically%20monitor%20critical%20operational%20measures%20related%20to%20shared%20savings%20arrangements%20and%20other%20value-based%20programs%20with%20governmental%20and%20commercial%20payors.%0A%20Propose%20and%20develop%20novel%20solutions%20to%20UH%20data%20science%20problems%2C%20demonstrate%20and%20evaluate%20the%20feasibility%20of%20these%20solutions%20and%20continuously%20adapt%20these%20solutions%20to%20integrate%20into%20the%20context%20of%20real-world%20clinical%20care.%0A%20Support%20the%20creation%20of%20analytics%20and%20scientific%20exploration%20related%20to%20risk%20modeling%2C%20financial%20performance%20and%20quality%20of%20care%20for%20managed%20populations.%0A%20Create%20technical%20interfacing%20to%20deploy%20simplified%20analytics%20directly%20to%20provider%20portal%28s%29%2C%20/%20websites%2C%20or%20mobile%20applications%20to%20enhance%20the%20UH%20Clinical%20Transformation%20and%20System%20Operations%20Strategy.%0A%20Develop%20documentation%2C%20software%2C%20support%20tools%2C%20and%20technology%20infrastructure%20to%20enhance%20the%20ability%20of%20analysts%20and%20operational%20leaders%20across%20the%20clinical%20enterprise%20to%20effectively%20and%20rapidly%20extract%20meaning%20from%20health%20care%20data.%0A%20Develop%20processes%20and%20tools%20to%20monitor%20and%20analyze%20analytical%20model%20performance%20and%20data%20accuracy%3B%20provide%20ad-hoc%20analysis%20and%20visualizations.%0A%20Engage%2C%20mentor%2C%20co-create%2C%20cross-train%2C%20and%20learn%20from%20data%20science%20and%20analytical%20colleagues%20to%20promote%20a%20collaborative%20environment%20with%20applied%20process%20learning.%0A%20%20Additional%20Responsibilities%0A%20%20%20Performs%20other%20duties%20as%20assigned.%0A%20Complies%20with%20all%20policies%20and%20standards.%0A%20For%20specific%20duties%20and%20responsibilities%2C%20refer%20to%20documentation%20provided%20by%20the%20department%20during%20orientation.%0A%20Must%20abide%20by%20all%20requirements%20to%20safely%20and%20securely%20maintain%20Protected%20Health%20Information%20%28PHI%29%20for%20our%20patients.%20Annual%20training%2C%20the%20UH%20Code%20of%20Conduct%20and%20UH%20policies%20and%20procedures%20are%20in%20place%20to%20address%20appropriate%20use%20of%20PHI%20in%20the%20workplace.%0A%20%20Primary%20Location%0A%20United%20States-Ohio-Shaker_Heights%0A%20Work%20Locations%0A%203605%20Warrensville%20Center%20Road%0A%20Job%0A%20Administrative%20Support%0A%20Organization%0A%20UHHS_Sys_Operations%0A%20Schedule%0A%20Full-time%0A%20Employee%20Status%0A%20Regular%0A%20Job%20Type%0A%20Standard%0A%20Job%20Level%0A%20Professional%0A%20Travel%0A%20Yes%2C%2010%20%25%20of%20the%20Time%0A%20Remote%20Work%0A%20Hybrid%0A%20Job%20Posting%0A%20Dec%2029%2C%202026%2C%2010%3A49%3A45%20AM%0A%20Education%0A%20%20%20Bachelor%27s%20Degree%20in%20Math%2C%20Statistics%2C%20Computer%20Science%2C%20Economics%2C%20Sociology%2C%20Public%20Health%2C%20or%20related%20Quantitative%20of%20Social%20Science%20discipline%20%28Required%29%0A%20Master%27s%20Degree%20in%20related%20field%20%28Preferred%29%0A%20%20Work%20Experience%0A%20%20%20less%20than%201%20year%20working%20with%20complex%20analytic%20situations%20or%20big%20data%20environments%20%28Required%29%0A%20Healthcare%20%28Hospital/Health%20System%2C%20Payor%2C%20or%20Life%20Sciences%29%20experience%20%28Preferred%29%0A%20%20%20Population%20Health%20Experience%20%28Strongly%20Preferred%29%20%0A%20%20%20Knowledge%2C%20Skills%2C%20%26%20Abilities%0A%20%20%20Experience%20with%20statistics%2C%20geospatial%20analytics%20or%20business%20intelligence%20development%2C%20report%20automation%2C%20and%20applied%20ETL%20development%20%28Required%20proficiency%29%0A%20Experience%20with%20at%20least%201%20advanced%20programming%20method%20%28e.g.%20Python%2C%20R%2C%20etc.%29%20%28Required%20proficiency%29%0A%20Experience%20with%20relational%20databases%20and%20SQL%20queries%20%28Required%20proficiency%29%0A%20Experience%20in%20data%20visualization%20and%20ability%20to%20communicate%20results%20to%20a%20non-technical%20audience%20%28Required%20proficiency%29%0A%20Experience%20being%20part%20of%20strategic%20projects%20with%20high%20visibility%20and%20impact%20with%20many%20internal%20and%20external%20teams%20involved.%20%28Required%20proficiency%29%0A%20Experience%20providing%20insights%20to%20executive%20stakeholders%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "a20e3b2369f1";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
