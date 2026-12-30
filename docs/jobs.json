@@ -1,5 +1,29 @@
 [
 {
+"pid": "6b379543808c",
+"title": "Senior Data Analyst \u2013 Infrastructure, Reporting, Strategic Sourcing",
+"company": "Heartland Dental",
+"location": "Creve Coeur, MO",
+"intern": false,
+"alerted_at": 1798638717.5082355
+},
+{
+"pid": "b785bafc2b77",
+"title": "Senior Statistical Programmer (Remote)",
+"company": "Everest Clinical Research",
+"location": "Bridgewater, NJ",
+"intern": false,
+"alerted_at": 1798638717.5082355
+},
+{
+"pid": "f1af2fd8ce52",
+"title": "Clinical Data Scientist (Remote | $50\u2013$80/hr)",
+"company": "Synthires",
+"location": "United States",
+"intern": false,
+"alerted_at": 1798638717.5082355
+},
+{
 "pid": "dafb33b08372",
 "title": "Senior Business Intelligence Analyst",
 "company": "Luminis Health",

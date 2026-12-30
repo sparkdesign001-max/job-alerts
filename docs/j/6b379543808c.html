@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Senior Data Analyst – Infrastructure, Reporting, Strategic Sourcing at Heartland Dental</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Senior Data Analyst – Infrastructure, Reporting, Strategic Sourcing</h1>
+<p class="meta">Heartland Dental &middot; Creve Coeur, MO &middot; via LinkedIn &middot; alerted Dec 30, 2026, 8:51 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4491762638/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Senior Data Analyst – Data Infrastructure &amp; Analytics - Strategic Sourcing
+ Heartland Dental is the nation&#x27;s largest dental support organization, providing non-clinical administrative support services to more than 3,200 supported doctors in over 2,000 dental offices across 38 states and the District of Columbia. Each Heartland Dental supported office is unique to the community and the patients they serve. Supported doctors are the leaders of their practice and retain clinical autonomy. All Heartland Dental supported Doctors are united by a common goal: delivering the highest quality dental care and experiences to the communities they serve.
+The Senior Data Analyst leads data, analytics and business intelligence for Strategic Sourcing and owns our migration to Google Cloud Platform (GCP). The role turns purchasing data from over 2,000 supported offices into insights that sharpen sourcing strategy, strengthen supplier relationships and negotiations, and help leadership make data-driven decisions that enhance business and financial KPIs.
+At the center of Strategic Sourcing&#x27;s work with Category Managers, the Strategic Sourcing Program Manager, Finance, Accounts Payable, IT and Operations, this position provides the dashboards, analytics, models and reporting behind every sourcing decision, from spend baselines to savings tracking.
+Serving as the technical liaison between Strategic Sourcing, IT, and our external technology and supply partners, from our purchasing platform to distributors, manufacturers and labs, the role defines data requirements and leads the technical conversations. This position also owns the team&#x27;s data and analytics roadmap and keeps improving it with cloud data, automation and AI.
+ We prefer this role be based in St. Louis, Indianapolis or Effingham, IL, or within reasonable commuting distance to one of those offices.
+ Duties and responsibilities
+Sourcing Strategy &amp; Analytics
+  Own analysis of supplies, labs and equipment spend across 2,000+ offices, from pricing and supplier performance to formulary compliance, to find savings and sourcing opportunities. 
+ Uncover root causes, spotting outliers and explaining what drives the numbers, to give Category Managers recommendations they can use in negotiations and meeting their KPIs. 
+ Build the fact base for category strategies, sourcing events, supplier reviews and negotiations, from baseline spend to benchmarks and side-by-side scenarios. 
+ Lead and own meetings with technical and non-technical audiences, and deliver decision-ready work the first time, with the key finding, impact, risk and data limits up front. 
+ Quantify, validate and report realized savings, cost avoidance, working capital gains and value creation through standard reporting and executive dashboards. 
+ Deliver recurring KPI reporting and dashboards for Strategic Sourcing, Operations and the partner organizations we support, accurately and on time. 
+ Develop financial models and business cases for major decisions, such as total cost of ownership for new equipment and technology and sourcing event scenarios. 
+ Drive strategic initiatives and special projects as assigned. 
+ Business Intelligence &amp; Digital Transformation
+  Own Strategic Sourcing&#x27;s migration to Google Cloud Platform (GCP) end to end, from data inventory and mapping through testing and sign-off with IT and senior leadership. 
+ Migrate and integrate data from multiple sources, including SAP, our purchasing platform, supplier and distributor feeds and file-based reports, into one trusted cloud foundation. 
+ Design the Google Cloud data architecture, data model and pipelines that connect our sourcing systems, and fix data issues at the source. 
+ Define the technical requirements and test plans for new data and reporting work, and lead user acceptance testing with IT and partners through delivery. 
+ Transform manual reporting into self-service Power BI dashboards, and apply automation and AI tools, such as Microsoft Copilot, to speed up analysis. 
+ Manage reporting standards and data governance practices to ensure consistent and trusted business intelligence. 
+ Lead technical engagement with our purchasing platform, distributors, manufacturers and labs, setting data requirements and holding partners to delivery. 
+ Process Improvement &amp; Procurement Systems
+  Establish data governance for sourcing data, including definitions, data owners, access rights and quality rules, so every team works from the same numbers. 
+ Champion Strategic Sourcing&#x27;s needs in changes to SAP, our purchasing platform and other systems, so our data requirements are built in from the start. 
+ Streamline recurring work by eliminating manual steps, and resolve data problems at their source with IT, Accounts Payable and Operations. 
+ Accelerate adoption of new dashboards and tools by documenting data flows, definitions and reports, and training colleagues. 
+ Own the team&#x27;s data and reporting roadmap and manage data projects end to end. 
+ Keys to success
+  Proven hands-on experience owning a cloud data migration end to end, ideally on Google Cloud Platform, bringing data from ERP and purchasing platforms, supplier feeds, flat files and SharePoint into one cloud platform. 
+ Excellent communication skills, with the confidence to lead and own meetings with both technical and non-technical stakeholders and to present clearly to senior leaders. 
+ Deep understanding of how data platforms connect, with the ability to design data models, pipelines and governance that make data trusted and easy to reuse. 
+ Sharp analytical judgment and the persistence to keep asking why until reaching the root cause, spotting outliers and challenging assumptions when the data points elsewhere. 
+ Demonstrated ability to influence leaders and external partners with data, and to build trusted relationships across Strategic Sourcing, Finance, Operations and IT. 
+ Proactive self-starter with strong analytical thinking and a collaborative approach. 
+ Skilled in using automation and AI tools, such as Microsoft Copilot, to cut manual work. 
+ Strong project management skills, balancing reporting deadlines with platform work. 
+ Committed to learning, closing knowledge gaps fast and applying feedback to new work. 
+  Minimum Requirements
+   5+ years in a Data Analyst or hybrid Data Analyst/Engineer role with a Bachelor’s in Data Science, Information Systems, Computer Science, Data Analytics, or a related field. 
+ Strong SQL skills and hands-on experience working with relational databases on Microsoft SQL Server Mgt Studio
+ Demonstrated experience working within an ELT framework—comfortable handling raw ingested data and transforming it for reporting. 
+ Experience with SAP Analytics (Hana) and BI tools such as Power BI, Tableau, or Looker. 
+ Experience working within Google Cloud Platform environments
+ Strong attention to detail, data quality, and documentation practices. 
+ Ability to travel up to 1 time per month for 2–3 days at a time. 
+ Self-starter with strong analytical thinking and a collaborative approach. 
+  Desirable Qualifications
+   Advanced degree (master&#x27;s or MBA) in Data Analytics or Information Systems. 
+ Certified in GCP (Professional Data Engineer), Power BI, CPSM or PMP. 
+ Proficiency with Power Automate or similar tools to automate recurring reports. 
+ Hands-on experience on a digital transformation or ERP program, such as SAP. 
+ Demonstrated experience leveraging AI-enabled tools, predictive analytics, process automation and advanced business intelligence techniques. 
+ Expertise in master data, such as SKU normalization and item-code crosswalks. 
+ Proven experience in healthcare, manufacturing, retail or other multi-site organizations. 
+ We put our people first at Heartland Dental, and that shows in our generous benefits package.
+Company retains the sole discretion to change the duties of the position at any time.
+We provide all employees and applicants for employment the protections of federal, state, and local laws affording equal opportunity in employment.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Senior Data Analyst \u2013 Infrastructure, Reporting, Strategic Sourcing\nCompany: Heartland Dental\nLocation: Creve Coeur, MO\nLink: https://www.linkedin.com/jobs/view/4491762638/\n\nJob description:\nSenior Data Analyst \u2013 Data Infrastructure & Analytics - Strategic Sourcing\n Heartland Dental is the nation's largest dental support organization, providing non-clinical administrative support services to more than 3,200 supported doctors in over 2,000 dental offices across 38 states and the District of Columbia. Each Heartland Dental supported office is unique to the community and the patients they serve. Supported doctors are the leaders of their practice and retain clinical autonomy. All Heartland Dental supported Doctors are united by a common goal: delivering the highest quality dental care and experiences to the communities they serve.\nThe Senior Data Analyst leads data, analytics and business intelligence for Strategic Sourcing and owns our migration to Google Cloud Platform (GCP). The role turns purchasing data from over 2,000 supported offices into insights that sharpen sourcing strategy, strengthen supplier relationships and negotiations, and help leadership make data-driven decisions that enhance business and financial KPIs.\nAt the center of Strategic Sourcing's work with Category Managers, the Strategic Sourcing Program Manager, Finance, Accounts Payable, IT and Operations, this position provides the dashboards, analytics, models and reporting behind every sourcing decision, from spend baselines to savings tracking.\nServing as the technical liaison between Strategic Sourcing, IT, and our external technology and supply partners, from our purchasing platform to distributors, manufacturers and labs, the role defines data requirements and leads the technical conversations. This position also owns the team's data and analytics roadmap and keeps improving it with cloud data, automation and AI.\n We prefer this role be based in St. Louis, Indianapolis or Effingham, IL, or within reasonable commuting distance to one of those offices.\n Duties and responsibilities\nSourcing Strategy & Analytics\n  Own analysis of supplies, labs and equipment spend across 2,000+ offices, from pricing and supplier performance to formulary compliance, to find savings and sourcing opportunities. \n Uncover root causes, spotting outliers and explaining what drives the numbers, to give Category Managers recommendations they can use in negotiations and meeting their KPIs. \n Build the fact base for category strategies, sourcing events, supplier reviews and negotiations, from baseline spend to benchmarks and side-by-side scenarios. \n Lead and own meetings with technical and non-technical audiences, and deliver decision-ready work the first time, with the key finding, impact, risk and data limits up front. \n Quantify, validate and report realized savings, cost avoidance, working capital gains and value creation through standard reporting and executive dashboards. \n Deliver recurring KPI reporting and dashboards for Strategic Sourcing, Operations and the partner organizations we support, accurately and on time. \n Develop financial models and business cases for major decisions, such as total cost of ownership for new equipment and technology and sourcing event scenarios. \n Drive strategic initiatives and special projects as assigned. \n Business Intelligence & Digital Transformation\n  Own Strategic Sourcing's migration to Google Cloud Platform (GCP) end to end, from data inventory and mapping through testing and sign-off with IT and senior leadership. \n Migrate and integrate data from multiple sources, including SAP, our purchasing platform, supplier and distributor feeds and file-based reports, into one trusted cloud foundation. \n Design the Google Cloud data architecture, data model and pipelines that connect our sourcing systems, and fix data issues at the source. \n Define the technical requirements and test plans for new data and reporting work, and lead user acceptance testing with IT and partners through delivery. \n Transform manual reporting into self-service Power BI dashboards, and apply automation and AI tools, such as Microsoft Copilot, to speed up analysis. \n Manage reporting standards and data governance practices to ensure consistent and trusted business intelligence. \n Lead technical engagement with our purchasing platform, distributors, manufacturers and labs, setting data requirements and holding partners to delivery. \n Process Improvement & Procurement Systems\n  Establish data governance for sourcing data, including definitions, data owners, access rights and quality rules, so every team works from the same numbers. \n Champion Strategic Sourcing's needs in changes to SAP, our purchasing platform and other systems, so our data requirements are built in from the start. \n Streamline recurring work by eliminating manual steps, and resolve data problems at their source with IT, Accounts Payable and Operations. \n Accelerate adoption of new dashboards and tools by documenting data flows, definitions and reports, and training colleagues. \n Own the team's data and reporting roadmap and manage data projects end to end. \n Keys to success\n  Proven hands-on experience owning a cloud data migration end to end, ideally on Google Cloud Platform, bringing data from ERP and purchasing platforms, supplier feeds, flat files and SharePoint into one cloud platform. \n Excellent communication skills, with the confidence to lead and own meetings with both technical and non-technical stakeholders and to present clearly to senior leaders. \n Deep understanding of how data platforms connect, with the ability to design data models, pipelines and governance that make data trusted and easy to reuse. \n Sharp analytical judgment and the persistence to keep asking why until reaching the root cause, spotting outliers and challenging assumptions when the data points elsewhere. \n Demonstrated ability to influence leaders and external partners with data, and to build trusted relationships across Strategic Sourcing, Finance, Operations and IT. \n Proactive self-starter with strong analytical thinking and a collaborative approach. \n Skilled in using automation and AI tools, such as Microsoft Copilot, to cut manual work. \n Strong project management skills, balancing reporting deadlines with platform work. \n Committed to learning, closing knowledge gaps fast and applying feedback to new work. \n  Minimum Requirements\n   5+ years in a Data Analyst or hybrid Data Analyst/Engineer role with a Bachelor\u2019s in Data Science, Information Systems, Computer Science, Data Analytics, or a related field. \n Strong SQL skills and hands-on experience working with relational databases on Microsoft SQL Server Mgt Studio\n Demonstrated experience working within an ELT framework\u2014comfortable handling raw ingested data and transforming it for reporting. \n Experience with SAP Analytics (Hana) and BI tools such as Power BI, Tableau, or Looker. \n Experience working within Google Cloud Platform environments\n Strong attention to detail, data quality, and documentation practices. \n Ability to travel up to 1 time per month for 2\u20133 days at a time. \n Self-starter with strong analytical thinking and a collaborative approach. \n  Desirable Qualifications\n   Advanced degree (master's or MBA) in Data Analytics or Information Systems. \n Certified in GCP (Professional Data Engineer), Power BI, CPSM or PMP. \n Proficiency with Power Automate or similar tools to automate recurring reports. \n Hands-on experience on a digital transformation or ERP program, such as SAP. \n Demonstrated experience leveraging AI-enabled tools, predictive analytics, process automation and advanced business intelligence techniques. \n Expertise in master data, such as SKU normalization and item-code crosswalks. \n Proven experience in healthcare, manufacturing, retail or other multi-site organizations. \n We put our people first at Heartland Dental, and that shows in our generous benefits package.\nCompany retains the sole discretion to change the duties of the position at any time.\nWe provide all employees and applicants for employment the protections of federal, state, and local laws affording equal opportunity in employment.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Senior%20Data%20Analyst%20%E2%80%93%20Infrastructure%2C%20Reporting%2C%20Strategic%20Sourcing%0ACompany%3A%20Heartland%20Dental%0ALocation%3A%20Creve%20Coeur%2C%20MO%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4491762638/%0A%0AJob%20description%3A%0ASenior%20Data%20Analyst%20%E2%80%93%20Data%20Infrastructure%20%26%20Analytics%20-%20Strategic%20Sourcing%0A%20Heartland%20Dental%20is%20the%20nation%27s%20largest%20dental%20support%20organization%2C%20providing%20non-clinical%20administrative%20support%20services%20to%20more%20than%203%2C200%20supported%20doctors%20in%20over%202%2C000%20dental%20offices%20across%2038%20states%20and%20the%20District%20of%20Columbia.%20Each%20Heartland%20Dental%20supported%20office%20is%20unique%20to%20the%20community%20and%20the%20patients%20they%20serve.%20Supported%20doctors%20are%20the%20leaders%20of%20their%20practice%20and%20retain%20clinical%20autonomy.%20All%20Heartland%20Dental%20supported%20Doctors%20are%20united%20by%20a%20common%20goal%3A%20delivering%20the%20highest%20quality%20dental%20care%20and%20experiences%20to%20the%20communities%20they%20serve.%0AThe%20Senior%20Data%20Analyst%20leads%20data%2C%20analytics%20and%20business%20intelligence%20for%20Strategic%20Sourcing%20and%20owns%20our%20migration%20to%20Google%20Cloud%20Platform%20%28GCP%29.%20The%20role%20turns%20purchasing%20data%20from%20over%202%2C000%20supported%20offices%20into%20insights%20that%20sharpen%20sourcing%20strategy%2C%20strengthen%20supplier%20relationships%20and%20negotiations%2C%20and%20help%20leadership%20make%20data-driven%20decisions%20that%20enhance%20business%20and%20financial%20KPIs.%0AAt%20the%20center%20of%20Strategic%20Sourcing%27s%20work%20with%20Category%20Managers%2C%20the%20Strategic%20Sourcing%20Program%20Manager%2C%20Finance%2C%20Accounts%20Payable%2C%20IT%20and%20Operations%2C%20this%20position%20provides%20the%20dashboards%2C%20analytics%2C%20models%20and%20reporting%20behind%20every%20sourcing%20decision%2C%20from%20spend%20baselines%20to%20savings%20tracking.%0AServing%20as%20the%20technical%20liaison%20between%20Strategic%20Sourcing%2C%20IT%2C%20and%20our%20external%20technology%20and%20supply%20partners%2C%20from%20our%20purchasing%20platform%20to%20distributors%2C%20manufacturers%20and%20labs%2C%20the%20role%20defines%20data%20requirements%20and%20leads%20the%20technical%20conversations.%20This%20position%20also%20owns%20the%20team%27s%20data%20and%20analytics%20roadmap%20and%20keeps%20improving%20it%20with%20cloud%20data%2C%20automation%20and%20AI.%0A%20We%20prefer%20this%20role%20be%20based%20in%20St.%20Louis%2C%20Indianapolis%20or%20Effingham%2C%20IL%2C%20or%20within%20reasonable%20commuting%20distance%20to%20one%20of%20those%20offices.%0A%20Duties%20and%20responsibilities%0ASourcing%20Strategy%20%26%20Analytics%0A%20%20Own%20analysis%20of%20supplies%2C%20labs%20and%20equipment%20spend%20across%202%2C000%2B%20offices%2C%20from%20pricing%20and%20supplier%20performance%20to%20formulary%20compliance%2C%20to%20find%20savings%20and%20sourcing%20opportunities.%20%0A%20Uncover%20root%20causes%2C%20spotting%20outliers%20and%20explaining%20what%20drives%20the%20numbers%2C%20to%20give%20Category%20Managers%20recommendations%20they%20can%20use%20in%20negotiations%20and%20meeting%20their%20KPIs.%20%0A%20Build%20the%20fact%20base%20for%20category%20strategies%2C%20sourcing%20events%2C%20supplier%20reviews%20and%20negotiations%2C%20from%20baseline%20spend%20to%20benchmarks%20and%20side-by-side%20scenarios.%20%0A%20Lead%20and%20own%20meetings%20with%20technical%20and%20non-technical%20audiences%2C%20and%20deliver%20decision-ready%20work%20the%20first%20time%2C%20with%20the%20key%20finding%2C%20impact%2C%20risk%20and%20data%20limits%20up%20front.%20%0A%20Quantify%2C%20validate%20and%20report%20realized%20savings%2C%20cost%20avoidance%2C%20working%20capital%20gains%20and%20value%20creation%20through%20standard%20reporting%20and%20executive%20dashboards.%20%0A%20Deliver%20recurring%20KPI%20reporting%20and%20dashboards%20for%20Strategic%20Sourcing%2C%20Operations%20and%20the%20partner%20organizations%20we%20support%2C%20accurately%20and%20on%20time.%20%0A%20Develop%20financial%20models%20and%20business%20cases%20for%20major%20decisions%2C%20such%20as%20total%20cost%20of%20ownership%20for%20new%20equipment%20and%20technology%20and%20sourcing%20event%20scenarios.%20%0A%20Drive%20strategic%20initiatives%20and%20special%20projects%20as%20assigned.%20%0A%20Business%20Intelligence%20%26%20Digital%20Transformation%0A%20%20Own%20Strategic%20Sourcing%27s%20migration%20to%20Google%20Cloud%20Platform%20%28GCP%29%20end%20to%20end%2C%20from%20data%20inventory%20and%20mapping%20through%20testing%20and%20sign-off%20with%20IT%20and%20senior%20leadership.%20%0A%20Migrate%20and%20integrate%20data%20from%20multiple%20sources%2C%20including%20SAP%2C%20our%20purchasing%20platform%2C%20supplier%20and%20distributor%20feeds%20and%20file-based%20reports%2C%20into%20one%20trusted%20cloud%20foundation.%20%0A%20Design%20the%20Google%20Cloud%20data%20architecture%2C%20data%20model%20and%20pipelines%20that%20connect%20our%20sourcing%20systems%2C%20and%20fix%20data%20issues%20at%20the%20source.%20%0A%20Define%20the%20technical%20requirements%20and%20test%20plans%20for%20new%20data%20and%20reporting%20work%2C%20and%20lead%20user%20acceptance%20testing%20with%20IT%20and%20partners%20through%20delivery.%20%0A%20Transform%20manual%20reporting%20into%20self-service%20Power%20BI%20dashboards%2C%20and%20apply%20automation%20and%20AI%20tools%2C%20such%20as%20Microsoft%20Copilot%2C%20to%20speed%20up%20analysis.%20%0A%20Manage%20reporting%20standards%20and%20data%20governance%20practices%20to%20ensure%20consistent%20and%20trusted%20business%20intelligence.%20%0A%20Lead%20technical%20engagement%20with%20our%20purchasing%20platform%2C%20distributors%2C%20manufacturers%20and%20labs%2C%20setting%20data%20requirements%20and%20holding%20partners%20to%20delivery.%20%0A%20Process%20Improvement%20%26%20Procurement%20Systems%0A%20%20Establish%20data%20governance%20for%20sourcing%20data%2C%20including%20definitions%2C%20data%20owners%2C%20access%20rights%20and%20quality%20rules%2C%20so%20every%20team%20works%20from%20the%20same%20numbers.%20%0A%20Champion%20Strategic%20Sourcing%27s%20needs%20in%20changes%20to%20SAP%2C%20our%20purchasing%20platform%20and%20other%20systems%2C%20so%20our%20data%20requirements%20are%20built%20in%20from%20the%20start.%20%0A%20Streamline%20recurring%20work%20by%20eliminating%20manual%20steps%2C%20and%20resolve%20data%20problems%20at%20their%20source%20with%20IT%2C%20Accounts%20Payable%20and%20Operations.%20%0A%20Accelerate%20adoption%20of%20new%20dashboards%20and%20tools%20by%20documenting%20data%20flows%2C%20definitions%20and%20reports%2C%20and%20training%20colleagues.%20%0A%20Own%20the%20team%27s%20data%20and%20reporting%20roadmap%20and%20manage%20data%20projects%20end%20to%20end.%20%0A%20Keys%20to%20success%0A%20%20Proven%20hands-on%20experience%20owning%20a%20cloud%20data%20migration%20end%20to%20end%2C%20ideally%20on%20Google%20Cloud%20Platform%2C%20bringing%20data%20from%20ERP%20and%20purchasing%20platforms%2C%20supplier%20feeds%2C%20flat%20files%20and%20SharePoint%20into%20one%20cloud%20platform.%20%0A%20Excellent%20communication%20skills%2C%20with%20the%20confidence%20to%20lead%20and%20own%20meetings%20with%20both%20technical%20and%20non-technical%20stakeholders%20and%20to%20present%20clearly%20to%20senior%20leaders.%20%0A%20Deep%20understanding%20of%20how%20data%20platforms%20connect%2C%20with%20the%20ability%20to%20design%20data%20models%2C%20pipelines%20and%20governance%20that%20make%20data%20trusted%20and%20easy%20to%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "6b379543808c";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
