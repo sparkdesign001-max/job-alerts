@@ -1,5 +1,21 @@
 [
 {
+"pid": "d8dd441b9cb9",
+"title": "Enterprise Business Intelligence & Reporting Analyst",
+"company": "Medical Mutual",
+"location": "Cleveland, OH",
+"intern": false,
+"alerted_at": 1798609249.3119726
+},
+{
+"pid": "d4cdb774b33f",
+"title": "Clinical Informatics Associate",
+"company": "Broward Health",
+"location": "Fort Lauderdale, FL",
+"intern": false,
+"alerted_at": 1798609249.3119726
+},
+{
 "pid": "7c01a01b5e1e",
 "title": "Clinical and Population Health Analyst-NE (Part-time)",
 "company": "Highmark Health",
