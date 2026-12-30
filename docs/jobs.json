@@ -1,5 +1,21 @@
 [
 {
+"pid": "4a4c1ea2029d",
+"title": "Senior Business Intelligence Analyst",
+"company": "GoHealth Urgent Care",
+"location": "United States",
+"intern": false,
+"alerted_at": 1798650856.4089704
+},
+{
+"pid": "fb69c5c01f3c",
+"title": "Clinical Informatics Specialist",
+"company": "Samaritan Daytop Village, Inc.",
+"location": "Queens, NY",
+"intern": false,
+"alerted_at": 1798650856.4089704
+},
+{
 "pid": "afb1187ca846",
 "title": "Senior Research Analyst",
 "company": "Chestnut Health Systems",
