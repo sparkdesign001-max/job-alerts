@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>IT Applications Engineer VI - (EPIC Tools &amp; Clinical Data) at Kaiser Permanente</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>IT Applications Engineer VI - (EPIC Tools &amp; Clinical Data)</h1>
+<p class="meta">Kaiser Permanente &middot; Pleasanton, CA &middot; via LinkedIn &middot; alerted Dec 30, 2026, 9:41 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4506535217/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Job Summary
+ This senior level employee is primarily responsible for influencing and leveraging the technical direction of integrated business and/or enterprise application solutions and for serving as an expert for technical teams. This employee is accountable for ensuring software solutions are managed with full adherence to industry best practices.
+ Essential Responsibilities
+   Drives the execution of multiple work streams by identifying customer and operational needs; developing and updating new procedures and policies; gaining cross-functional support for objectives and priorities; translating business strategy into actionable business requirements; obtaining and distributing resources; setting standards and measuring progress; removing obstacles that impact performance; guiding performance and developing contingency plans accordingly; solving highly complex issues; and influencing the completion of project tasks by others.
+ Practices self-leadership and promotes learning in others by soliciting and acting on performance feedback; building collaborative, cross-functional relationships; communicating information and providing advice to drive projects forward; adapting to competing demands and new responsibilities; providing feedback to others, including upward feedback to leadership; influencing, mentoring, and coaching team members; fostering open dialogue amongst team members; evaluating and responding to the strengths and weaknesses of self and unit members; and adapting to and learning from change, difficulties, and feedback.
+ Provides insight into recommendations for complex technical solutions that meet design and functional needs.
+ Serves as an expert for innovative technical solutions that meet design and functional needs.
+ Collaborates with architects and/or software consultants to ensure functional specifications are converted into flexible, scalable, and maintainable solution designs.
+ Provides technical expertise for the development, configuration, or modification of integrated business and/or enterprise application solutions within various computing environments by providing insight, guidance, and an escalation point for the design and coding of component-based applications.
+ Translates business requirements and functional specifications into physical program designs, code modules, stable application systems, and software solutions by partnering with Business Analysts and other team members to understand business needs and functional specifications.
+ Leverages networks to drive collaboration between technical teams, architects, and/or software consultants, and ensure functional specifications are converted into flexible, scalable, and maintainable solution designs.
+ Builds and maintains trusting relationships with internal customers, third party vendors, and senior management to ensure the alignment, buy-in, and support of diverse project stakeholders.
+ Oversees the review and implementation of recommendations of technical solutions across multiple functions.
+ Takes accountability for ensuring specific interfaces, methods, parameters, procedures, and functions support technical solutions and are aligned with architectural designs.
+ Derives an overall strategy of data management, within an established Information Architecture, that supports the business model. Identifies information structures and detail to enable the development and secure operation of new information services. Takes overall responsibility for planning effective information storage, sharing, and publishing within the organization.
+ Sets strategies for effective use of database technology taking account of the complex interrelations between hardware/software. Provides specialist expertise in the development, use, or operation of database management system tools and facilities. Provides expert knowledge in the selection, provision, and use of database architectures, software, and facilities, typically taking responsibility for a team of technical staff.
+ Facilitates and serves as a technical expert for project teams throughout the release schedule of business and enterprise software solutions.
+ Provides expertise and guidance to team members for systems incident responses for complex issues.
+ Fosters and leverages partnerships with IT teams and vendors to ensure written code adheres to company architectural standards, design patterns, and technical specification.
+ Maintains and enhances technical expertise and knowledge of industry trends by attending participating conferences, and developing a network with other IT industry experts.
+ Leads consultation efforts to help ensure new and existing software solutions are developed with insight into industry best practices, strategies, and architectures.
+ Provides expert technical advice and recommendations to others within the organization on matters related to software engineering, including market trends, and new programs and applications.
+ Reviews and verifies resource estimates for complex technical design, coding, and testing efforts.
+ Identifies specific interfaces, methods, parameters, procedures, and functions, as required, to support technical solutions, serving as an escalation point for complex or unresolved issues related to requirements translation.
+ As part of the IT Engineering job family, this position is responsible for leveraging DEVOPS, and both Waterfall and Agile practices, to design, develop, and deliver resilient, secure, multi-channel, high-volume, high-transaction, on/off-premise, cloud-based solutions.
+  Knowledge, Skills and Abilities: (Core)
+   Ambiguity/Uncertainty Management
+ Attention to Detail
+ Business Knowledge
+ Communication
+ Critical Thinking
+ Cross-Group Collaboration
+ Decision Making
+ Dependability
+ Diversity, Equity, and Inclusion Support
+ Drives Results
+ Facilitation Skills
+ Health Care Industry
+ Influencing Others
+ Integrity
+ Learning Agility
+ Organizational Savvy
+ Problem Solving
+ Short- and Long-term Learning &amp; Recall
+ Strategic Thinking
+ Teamwork
+ Topic-Specific Communication
+  Knowledge, Skills and Abilities: (Functional)
+   Acts with Compassion
+ Analytical Skills
+ Application Delivery Process
+ Application Design, Architecture
+ Application Maintenance
+ Application Testing
+ Client Focus
+ Client/Server Tools
+ Crisis Incident Management
+ Debugging and Troubleshooting
+ Demonstrating Personal Flexibility
+ Getting Work Done Through Others
+ IT Industry: Trends &amp; Directions
+ Innovative Mindset
+ Managing Diverse Relationships
+ Microsoft Office
+ Organizational Skills
+ Prioritization
+ Product Development Life Cycle
+ Relational Database Management
+ Relationship Building
+ Requirements Elicitation &amp; Analysis
+ SQL/SAS
+ Software Development Life Cycle
+ System Testing
+ Technical Communication
+  Minimum Qualifications
+   Minimum six (6) years experience working on project(s) involving the implementation of solutions applying development life cycles (e.g., SDLC).
+ Minimum four (4) years in a technical leadership role with or without direct reports.
+ Bachelors degree in Computer Science, CIS, or related field and Minimum ten (10) years experience in software development or a related field. Additional equivalent work experience may be substituted for the degree requirement.
+  Preferred Qualifications
+   Four (4) years of development experience with Node.js
+ Four (4) years of development experience with Oracle
+ PrimaryLocation : California,Pleasanton,Pleasanton Tech Cntr Building E
+HoursPerWeek : 40
+Shift : Day
+Workdays : Mon, Tue, Wed, Thu, Fri,
+WorkingHoursStart : 08:30 AM
+WorkingHoursEnd : 05:30 PM
+Job Schedule : Full-time
+Job Type : Standard
+Employee Status : Regular
+Employee Group/Union Affiliation : NUE-NCAL-09|NUE|Non Union Employee
+Job Level : Individual Contributor
+Job Category : Information Technology
+Department : Oakland Reg - 1950 Franklin - Clinical Documentation Svcs - 0206
+Travel : Yes, 5 % of the Time
+Kaiser Permanente is an equal opportunity employer committed to fair, respectful, and inclusive workplaces. Applicants will be considered for employment without regard to race, religion, sex, age, national origin, disability, veteran status, or any other protected characteristic or status.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: IT Applications Engineer VI - (EPIC Tools & Clinical Data)\nCompany: Kaiser Permanente\nLocation: Pleasanton, CA\nLink: https://www.linkedin.com/jobs/view/4506535217/\n\nJob description:\nJob Summary\n This senior level employee is primarily responsible for influencing and leveraging the technical direction of integrated business and/or enterprise application solutions and for serving as an expert for technical teams. This employee is accountable for ensuring software solutions are managed with full adherence to industry best practices.\n Essential Responsibilities\n   Drives the execution of multiple work streams by identifying customer and operational needs; developing and updating new procedures and policies; gaining cross-functional support for objectives and priorities; translating business strategy into actionable business requirements; obtaining and distributing resources; setting standards and measuring progress; removing obstacles that impact performance; guiding performance and developing contingency plans accordingly; solving highly complex issues; and influencing the completion of project tasks by others.\n Practices self-leadership and promotes learning in others by soliciting and acting on performance feedback; building collaborative, cross-functional relationships; communicating information and providing advice to drive projects forward; adapting to competing demands and new responsibilities; providing feedback to others, including upward feedback to leadership; influencing, mentoring, and coaching team members; fostering open dialogue amongst team members; evaluating and responding to the strengths and weaknesses of self and unit members; and adapting to and learning from change, difficulties, and feedback.\n Provides insight into recommendations for complex technical solutions that meet design and functional needs.\n Serves as an expert for innovative technical solutions that meet design and functional needs.\n Collaborates with architects and/or software consultants to ensure functional specifications are converted into flexible, scalable, and maintainable solution designs.\n Provides technical expertise for the development, configuration, or modification of integrated business and/or enterprise application solutions within various computing environments by providing insight, guidance, and an escalation point for the design and coding of component-based applications.\n Translates business requirements and functional specifications into physical program designs, code modules, stable application systems, and software solutions by partnering with Business Analysts and other team members to understand business needs and functional specifications.\n Leverages networks to drive collaboration between technical teams, architects, and/or software consultants, and ensure functional specifications are converted into flexible, scalable, and maintainable solution designs.\n Builds and maintains trusting relationships with internal customers, third party vendors, and senior management to ensure the alignment, buy-in, and support of diverse project stakeholders.\n Oversees the review and implementation of recommendations of technical solutions across multiple functions.\n Takes accountability for ensuring specific interfaces, methods, parameters, procedures, and functions support technical solutions and are aligned with architectural designs.\n Derives an overall strategy of data management, within an established Information Architecture, that supports the business model. Identifies information structures and detail to enable the development and secure operation of new information services. Takes overall responsibility for planning effective information storage, sharing, and publishing within the organization.\n Sets strategies for effective use of database technology taking account of the complex interrelations between hardware/software. Provides specialist expertise in the development, use, or operation of database management system tools and facilities. Provides expert knowledge in the selection, provision, and use of database architectures, software, and facilities, typically taking responsibility for a team of technical staff.\n Facilitates and serves as a technical expert for project teams throughout the release schedule of business and enterprise software solutions.\n Provides expertise and guidance to team members for systems incident responses for complex issues.\n Fosters and leverages partnerships with IT teams and vendors to ensure written code adheres to company architectural standards, design patterns, and technical specification.\n Maintains and enhances technical expertise and knowledge of industry trends by attending participating conferences, and developing a network with other IT industry experts.\n Leads consultation efforts to help ensure new and existing software solutions are developed with insight into industry best practices, strategies, and architectures.\n Provides expert technical advice and recommendations to others within the organization on matters related to software engineering, including market trends, and new programs and applications.\n Reviews and verifies resource estimates for complex technical design, coding, and testing efforts.\n Identifies specific interfaces, methods, parameters, procedures, and functions, as required, to support technical solutions, serving as an escalation point for complex or unresolved issues related to requirements translation.\n As part of the IT Engineering job family, this position is responsible for leveraging DEVOPS, and both Waterfall and Agile practices, to design, develop, and deliver resilient, secure, multi-channel, high-volume, high-transaction, on/off-premise, cloud-based solutions.\n  Knowledge, Skills and Abilities: (Core)\n   Ambiguity/Uncertainty Management\n Attention to Detail\n Business Knowledge\n Communication\n Critical Thinking\n Cross-Group Collaboration\n Decision Making\n Dependability\n Diversity, Equity, and Inclusion Support\n Drives Results\n Facilitation Skills\n Health Care Industry\n Influencing Others\n Integrity\n Learning Agility\n Organizational Savvy\n Problem Solving\n Short- and Long-term Learning & Recall\n Strategic Thinking\n Teamwork\n Topic-Specific Communication\n  Knowledge, Skills and Abilities: (Functional)\n   Acts with Compassion\n Analytical Skills\n Application Delivery Process\n Application Design, Architecture\n Application Maintenance\n Application Testing\n Client Focus\n Client/Server Tools\n Crisis Incident Management\n Debugging and Troubleshooting\n Demonstrating Personal Flexibility\n Getting Work Done Through Others\n IT Industry: Trends & Directions\n Innovative Mindset\n Managing Diverse Relationships\n Microsoft Office\n Organizational Skills\n Prioritization\n Product Development Life Cycle\n Relational Database Management\n Relationship Building\n Requirements Elicitation & Analysis\n SQL/SAS\n Software Development Life Cycle\n System Testing\n Technical Communication\n  Minimum Qualifications\n   Minimum six (6) years experience working on project(s) involving the implementation of solutions applying development life cycles (e.g., SDLC).\n Minimum four (4) years in a technical leadership role with or without direct reports.\n Bachelors degree in Computer Science, CIS, or related field and Minimum ten (10) years experience in software development or a related field. Additional equivalent work experience may be substituted for the degree requirement.\n  Preferred Qualifications\n   Four (4) years of development experience with Node.js\n Four (4) years of development experience with Oracle\n PrimaryLocation : California,Pleasanton,Pleasanton Tech Cntr Building E\nHoursPerWeek : 40\nShift : Day\nWorkdays : Mon, Tue, Wed, Thu, Fri,\nWorkingHoursStart : 08:30 AM\nWorkingHoursEnd : 05:30 PM\nJob Schedule : Full-time\nJob Type : Standard\nEmployee Status : Regular\nEmployee Group/Union Affiliation : NUE-NCAL-09|NUE|Non Union Employee\nJob Level : Individual Contributor\nJob Category : Information Technology\nDepartment : Oakland Reg - 1950 Franklin - Clinical Documentation Svcs - 0206\nTravel : Yes, 5 % of the Time\nKaiser Permanente is an equal opportunity employer committed to fair, respectful, and inclusive workplaces. Applicants will be considered for employment without regard to race, religion, sex, age, national origin, disability, veteran status, or any other protected characteristic or status.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20IT%20Applications%20Engineer%20VI%20-%20%28EPIC%20Tools%20%26%20Clinical%20Data%29%0ACompany%3A%20Kaiser%20Permanente%0ALocation%3A%20Pleasanton%2C%20CA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4506535217/%0A%0AJob%20description%3A%0AJob%20Summary%0A%20This%20senior%20level%20employee%20is%20primarily%20responsible%20for%20influencing%20and%20leveraging%20the%20technical%20direction%20of%20integrated%20business%20and/or%20enterprise%20application%20solutions%20and%20for%20serving%20as%20an%20expert%20for%20technical%20teams.%20This%20employee%20is%20accountable%20for%20ensuring%20software%20solutions%20are%20managed%20with%20full%20adherence%20to%20industry%20best%20practices.%0A%20Essential%20Responsibilities%0A%20%20%20Drives%20the%20execution%20of%20multiple%20work%20streams%20by%20identifying%20customer%20and%20operational%20needs%3B%20developing%20and%20updating%20new%20procedures%20and%20policies%3B%20gaining%20cross-functional%20support%20for%20objectives%20and%20priorities%3B%20translating%20business%20strategy%20into%20actionable%20business%20requirements%3B%20obtaining%20and%20distributing%20resources%3B%20setting%20standards%20and%20measuring%20progress%3B%20removing%20obstacles%20that%20impact%20performance%3B%20guiding%20performance%20and%20developing%20contingency%20plans%20accordingly%3B%20solving%20highly%20complex%20issues%3B%20and%20influencing%20the%20completion%20of%20project%20tasks%20by%20others.%0A%20Practices%20self-leadership%20and%20promotes%20learning%20in%20others%20by%20soliciting%20and%20acting%20on%20performance%20feedback%3B%20building%20collaborative%2C%20cross-functional%20relationships%3B%20communicating%20information%20and%20providing%20advice%20to%20drive%20projects%20forward%3B%20adapting%20to%20competing%20demands%20and%20new%20responsibilities%3B%20providing%20feedback%20to%20others%2C%20including%20upward%20feedback%20to%20leadership%3B%20influencing%2C%20mentoring%2C%20and%20coaching%20team%20members%3B%20fostering%20open%20dialogue%20amongst%20team%20members%3B%20evaluating%20and%20responding%20to%20the%20strengths%20and%20weaknesses%20of%20self%20and%20unit%20members%3B%20and%20adapting%20to%20and%20learning%20from%20change%2C%20difficulties%2C%20and%20feedback.%0A%20Provides%20insight%20into%20recommendations%20for%20complex%20technical%20solutions%20that%20meet%20design%20and%20functional%20needs.%0A%20Serves%20as%20an%20expert%20for%20innovative%20technical%20solutions%20that%20meet%20design%20and%20functional%20needs.%0A%20Collaborates%20with%20architects%20and/or%20software%20consultants%20to%20ensure%20functional%20specifications%20are%20converted%20into%20flexible%2C%20scalable%2C%20and%20maintainable%20solution%20designs.%0A%20Provides%20technical%20expertise%20for%20the%20development%2C%20configuration%2C%20or%20modification%20of%20integrated%20business%20and/or%20enterprise%20application%20solutions%20within%20various%20computing%20environments%20by%20providing%20insight%2C%20guidance%2C%20and%20an%20escalation%20point%20for%20the%20design%20and%20coding%20of%20component-based%20applications.%0A%20Translates%20business%20requirements%20and%20functional%20specifications%20into%20physical%20program%20designs%2C%20code%20modules%2C%20stable%20application%20systems%2C%20and%20software%20solutions%20by%20partnering%20with%20Business%20Analysts%20and%20other%20team%20members%20to%20understand%20business%20needs%20and%20functional%20specifications.%0A%20Leverages%20networks%20to%20drive%20collaboration%20between%20technical%20teams%2C%20architects%2C%20and/or%20software%20consultants%2C%20and%20ensure%20functional%20specifications%20are%20converted%20into%20flexible%2C%20scalable%2C%20and%20maintainable%20solution%20designs.%0A%20Builds%20and%20maintains%20trusting%20relationships%20with%20internal%20customers%2C%20third%20party%20vendors%2C%20and%20senior%20management%20to%20ensure%20the%20alignment%2C%20buy-in%2C%20and%20support%20of%20diverse%20project%20stakeholders.%0A%20Oversees%20the%20review%20and%20implementation%20of%20recommendations%20of%20technical%20solutions%20across%20multiple%20functions.%0A%20Takes%20accountability%20for%20ensuring%20specific%20interfaces%2C%20methods%2C%20parameters%2C%20procedures%2C%20and%20functions%20support%20technical%20solutions%20and%20are%20aligned%20with%20architectural%20designs.%0A%20Derives%20an%20overall%20strategy%20of%20data%20management%2C%20within%20an%20established%20Information%20Architecture%2C%20that%20supports%20the%20business%20model.%20Identifies%20information%20structures%20and%20detail%20to%20enable%20the%20development%20and%20secure%20operation%20of%20new%20information%20services.%20Takes%20overall%20responsibility%20for%20planning%20effective%20information%20storage%2C%20sharing%2C%20and%20publishing%20within%20the%20organization.%0A%20Sets%20strategies%20for%20effective%20use%20of%20database%20technology%20taking%20account%20of%20the%20complex%20interrelations%20between%20hardware/software.%20Provides%20specialist%20expertise%20in%20the%20development%2C%20use%2C%20or%20operation%20of%20database%20management%20system%20tools%20and%20facilities.%20Provides%20expert%20knowledge%20in%20the%20selection%2C%20provision%2C%20and%20use%20of%20database%20architectures%2C%20software%2C%20and%20facilities%2C%20typically%20taking%20responsibility%20for%20a%20team%20of%20technical%20staff.%0A%20Facilitates%20and%20serves%20as%20a%20technical%20expert%20for%20project%20teams%20throughout%20the%20release%20schedule%20of%20business%20and%20enterprise%20software%20solutions.%0A%20Provides%20expertise%20and%20guidance%20to%20team%20members%20for%20systems%20incident%20responses%20for%20complex%20issues.%0A%20Fosters%20and%20leverages%20partnerships%20with%20IT%20teams%20and%20vendors%20to%20ensure%20written%20code%20adheres%20to%20company%20architectural%20standards%2C%20design%20patterns%2C%20and%20technical%20specification.%0A%20Maintains%20and%20enhances%20technical%20expertise%20and%20knowledge%20of%20industry%20trends%20by%20attending%20participating%20conferences%2C%20and%20developing%20a%20network%20with%20other%20IT%20industry%20experts.%0A%20Leads%20consultation%20efforts%20to%20help%20ensure%20new%20and%20existing%20software%20solutions%20are%20developed%20with%20insight%20into%20industry%20best%20practices%2C%20strategies%2C%20and%20architectures.%0A%20Provides%20expert%20technical%20advice%20and%20recommendations%20to%20others%20within%20the%20organization%20on%20matters%20related%20to%20software%20engineering%2C%20including%20market%20trends%2C%20and%20new%20programs%20and%20applications.%0A%20Reviews%20and%20verifies%20resource%20estimates%20for%20complex%20technical%20design%2C%20coding%2C%20and%20testing%20efforts.%0A%20Identifies%20specific%20interfaces%2C%20methods%2C%20parameters%2C%20procedures%2C%20and%20functions%2C%20as%20required%2C%20to%20support%20technical%20solutions%2C%20serving%20as%20an%20escalation%20point%20for%20complex%20or%20unresolved%20issues%20related%20to%20requirements%20translation.%0A%20As%20part%20of%20the%20IT%20Engineering%20job%20family%2C%20this%20position%20is%20responsible%20for%20leveraging%20DEVOPS%2C%20and%20both%20Waterfall%20and%20Agile%20practices%2C%20to%20design%2C%20develop%2C%20and%20deliver%20resilient%2C%20secure%2C%20multi-channel%2C%20high-volume%2C%20high-transaction%2C%20on/off-premise%2C%20cloud-based%20solutions.%0A%20%20Knowledge%2C%20Skills%20and%20Abilities%3A%20%28Core%29%0A%20%20%20Ambiguity/Uncertainty%20Management%0A%20Attention%20to%20Detail%0A%20Business%20Knowledge%0A%20Communication%0A%20Critical%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "65d555bb6e2b";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
