@@ -1,5 +1,21 @@
 [
 {
+"pid": "5c6d9532fec1",
+"title": "Pharmacy Operation Data Analyst Consultant, Rx",
+"company": "Kaiser Permanente",
+"location": "Downey, CA",
+"intern": false,
+"alerted_at": 1798660440.345293
+},
+{
+"pid": "be7d09280032",
+"title": "Senior Epidemiologist, IBD/Inflammation, Real World Evidence (FSP Sponsor Dedicated)",
+"company": "IQVIA",
+"location": "Durham, NC",
+"intern": false,
+"alerted_at": 1798660440.345293
+},
+{
 "pid": "85cb5f669101",
 "title": "Epic Security & Interoperability Analyst",
 "company": "ChristianaCare",
