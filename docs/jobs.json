@@ -1,5 +1,21 @@
 [
 {
+"pid": "65c399420267",
+"title": "Medical Informatics Analyst, Consultant",
+"company": "Ascendiun",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1798741200.163319
+},
+{
+"pid": "a9bd09cf8b21",
+"title": "Senior Clinical Informatics Specialist",
+"company": "IDR, Inc.",
+"location": "King of Prussia, PA",
+"intern": false,
+"alerted_at": 1798741200.163319
+},
+{
 "pid": "e6b60287e2d2",
 "title": "Data Analyst I - CETCE",
 "company": "The Henry M. Jackson Foundation for the Advancement of Military Medicine",
