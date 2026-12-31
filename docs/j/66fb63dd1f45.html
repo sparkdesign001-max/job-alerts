@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Data Scientist - Collaborative Computational Biology at Seattle Children&#x27;s</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Data Scientist - Collaborative Computational Biology</h1>
+<p class="meta">Seattle Children&#x27;s &middot; Seattle, WA &middot; via LinkedIn &middot; alerted Dec 31, 2026, 6:48 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4507594016/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">The Ben Towne Center for Childhood Cancer and Blood Disorders Research at Seattle Children&#x27;s Research Institute seeks a Data Scientist to be a computational partner for cancer and blood-disorder labs across the center. You will design and carry out analyses of real experimental data, including multi-batch single-cell studies, patient-derived models, functional screens and clinical samples, and work directly with the biologists and clinicians who generated it.
+The work needs rigor and judgment more than new algorithms. You will run 2 to 3 collaborations at a time, scoped with Dr. Mohammadi and Dr. Carlson, and grow toward leading projects independently. You will be an author on the papers your work supports and contribute analysis plans and preliminary data to grants.
+This is an in-person position. You will work on site with Dr. Mohammadi&#x27;s lab, Dr. Carlson&#x27;s Bioinformatics unit and collaborating labs. About 10% of your time goes to weekly drop-in office hours and training. Office hours are set times when students, fellows and staff can stop by with analysis questions. They are one of the fastest ways to build your own skills.
+ Responsibilities
+   Carry out the computational side of collaborative projects, from data QC through analysis, figures and methods sections.
+ Select, adapt and combine established statistical and machine-learning methods, and explain the choices to collaborators.
+ Co-author manuscripts; write analysis plans and preliminary data for grant applications.
+ Hold weekly drop-in office hours and help train students, fellows and staff.
+ Build reusable, documented, version-controlled workflows, in step with the center&#x27;s shared bioinformatics infrastructure.
+  Required Education And Experience
+ Bachelor’s degree or higher in a STEM or relevant analytical field that demonstrates analytical and technical competency and 2+ years as a Data Analyst using data science tools and methods OR a Master&#x27;s in a STEM or relevant analytical field that demonstrates analytical and technical competency with evidence of work or applied research experience using data science tools and methods.
+Experience with statistics as well as machine learning/data mining/etc.
+Experience developing and using statistical models and algorithms.
+Intermediate or higher experience in least one major data science language (e.g., R, Python).
+Experience in use of data visualization tools and methods.
+Experience working with source control tools and version management.
+Experience in data extraction using at least one data manipulation language/package(e.g., SQL, R-dplyr, SAS DATA step, Python-pandas).
+Experience as a member of a delivery team supporting integrated data science products and solutions for a wide range of customer groups.
+ Required Credentials
+ N/A.
+ Preferred
+   PhD in a quantitative field (statistics, computer science, computational biology, physics or similar), or a biology PhD with substantial quantitative training. Or an MS with at least 5 years of genomic data analysis experience.
+ At least 1 year of post-PhD experience analyzing genomic data.
+ A solid foundation in statistics and modeling.
+ At least one publication with a substantial computational contribution.
+ R and/or Python, Linux, HPC, Git.
+ Clear written and spoken communication, including with non-quantitative
+ audiences.
+  Cancer genomics, hematopoiesis, single-cell or spatial data.
+ Experience working directly with experimental or clinical collaborators.
+  Compensation Range
+ $110,122.00 - $165,182.00 per year
+ Salary Information
+ This compensation range was calculated based on full-time employment (2080 hours worked per calendar year). Offers are determined by multiple factors including equity, skills, experience, and expertise, and may vary within the range provided.
+ Disclaimer for Out of State Applicants
+ This compensation range is specific to Seattle, positions located outside of Seattle may be compensated differently depending on various factors .
+  Benefits Information
+ Seattle Children’s offers a generous benefit package, including medical, dental, and vision plans, 403(b), life insurance, paid time off, tuition reimbursement, and more. Additional details on our benefits can be found on our website www.seattlechildrens.org/careers/benefits.
+ About Us
+  Hope. Care. Cure. These three simple words capture what we do at Seattle Children’s – to help every child live the healthiest and most fulfilling life possible. Are you ready to engage with a mission-driven organization that is life-changing to many, and touches the hearts of all? #HOPECARECURE
+ Our founding promise to the community is as valid today as it was over a century ago: we will care for all children in our region, regardless of the families’ ability to pay. Together, we deliver superior patient care, advance new discoveries and treatments through pediatric research, and serve as the pediatric and adolescent, academic medical center for Washington, Alaska, Montana and Idaho – the largest region of any children’s hospital in the country.
+U.S. News &amp; World Report consistently ranks Seattle Children’s among the nation’s best children’s hospitals. For more than a decade, Seattle Children’s has been nationally recognized in key specialty areas. We are honored to be one of the nation’s very best places to care for children and the top-ranked pediatric hospital in Washington and the Pacific Northwest.
+As a Magnet designated institution, we recognize the importance of hiring and developing great talent to provide best-in-class care to the patients and families we serve. Our organizational DNA takes form in our core values: Compassion, Excellence, Integrity, Collaboration, Equity and Innovation. Whether it’s delivering frontline care to our patients in a kind and caring manner, practicing the highest standards of quality and safety, or being relentlessly curious as we work towards eradicating childhood diseases, these values are the fabric of our culture and community. The future starts here.
+ Our Commitment 
+ Seattle Children’s welcomes people of all experiences, backgrounds, and thoughts as this is what drives our spirit of inquiry and allows us to better connect with our patients and families. Our organization recruits, employs, trains, compensates, and promotes based on merit without regard to race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.
+The people who work at Seattle Children’s are members of a community that seeks to respect and celebrate all the qualities that make each of us unique. Each of us is empowered to be ourselves.
+Seattle Children’s is proud to be an Equal Opportunity Workplace and Affirmative Action Employer.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Data Scientist - Collaborative Computational Biology\nCompany: Seattle Children's\nLocation: Seattle, WA\nLink: https://www.linkedin.com/jobs/view/4507594016/\n\nJob description:\nThe Ben Towne Center for Childhood Cancer and Blood Disorders Research at Seattle Children's Research Institute seeks a Data Scientist to be a computational partner for cancer and blood-disorder labs across the center. You will design and carry out analyses of real experimental data, including multi-batch single-cell studies, patient-derived models, functional screens and clinical samples, and work directly with the biologists and clinicians who generated it.\nThe work needs rigor and judgment more than new algorithms. You will run 2 to 3 collaborations at a time, scoped with Dr. Mohammadi and Dr. Carlson, and grow toward leading projects independently. You will be an author on the papers your work supports and contribute analysis plans and preliminary data to grants.\nThis is an in-person position. You will work on site with Dr. Mohammadi's lab, Dr. Carlson's Bioinformatics unit and collaborating labs. About 10% of your time goes to weekly drop-in office hours and training. Office hours are set times when students, fellows and staff can stop by with analysis questions. They are one of the fastest ways to build your own skills.\n Responsibilities\n   Carry out the computational side of collaborative projects, from data QC through analysis, figures and methods sections.\n Select, adapt and combine established statistical and machine-learning methods, and explain the choices to collaborators.\n Co-author manuscripts; write analysis plans and preliminary data for grant applications.\n Hold weekly drop-in office hours and help train students, fellows and staff.\n Build reusable, documented, version-controlled workflows, in step with the center's shared bioinformatics infrastructure.\n  Required Education And Experience\n Bachelor\u2019s degree or higher in a STEM or relevant analytical field that demonstrates analytical and technical competency and 2+ years as a Data Analyst using data science tools and methods OR a Master's in a STEM or relevant analytical field that demonstrates analytical and technical competency with evidence of work or applied research experience using data science tools and methods.\nExperience with statistics as well as machine learning/data mining/etc.\nExperience developing and using statistical models and algorithms.\nIntermediate or higher experience in least one major data science language (e.g., R, Python).\nExperience in use of data visualization tools and methods.\nExperience working with source control tools and version management.\nExperience in data extraction using at least one data manipulation language/package(e.g., SQL, R-dplyr, SAS DATA step, Python-pandas).\nExperience as a member of a delivery team supporting integrated data science products and solutions for a wide range of customer groups.\n Required Credentials\n N/A.\n Preferred\n   PhD in a quantitative field (statistics, computer science, computational biology, physics or similar), or a biology PhD with substantial quantitative training. Or an MS with at least 5 years of genomic data analysis experience.\n At least 1 year of post-PhD experience analyzing genomic data.\n A solid foundation in statistics and modeling.\n At least one publication with a substantial computational contribution.\n R and/or Python, Linux, HPC, Git.\n Clear written and spoken communication, including with non-quantitative\n audiences.\n  Cancer genomics, hematopoiesis, single-cell or spatial data.\n Experience working directly with experimental or clinical collaborators.\n  Compensation Range\n $110,122.00 - $165,182.00 per year\n Salary Information\n This compensation range was calculated based on full-time employment (2080 hours worked per calendar year). Offers are determined by multiple factors including equity, skills, experience, and expertise, and may vary within the range provided.\n Disclaimer for Out of State Applicants\n This compensation range is specific to Seattle, positions located outside of Seattle may be compensated differently depending on various factors .\n  Benefits Information\n Seattle Children\u2019s offers a generous benefit package, including medical, dental, and vision plans, 403(b), life insurance, paid time off, tuition reimbursement, and more. Additional details on our benefits can be found on our website www.seattlechildrens.org/careers/benefits.\n About Us\n  Hope. Care. Cure. These three simple words capture what we do at Seattle Children\u2019s \u2013 to help every child live the healthiest and most fulfilling life possible. Are you ready to engage with a mission-driven organization that is life-changing to many, and touches the hearts of all? #HOPECARECURE\n Our founding promise to the community is as valid today as it was over a century ago: we will care for all children in our region, regardless of the families\u2019 ability to pay. Together, we deliver superior patient care, advance new discoveries and treatments through pediatric research, and serve as the pediatric and adolescent, academic medical center for Washington, Alaska, Montana and Idaho \u2013 the largest region of any children\u2019s hospital in the country.\nU.S. News & World Report consistently ranks Seattle Children\u2019s among the nation\u2019s best children\u2019s hospitals. For more than a decade, Seattle Children\u2019s has been nationally recognized in key specialty areas. We are honored to be one of the nation\u2019s very best places to care for children and the top-ranked pediatric hospital in Washington and the Pacific Northwest.\nAs a Magnet designated institution, we recognize the importance of hiring and developing great talent to provide best-in-class care to the patients and families we serve. Our organizational DNA takes form in our core values: Compassion, Excellence, Integrity, Collaboration, Equity and Innovation. Whether it\u2019s delivering frontline care to our patients in a kind and caring manner, practicing the highest standards of quality and safety, or being relentlessly curious as we work towards eradicating childhood diseases, these values are the fabric of our culture and community. The future starts here.\n Our Commitment \n Seattle Children\u2019s welcomes people of all experiences, backgrounds, and thoughts as this is what drives our spirit of inquiry and allows us to better connect with our patients and families. Our organization recruits, employs, trains, compensates, and promotes based on merit without regard to race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.\nThe people who work at Seattle Children\u2019s are members of a community that seeks to respect and celebrate all the qualities that make each of us unique. Each of us is empowered to be ourselves.\nSeattle Children\u2019s is proud to be an Equal Opportunity Workplace and Affirmative Action Employer.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Data%20Scientist%20-%20Collaborative%20Computational%20Biology%0ACompany%3A%20Seattle%20Children%27s%0ALocation%3A%20Seattle%2C%20WA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4507594016/%0A%0AJob%20description%3A%0AThe%20Ben%20Towne%20Center%20for%20Childhood%20Cancer%20and%20Blood%20Disorders%20Research%20at%20Seattle%20Children%27s%20Research%20Institute%20seeks%20a%20Data%20Scientist%20to%20be%20a%20computational%20partner%20for%20cancer%20and%20blood-disorder%20labs%20across%20the%20center.%20You%20will%20design%20and%20carry%20out%20analyses%20of%20real%20experimental%20data%2C%20including%20multi-batch%20single-cell%20studies%2C%20patient-derived%20models%2C%20functional%20screens%20and%20clinical%20samples%2C%20and%20work%20directly%20with%20the%20biologists%20and%20clinicians%20who%20generated%20it.%0AThe%20work%20needs%20rigor%20and%20judgment%20more%20than%20new%20algorithms.%20You%20will%20run%202%20to%203%20collaborations%20at%20a%20time%2C%20scoped%20with%20Dr.%20Mohammadi%20and%20Dr.%20Carlson%2C%20and%20grow%20toward%20leading%20projects%20independently.%20You%20will%20be%20an%20author%20on%20the%20papers%20your%20work%20supports%20and%20contribute%20analysis%20plans%20and%20preliminary%20data%20to%20grants.%0AThis%20is%20an%20in-person%20position.%20You%20will%20work%20on%20site%20with%20Dr.%20Mohammadi%27s%20lab%2C%20Dr.%20Carlson%27s%20Bioinformatics%20unit%20and%20collaborating%20labs.%20About%2010%25%20of%20your%20time%20goes%20to%20weekly%20drop-in%20office%20hours%20and%20training.%20Office%20hours%20are%20set%20times%20when%20students%2C%20fellows%20and%20staff%20can%20stop%20by%20with%20analysis%20questions.%20They%20are%20one%20of%20the%20fastest%20ways%20to%20build%20your%20own%20skills.%0A%20Responsibilities%0A%20%20%20Carry%20out%20the%20computational%20side%20of%20collaborative%20projects%2C%20from%20data%20QC%20through%20analysis%2C%20figures%20and%20methods%20sections.%0A%20Select%2C%20adapt%20and%20combine%20established%20statistical%20and%20machine-learning%20methods%2C%20and%20explain%20the%20choices%20to%20collaborators.%0A%20Co-author%20manuscripts%3B%20write%20analysis%20plans%20and%20preliminary%20data%20for%20grant%20applications.%0A%20Hold%20weekly%20drop-in%20office%20hours%20and%20help%20train%20students%2C%20fellows%20and%20staff.%0A%20Build%20reusable%2C%20documented%2C%20version-controlled%20workflows%2C%20in%20step%20with%20the%20center%27s%20shared%20bioinformatics%20infrastructure.%0A%20%20Required%20Education%20And%20Experience%0A%20Bachelor%E2%80%99s%20degree%20or%20higher%20in%20a%20STEM%20or%20relevant%20analytical%20field%20that%20demonstrates%20analytical%20and%20technical%20competency%20and%202%2B%20years%20as%20a%20Data%20Analyst%20using%20data%20science%20tools%20and%20methods%20OR%20a%20Master%27s%20in%20a%20STEM%20or%20relevant%20analytical%20field%20that%20demonstrates%20analytical%20and%20technical%20competency%20with%20evidence%20of%20work%20or%20applied%20research%20experience%20using%20data%20science%20tools%20and%20methods.%0AExperience%20with%20statistics%20as%20well%20as%20machine%20learning/data%20mining/etc.%0AExperience%20developing%20and%20using%20statistical%20models%20and%20algorithms.%0AIntermediate%20or%20higher%20experience%20in%20least%20one%20major%20data%20science%20language%20%28e.g.%2C%20R%2C%20Python%29.%0AExperience%20in%20use%20of%20data%20visualization%20tools%20and%20methods.%0AExperience%20working%20with%20source%20control%20tools%20and%20version%20management.%0AExperience%20in%20data%20extraction%20using%20at%20least%20one%20data%20manipulation%20language/package%28e.g.%2C%20SQL%2C%20R-dplyr%2C%20SAS%20DATA%20step%2C%20Python-pandas%29.%0AExperience%20as%20a%20member%20of%20a%20delivery%20team%20supporting%20integrated%20data%20science%20products%20and%20solutions%20for%20a%20wide%20range%20of%20customer%20groups.%0A%20Required%20Credentials%0A%20N/A.%0A%20Preferred%0A%20%20%20PhD%20in%20a%20quantitative%20field%20%28statistics%2C%20computer%20science%2C%20computational%20biology%2C%20physics%20or%20similar%29%2C%20or%20a%20biology%20PhD%20with%20substantial%20quantitative%20training.%20Or%20an%20MS%20with%20at%20least%205%20years%20of%20genomic%20data%20analysis%20experience.%0A%20At%20least%201%20year%20of%20post-PhD%20experience%20analyzing%20genomic%20data.%0A%20A%20solid%20foundation%20in%20statistics%20and%20modeling.%0A%20At%20least%20one%20publication%20with%20a%20substantial%20computational%20contribution.%0A%20R%20and/or%20Python%2C%20Linux%2C%20HPC%2C%20Git.%0A%20Clear%20written%20and%20spoken%20communication%2C%20including%20with%20non-quantitative%0A%20audiences.%0A%20%20Cancer%20genomics%2C%20hematopoiesis%2C%20single-cell%20or%20spatial%20data.%0A%20Experience%20working%20directly%20with%20experimental%20or%20clinical%20collaborators.%0A%20%20Compensation%20Range%0A%20%24110%2C122.00%20-%20%24165%2C182.00%20per%20year%0A%20Salary%20Information%0A%20This%20compensation%20range%20was%20calculated%20based%20on%20full-time%20employment%20%282080%20hours%20worked%20per%20calendar%20year%29.%20Offers%20are%20determined%20by%20multiple%20factors%20including%20equity%2C%20skills%2C%20experience%2C%20and%20expertise%2C%20and%20may%20vary%20within%20the%20range%20provided.%0A%20Disclaimer%20for%20Out%20of%20State%20Applicants%0A%20This%20compensation%20range%20is%20specific%20to%20Seattle%2C%20positions%20located%20outside%20of%20Seattle%20may%20be%20compensated%20differently%20depending%20on%20various%20factors%20.%0A%20%20Benefits%20Information%0A%20Seattle%20Children%E2%80%99s%20offers%20a%20generous%20benefit%20package%2C%20including%20medical%2C%20dental%2C%20and%20vision%20plans%2C%20403%28b%29%2C%20life%20insurance%2C%20paid%20time%20off%2C%20tuition%20reimbursement%2C%20and%20more.%20Additional%20details%20on%20our%20benefits%20can%20be%20found%20on%20our%20website%20www.seattlechildrens.org/careers/benefits.%0A%20About%20Us%0A%20%20Hope.%20Care.%20Cure.%20These%20three%20simple%20words%20capture%20what%20we%20do%20at%20Seattle%20Children%E2%80%99s%20%E2%80%93%20to%20help%20every%20child%20live%20the%20healthiest%20and%20most%20fulfilling%20life%20possible.%20Are%20you%20ready%20to%20engage%20with%20a%20mission-driven%20organization%20that%20is%20life-changing%20to%20many%2C%20and%20touches%20the%20hearts%20of%20all%3F%20%23HOPECARECURE%0A%20Our%20founding%20promise%20to%20the%20community%20is%20as%20valid%20today%20as%20it%20was%20over%20a%20century%20ago%3A%20we%20will%20care%20for%20all%20children%20in%20our%20region%2C%20regardless%20of%20the%20families%E2%80%99%20ability%20to%20pay.%20Together%2C%20we%20deliver%20superior%20patient%20care%2C%20advance%20new%20discoveries%20and%20treatments%20through%20pediatric%20research%2C%20and%20serve%20as%20the%20pediatric%20and%20adolescent%2C%20academic%20medical%20center%20for%20Washington%2C%20Alaska%2C%20Montana%20and%20Idaho%20%E2%80%93%20the%20largest%20region%20of%20any%20children%E2%80%99s%20hospital%20in%20the%20country.%0AU.S.%20News%20%26%20World%20Report%20consistently%20ranks%20Seattle%20Children%E2%80%99s%20among%20the%20nation%E2%80%99s%20best%20children%E2%80%99s%20hospitals.%20For%20more%20than%20a%20decade%2C%20Seattle%20Children%E2%80%99s%20has%20been%20nationally%20recognized%20in%20key%20specialty%20areas.%20We%20are%20honored%20to%20be%20one%20of%20the%20nation%E2%80%99s%20very%20best%20places%20to%20care%20for%20children%20and%20the%20top-ranked%20pediatric%20hospital%20in%20Washington%20and%20the%20Pacific%20Northwest.%0AAs%20a%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "66fb63dd1f45";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>

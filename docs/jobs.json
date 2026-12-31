@@ -1,5 +1,61 @@
 [
 {
+"pid": "6c271f79dae1",
+"title": "BI Data Analyst, Information Systems",
+"company": "Rady Children's Hospital-San Diego",
+"location": "Orange, CA",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "66fb63dd1f45",
+"title": "Data Scientist - Collaborative Computational Biology",
+"company": "Seattle Children's",
+"location": "Seattle, WA",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "f44d093143e1",
+"title": "Data Analyst",
+"company": "RVO Health",
+"location": "Charlotte, NC",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "df52c7fcb5be",
+"title": "Data Scientist",
+"company": "Morehouse School of Medicine",
+"location": "Atlanta Metropolitan Area",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "b6900c83bafa",
+"title": "Research Biostatistician, Immigrant Health and Cancer Disparities",
+"company": "Memorial Sloan Kettering Cancer Center",
+"location": "New York, NY",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "951976c8df36",
+"title": "Clinical Data Monitor I - Hybrid",
+"company": "Caris Life Sciences",
+"location": "Irving, TX",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
+"pid": "e6cf6890af62",
+"title": "Clinical Research Data Specialist I - Heart Institute - Chugh Team",
+"company": "Cedars-Sinai",
+"location": "Los Angeles, CA",
+"intern": false,
+"alerted_at": 1798717718.6698258
+},
+{
 "pid": "85aab0afc83c",
 "title": "Data & Analytics Engineer",
 "company": "Reema Health",
