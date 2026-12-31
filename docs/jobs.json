@@ -1,5 +1,29 @@
 [
 {
+"pid": "1525ff55bf85",
+"title": "Senior Data Scientist, AI",
+"company": "Baylor Scott & White Health",
+"location": "United States",
+"intern": false,
+"alerted_at": 1798744309.5192754
+},
+{
+"pid": "9a65f850aa43",
+"title": "Data Scientist I",
+"company": "Centene Corporation",
+"location": "Florida, United States",
+"intern": false,
+"alerted_at": 1798744309.5192754
+},
+{
+"pid": "09b640df8a1a",
+"title": "Analytics Engineer II - Health Equity Analytics",
+"company": "Children's Health",
+"location": "Dallas, TX",
+"intern": false,
+"alerted_at": 1798744309.5192754
+},
+{
 "pid": "65c399420267",
 "title": "Medical Informatics Analyst, Consultant",
 "company": "Ascendiun",
