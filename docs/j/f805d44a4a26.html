@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Research Assistant III Non-Lab at Harvard Medical School</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e3e6eb;--accent:#c05a2b;--accent2:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}.meta{color:var(--muted);margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.primary{background:var(--accent);color:#fff}.secondary{background:var(--accent2);color:#fff}.ghost{background:#eef0f3;color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0;min-height:1.2em}
+.desc{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-wrap:break-word}
+.tag{display:inline-block;background:#fdf0e9;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+.setp{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.setp summary{cursor:pointer;color:var(--muted);font-size:.92rem}
+a.back{color:var(--muted);font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.applied{background:#e6f4ea;color:#1f7a3d}
+.appliedbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:10px 14px;background:#e6f4ea;border-radius:10px;color:#1f7a3d;font-weight:600}
+.appliedbar button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:0}
+tr.isapplied td a{color:var(--muted)}
+td a{color:var(--ink);font-weight:600;text-decoration:none}td a:hover{color:var(--accent2)}.small{color:var(--muted);font-size:.88rem}
+</style></head><body><main>
+<a class="back" href="../index.html">&larr; All recent jobs</a>
+<div class="card">
+<h1>Research Assistant III Non-Lab</h1>
+<p class="meta">Harvard Medical School &middot; Boston, MA &middot; via LinkedIn &middot; alerted Jan 01, 2027, 11:24 AM EST</p>
+<div class="btns">
+<button class="btn primary" id="tailor">Tailor resume in Claude</button>
+<a class="btn secondary" id="apply" href="https://www.linkedin.com/jobs/view/4492013756/" target="_blank" rel="noopener">Apply on LinkedIn</a>
+<button class="btn ghost" id="copy">Copy prompt</button>
+<button class="btn ghost" id="markapplied">Mark as applied</button>
+</div>
+<div class="appliedbar" id="appliedbar"><span id="appliedtext">&#10003; Applied</span>
+<button id="undoapplied">Not applied? Undo</button></div>
+<p class="hint" id="hint"></p>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(20,24,32,.55);align-items:center;justify-content:center;padding:16px;z-index:9">
+<div class="card" style="max-width:520px;width:100%">
+<h2 style="margin:0 0 10px;font-size:1.3rem">Tailor in your Claude project</h2>
+<p id="copyok" style="margin:0 0 10px;color:#1f7a3d;font-weight:600">&#10003; Prompt copied to your clipboard.</p>
+<p id="copyfail" style="display:none;margin:0 0 10px;color:#b3261e;font-weight:600">Couldn't copy automatically. Press Ctrl+C or Cmd+C now to copy the selected text below.</p>
+<ol style="margin:0 0 14px;padding-left:20px"><li>Click <b>Open my Claude project</b>.</li>
+<li>Click the message box in the project and press <b id="key">Ctrl+V</b>.</li>
+<li>Press Enter. Claude uses the resume saved in the project.</li></ol>
+<textarea id="prompttext" readonly style="width:100%;height:90px;font-size:.8rem;border:1px solid #ccd;border-radius:8px;padding:8px"></textarea>
+<div class="btns" style="margin-top:12px"><button class="btn primary" id="goproj">Open my Claude project</button>
+<button class="btn ghost" id="goquick">New chat with prompt filled in instead</button>
+<button class="btn ghost" id="closemodal">Cancel</button></div>
+<p class="small" style="margin:8px 0 0">Claude can't fill in a project chat from a link, so the paste step is needed there. "New chat" fills the prompt for you, but you'll need to attach the resume.</p>
+</div></div>
+<div class="desc">Company Description
+ By working at Harvard University, you join a vibrant community that advances Harvard&#x27;s world-changing mission in meaningful ways, inspires innovation and collaboration, and builds skills and expertise. We are dedicated to creating a diverse and welcoming environment where everyone can thrive.
+ Why join Harvard Medical School?
+ Harvard Medical School&#x27;s mission is to nurture a diverse, inclusive community dedicated to alleviating suffering and improving health and well-being for all through excellence in teaching and learning, discovery and scholarship, and service and leadership.
+You’ll be at the heart of biomedical discovery, education, and innovation, working alongside world-renowned faculty and a community dedicated to improving human health. This is more than a job - it’s an opportunity to shape the future of medicine.
+ Job Description
+ The Research Assistant will support two senior faculty members, Dr. Bruce Landon and Dr. Michael McWilliams, who are professors in the Department of Health Care Policy at Harvard Medical School, on daily operations of research projects in the field of health services research, including topics that are highly relevant to U.S. health care policy. Current projects focus on the economics of the Medicare program, including the role of private Medicare plans and Accountable Care Organizations, payment system design, risk adjustment, quality of care including the provision of low value care, and international comparisons of medical care.
+ Job-Specific Responsibilities:
+   The most important tasks of the Research Assistant will be to assist with carrying out and coordinating research projects, with a primary emphasis on working with large databases such as Medicare claims to execute analyses. 
+ This work will involve developing data files that can be analyzed (i.e., “cleaning the data”) as well as using statistical programming to analyze the data (with supervision from the PIs). Thus, a strong background in statistical programming is preferred. 
+ The Research Assistant is expected to have strong critical thinking and excellent writing skills to assist with drafting of manuscripts, presentations, and grant proposals. 
+ The Research Assistant will also participate in team meetings, conduct literature reviews, and assist with IRB, data use applications, and progress reports. 
+ This position is ideal for candidates with an interest in economics and/or health policy and who have plans for future doctoral studies. 
+  Please include a cover letter describing your interest in the position, your familiarity with statistical programming software such as Stata, R, Python, or SAS, and any prior experience as a research assistant or with independent research projects (such as a thesis). Be sure to highlight the quantitative analysis tasks you performed in these roles.
+  Qualifications
+  Basic Qualifications: 
+   Two or more years of related research experience. Higher education may count towards years of experience. 
+ Applicants should have proficiency in using statistical software packages such as Stata, R, Python and/or SAS. 
+  Additional Qualifications and Skills: 
+   BA or BS in economics, statistics, public policy with a quantitative focus, or related field. 
+ Must demonstrate interest, experience, or background in the areas of health services research. 
+ Must be proficient with standard computer software such as Word, Excel, and PowerPoint. 
+ Proficiency in LaTeX encouraged. 
+ Must be willing to learn other software as needed. 
+ Independent judgment, patience, and excellent communication skills are required to respond efficiently to varied/complex tasks. 
+ Organization and attention to detail is a must. 
+ Flexibility and the ability to work with a team are essential. 
+ Must be able to maintain a calm and cooperative attitude during periods of increased activity. 
+ Additional Information
+  Term: This is a 1-year term position from the date of hire, with the possibility of extension, contingent upon work performance and continued funding to support the position. 
+ Standard Hours/Schedule: 35 hrs. per week | Monday - Friday | 9:00 am - 5:00 pm. 
+ Anticipated start date: July, 2027. 
+ Visa Sponsorship Information: Harvard University is unable to provide visa sponsorship for this position. 
+ Pre-Employment Screening: Identity, Criminal. 
+ Interview Format: All interviews will be conducted remotely using a video conferencing platform. 
+ Staying Informed About Your Application: Due to the high volume of applications, we may not always be able to reach out right away, but you can track your status anytime through the Careers@Harvard portal. 
+  Work Format Details
+ This position has been determined by school or unit leaders that some of the duties and responsibilities can be effectively performed at a non-Harvard location. The work schedule and location will be set by the department at its discretion and based upon operational needs. When not working at a Harvard or Harvard-designated location, employees in hybrid positions must work in a Harvard registered state in compliance with the University’s Policy on Employment Outside of Massachusetts. Additional details will be discussed during the interview process. Certain visa types and funding sources may limit work location. Individuals must meet work location sponsorship requirements prior to employment.
+ Salary Grade and Ranges
+ This position is salary grade level 054. Please visit  Harvard&#x27;s Salary Ranges  to view the corresponding salary range and related information.
+ Benefits
+ Harvard offers a comprehensive benefits package that is designed to support a healthy work-life balance and your physical, mental and financial wellbeing. Because here, you are what matters. Our benefits include, but are not limited to:
+  Generous paid time off including parental leave 
+ Medical, dental, and vision health insurance coverage starting on day one 
+ Retirement plans with university contributions 
+ Wellbeing and mental health resources 
+ Support for families and caregivers 
+ Professional development opportunities including tuition assistance and reimbursement 
+ Commuter benefits, discounts and campus perks 
+ Learn more about these and additional benefits on our Benefits &amp; Wellbeing Page.
+ EEO/Non-Discrimination Commitment Statement
+ Harvard University is committed to equal opportunity and non-discrimination. We seek talent from all parts of society and the world, and we strive to ensure everyone at Harvard thrives. Our differences help our community advance Harvard&#x27;s academic purposes.
+Harvard has an equal employment opportunity policy that outlines our commitment to prohibiting discrimination on the basis of race, ethnicity, color, national origin, sex, sexual orientation, gender identity, veteran status, religion, disability, or any other characteristic protected by law or identified in the university&#x27;s non-discrimination policy. Harvard&#x27;s equal employment opportunity policy and non-discrimination policy help all community members participate fully in work and campus life free from harassment and discrimination.</div>
+<details class="setp"><summary id="setsum">Set my Claude project for this browser</summary>
+<p class="small">Paste the link of your "Job applications" project in Claude (it starts with https://claude.ai/project/). It's saved only in this browser, so each laptop opens its own Claude.</p>
+<input id="projurl" type="url" placeholder="https://claude.ai/project/..." style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="saveproj">Save</button><button class="btn ghost" id="clearproj">Clear</button></div>
+<p class="hint" id="projmsg"></p></details>
+<details class="setp"><summary>Share the applied list between laptops</summary>
+<p class="small" id="syncstate"></p>
+<p class="small">One-time setup on each laptop, using the same key on both: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Job%20alerts%20applied%20list" target="_blank" rel="noopener">create a GitHub key</a> with only the "gist" box ticked (pick "No expiration"), copy it and paste it here. The list is kept in a secret gist on that GitHub account, and the key is saved only in this browser.</p>
+<input id="synctoken" type="password" placeholder="ghp_..." autocomplete="off" style="width:100%;padding:10px;border:1px solid #ccd;border-radius:8px;font-size:1rem">
+<div class="btns" style="margin-top:8px"><button class="btn ghost" id="savesync">Save</button><button class="btn ghost" id="clearsync">Turn off sync</button></div>
+<p class="hint" id="syncmsg"></p></details>
+</div>
+<script>
+const D = {"prompt": "Act as a senior healthcare recruiter, ATS optimization specialist and resume writer. Tailor my resume to the job below so it gives me the best truthful chance of an interview.\n\nSource: my original .docx in this project's files. If you can't access it, stop and ask me to attach it. Never rebuild my resume from memory or earlier chats.\n\n1. Truthfulness (most important)\nMy resume is the only source of truth. You may reword, condense, reorder and re-emphasize what is there, and use the posting's terms where they truthfully describe my work. Do NOT add or exaggerate any skill, tool, certification, responsibility, project, employer, date or metric, and keep every number, date and identifier exactly as written. Don't present coursework or brief exposure as hands-on professional experience. Every line must be defensible in an interview.\n\n2. Analyze the job first\nFrom the description, find the 15 most important ATS keywords (skills, tools, domain terms, responsibilities), ranked by importance, plus what the organization actually needs (its focus, data, systems, patients or customers). Classify each keyword: direct match, equivalent match, partial match, or missing. Use the posting's exact wording wherever my resume supports it.\n\n3. Align with the role and the organization\nMake the link between my real experience and their needs obvious. Examples of emphasis (not permission to add anything): for an EHR or clinical data role, lead with my EHR and clinical data work; for a research or real-world data role, lead with OMOP, cohort building and SQL/Python/R analysis; for an interoperability role, lead with FHIR and data integration; for a reporting role, lead with Power BI/Tableau dashboards and stakeholder reporting.\n\n4. Summary: rewrite it in 2-3 lines around the job title and its top supported keywords. Natural and specific, no buzzwords.\n\n5. Experience: keep employers and dates exactly as written. Put the most relevant bullet first under each role, at most 5 bullets per role, cut repetition, and keep bullets concise (about 2 lines each). Job titles: small tweaks are allowed when they make sense, such as matching the posting's wording or adding an accurate descriptor (e.g. \"Research Assistant, Health Informatics\"), but the title must still truthfully reflect my actual role and level: no seniority bumps and no new or different role.\n\n6. Projects: put the projects closest to this job first and make their relevance explicit. Never imply I worked for this employer or used its internal systems.\n\n7. Skills: keep my categories, put the matching skills first, use the posting's exact names when accurate, never add unsupported keywords.\n\n8. Length and style: keep the SAME page count as my original (don't pad or overflow). Shorten by rewriting, not by shrinking fonts, margins or spacing. Write like an experienced health data professional, not like AI: clear, direct, strong varied verbs, no keyword stuffing.\n\n9. Formatting: edit a copy of my original .docx itself (change only the text inside the existing paragraphs and runs). Keep fonts, sizes, bold/italics, margins, spacing, bullets, indentation, tabs, alignment, headings, tables, headers and footers. Generate the PDF from that final .docx.\n\n10. Checks before delivery (only say a check passed if you actually did it): same page count as the original; render and look at every page; nothing cut off, overlapping or accidentally removed; all numbers, employers and dates unchanged; PDF matches the .docx. If anything is broken, fix it and regenerate.\n\nDeliver, in this order:\n1. Tailored resume as a downloadable PDF.\n2. The edited .docx.\n3. ATS keyword table for the 15 keywords: Keyword | Original resume | Tailored resume (match / partial / no match). Count only direct and equivalent matches as covered, and report coverage before and after (e.g. \"6/15 before, 11/15 after\"), plus important keywords I still can't claim. Be honest.\n4. Requirements I meet (with the supporting experience), partially meet, and don't meet, flagging any must-have that could screen me out.\n5. Job titles changed: each original next to its new version, so I can confirm. Say \"none\" if none changed.\n6. Results of the checks above.\n\nJob: Research Assistant III Non-Lab\nCompany: Harvard Medical School\nLocation: Boston, MA\nLink: https://www.linkedin.com/jobs/view/4492013756/\n\nJob description:\nCompany Description\n By working at Harvard University, you join a vibrant community that advances Harvard's world-changing mission in meaningful ways, inspires innovation and collaboration, and builds skills and expertise. We are dedicated to creating a diverse and welcoming environment where everyone can thrive.\n Why join Harvard Medical School?\n Harvard Medical School's mission is to nurture a diverse, inclusive community dedicated to alleviating suffering and improving health and well-being for all through excellence in teaching and learning, discovery and scholarship, and service and leadership.\nYou\u2019ll be at the heart of biomedical discovery, education, and innovation, working alongside world-renowned faculty and a community dedicated to improving human health. This is more than a job - it\u2019s an opportunity to shape the future of medicine.\n Job Description\n The Research Assistant will support two senior faculty members, Dr. Bruce Landon and Dr. Michael McWilliams, who are professors in the Department of Health Care Policy at Harvard Medical School, on daily operations of research projects in the field of health services research, including topics that are highly relevant to U.S. health care policy. Current projects focus on the economics of the Medicare program, including the role of private Medicare plans and Accountable Care Organizations, payment system design, risk adjustment, quality of care including the provision of low value care, and international comparisons of medical care.\n Job-Specific Responsibilities:\n   The most important tasks of the Research Assistant will be to assist with carrying out and coordinating research projects, with a primary emphasis on working with large databases such as Medicare claims to execute analyses. \n This work will involve developing data files that can be analyzed (i.e., \u201ccleaning the data\u201d) as well as using statistical programming to analyze the data (with supervision from the PIs). Thus, a strong background in statistical programming is preferred. \n The Research Assistant is expected to have strong critical thinking and excellent writing skills to assist with drafting of manuscripts, presentations, and grant proposals. \n The Research Assistant will also participate in team meetings, conduct literature reviews, and assist with IRB, data use applications, and progress reports. \n This position is ideal for candidates with an interest in economics and/or health policy and who have plans for future doctoral studies. \n  Please include a cover letter describing your interest in the position, your familiarity with statistical programming software such as Stata, R, Python, or SAS, and any prior experience as a research assistant or with independent research projects (such as a thesis). Be sure to highlight the quantitative analysis tasks you performed in these roles.\n  Qualifications\n  Basic Qualifications: \n   Two or more years of related research experience. Higher education may count towards years of experience. \n Applicants should have proficiency in using statistical software packages such as Stata, R, Python and/or SAS. \n  Additional Qualifications and Skills: \n   BA or BS in economics, statistics, public policy with a quantitative focus, or related field. \n Must demonstrate interest, experience, or background in the areas of health services research. \n Must be proficient with standard computer software such as Word, Excel, and PowerPoint. \n Proficiency in LaTeX encouraged. \n Must be willing to learn other software as needed. \n Independent judgment, patience, and excellent communication skills are required to respond efficiently to varied/complex tasks. \n Organization and attention to detail is a must. \n Flexibility and the ability to work with a team are essential. \n Must be able to maintain a calm and cooperative attitude during periods of increased activity. \n Additional Information\n  Term: This is a 1-year term position from the date of hire, with the possibility of extension, contingent upon work performance and continued funding to support the position. \n Standard Hours/Schedule: 35 hrs. per week | Monday - Friday | 9:00 am - 5:00 pm. \n Anticipated start date: July, 2027. \n Visa Sponsorship Information: Harvard University is unable to provide visa sponsorship for this position. \n Pre-Employment Screening: Identity, Criminal. \n Interview Format: All interviews will be conducted remotely using a video conferencing platform. \n Staying Informed About Your Application: Due to the high volume of applications, we may not always be able to reach out right away, but you can track your status anytime through the Careers@Harvard portal. \n  Work Format Details\n This position has been determined by school or unit leaders that some of the duties and responsibilities can be effectively performed at a non-Harvard location. The work schedule and location will be set by the department at its discretion and based upon operational needs. When not working at a Harvard or Harvard-designated location, employees in hybrid positions must work in a Harvard registered state in compliance with the University\u2019s Policy on Employment Outside of Massachusetts. Additional details will be discussed during the interview process. Certain visa types and funding sources may limit work location. Individuals must meet work location sponsorship requirements prior to employment.\n Salary Grade and Ranges\n This position is salary grade level 054. Please visit\u202f Harvard's Salary Ranges\u202f to view the corresponding salary range and related information.\n Benefits\n Harvard offers a comprehensive benefits package that is designed to support a healthy work-life balance and your physical, mental and financial wellbeing. Because here, you are what matters. Our benefits include, but are not limited to:\n  Generous paid time off including parental leave \n Medical, dental, and vision health insurance coverage starting on day one \n Retirement plans with university contributions \n Wellbeing and mental health resources \n Support for families and caregivers \n Professional development opportunities including tuition assistance and reimbursement \n Commuter benefits, discounts and campus perks \n Learn more about these and additional benefits on our Benefits & Wellbeing Page.\n EEO/Non-Discrimination Commitment Statement\n Harvard University is committed to equal opportunity and non-discrimination. We seek talent from all parts of society and the world, and we strive to ensure everyone at Harvard thrives. Our differences help our community advance Harvard's academic purposes.\nHarvard has an equal employment opportunity policy that outlines our commitment to prohibiting discrimination on the basis of race, ethnicity, color, national origin, sex, sexual orientation, gender identity, veteran status, religion, disability, or any other characteristic protected by law or identified in the university's non-discrimination policy. Harvard's equal employment opportunity policy and non-discrimination policy help all community members participate fully in work and campus life free from harassment and discrimination.", "quick": "https://claude.ai/new?q=Act%20as%20a%20senior%20healthcare%20recruiter%2C%20ATS%20optimization%20specialist%20and%20resume%20writer.%20Tailor%20my%20resume%20to%20the%20job%20below%20so%20it%20gives%20me%20the%20best%20truthful%20chance%20of%20an%20interview.%0A%0ASource%3A%20my%20original%20.docx%20in%20this%20project%27s%20files.%20If%20you%20can%27t%20access%20it%2C%20stop%20and%20ask%20me%20to%20attach%20it.%20Never%20rebuild%20my%20resume%20from%20memory%20or%20earlier%20chats.%0A%0A1.%20Truthfulness%20%28most%20important%29%0AMy%20resume%20is%20the%20only%20source%20of%20truth.%20You%20may%20reword%2C%20condense%2C%20reorder%20and%20re-emphasize%20what%20is%20there%2C%20and%20use%20the%20posting%27s%20terms%20where%20they%20truthfully%20describe%20my%20work.%20Do%20NOT%20add%20or%20exaggerate%20any%20skill%2C%20tool%2C%20certification%2C%20responsibility%2C%20project%2C%20employer%2C%20date%20or%20metric%2C%20and%20keep%20every%20number%2C%20date%20and%20identifier%20exactly%20as%20written.%20Don%27t%20present%20coursework%20or%20brief%20exposure%20as%20hands-on%20professional%20experience.%20Every%20line%20must%20be%20defensible%20in%20an%20interview.%0A%0A2.%20Analyze%20the%20job%20first%0AFrom%20the%20description%2C%20find%20the%2015%20most%20important%20ATS%20keywords%20%28skills%2C%20tools%2C%20domain%20terms%2C%20responsibilities%29%2C%20ranked%20by%20importance%2C%20plus%20what%20the%20organization%20actually%20needs%20%28its%20focus%2C%20data%2C%20systems%2C%20patients%20or%20customers%29.%20Classify%20each%20keyword%3A%20direct%20match%2C%20equivalent%20match%2C%20partial%20match%2C%20or%20missing.%20Use%20the%20posting%27s%20exact%20wording%20wherever%20my%20resume%20supports%20it.%0A%0A3.%20Align%20with%20the%20role%20and%20the%20organization%0AMake%20the%20link%20between%20my%20real%20experience%20and%20their%20needs%20obvious.%20Examples%20of%20emphasis%20%28not%20permission%20to%20add%20anything%29%3A%20for%20an%20EHR%20or%20clinical%20data%20role%2C%20lead%20with%20my%20EHR%20and%20clinical%20data%20work%3B%20for%20a%20research%20or%20real-world%20data%20role%2C%20lead%20with%20OMOP%2C%20cohort%20building%20and%20SQL/Python/R%20analysis%3B%20for%20an%20interoperability%20role%2C%20lead%20with%20FHIR%20and%20data%20integration%3B%20for%20a%20reporting%20role%2C%20lead%20with%20Power%20BI/Tableau%20dashboards%20and%20stakeholder%20reporting.%0A%0A4.%20Summary%3A%20rewrite%20it%20in%202-3%20lines%20around%20the%20job%20title%20and%20its%20top%20supported%20keywords.%20Natural%20and%20specific%2C%20no%20buzzwords.%0A%0A5.%20Experience%3A%20keep%20employers%20and%20dates%20exactly%20as%20written.%20Put%20the%20most%20relevant%20bullet%20first%20under%20each%20role%2C%20at%20most%205%20bullets%20per%20role%2C%20cut%20repetition%2C%20and%20keep%20bullets%20concise%20%28about%202%20lines%20each%29.%20Job%20titles%3A%20small%20tweaks%20are%20allowed%20when%20they%20make%20sense%2C%20such%20as%20matching%20the%20posting%27s%20wording%20or%20adding%20an%20accurate%20descriptor%20%28e.g.%20%22Research%20Assistant%2C%20Health%20Informatics%22%29%2C%20but%20the%20title%20must%20still%20truthfully%20reflect%20my%20actual%20role%20and%20level%3A%20no%20seniority%20bumps%20and%20no%20new%20or%20different%20role.%0A%0A6.%20Projects%3A%20put%20the%20projects%20closest%20to%20this%20job%20first%20and%20make%20their%20relevance%20explicit.%20Never%20imply%20I%20worked%20for%20this%20employer%20or%20used%20its%20internal%20systems.%0A%0A7.%20Skills%3A%20keep%20my%20categories%2C%20put%20the%20matching%20skills%20first%2C%20use%20the%20posting%27s%20exact%20names%20when%20accurate%2C%20never%20add%20unsupported%20keywords.%0A%0A8.%20Length%20and%20style%3A%20keep%20the%20SAME%20page%20count%20as%20my%20original%20%28don%27t%20pad%20or%20overflow%29.%20Shorten%20by%20rewriting%2C%20not%20by%20shrinking%20fonts%2C%20margins%20or%20spacing.%20Write%20like%20an%20experienced%20health%20data%20professional%2C%20not%20like%20AI%3A%20clear%2C%20direct%2C%20strong%20varied%20verbs%2C%20no%20keyword%20stuffing.%0A%0A9.%20Formatting%3A%20edit%20a%20copy%20of%20my%20original%20.docx%20itself%20%28change%20only%20the%20text%20inside%20the%20existing%20paragraphs%20and%20runs%29.%20Keep%20fonts%2C%20sizes%2C%20bold/italics%2C%20margins%2C%20spacing%2C%20bullets%2C%20indentation%2C%20tabs%2C%20alignment%2C%20headings%2C%20tables%2C%20headers%20and%20footers.%20Generate%20the%20PDF%20from%20that%20final%20.docx.%0A%0A10.%20Checks%20before%20delivery%20%28only%20say%20a%20check%20passed%20if%20you%20actually%20did%20it%29%3A%20same%20page%20count%20as%20the%20original%3B%20render%20and%20look%20at%20every%20page%3B%20nothing%20cut%20off%2C%20overlapping%20or%20accidentally%20removed%3B%20all%20numbers%2C%20employers%20and%20dates%20unchanged%3B%20PDF%20matches%20the%20.docx.%20If%20anything%20is%20broken%2C%20fix%20it%20and%20regenerate.%0A%0ADeliver%2C%20in%20this%20order%3A%0A1.%20Tailored%20resume%20as%20a%20downloadable%20PDF.%0A2.%20The%20edited%20.docx.%0A3.%20ATS%20keyword%20table%20for%20the%2015%20keywords%3A%20Keyword%20%7C%20Original%20resume%20%7C%20Tailored%20resume%20%28match%20/%20partial%20/%20no%20match%29.%20Count%20only%20direct%20and%20equivalent%20matches%20as%20covered%2C%20and%20report%20coverage%20before%20and%20after%20%28e.g.%20%226/15%20before%2C%2011/15%20after%22%29%2C%20plus%20important%20keywords%20I%20still%20can%27t%20claim.%20Be%20honest.%0A4.%20Requirements%20I%20meet%20%28with%20the%20supporting%20experience%29%2C%20partially%20meet%2C%20and%20don%27t%20meet%2C%20flagging%20any%20must-have%20that%20could%20screen%20me%20out.%0A5.%20Job%20titles%20changed%3A%20each%20original%20next%20to%20its%20new%20version%2C%20so%20I%20can%20confirm.%20Say%20%22none%22%20if%20none%20changed.%0A6.%20Results%20of%20the%20checks%20above.%0A%0AJob%3A%20Research%20Assistant%20III%20Non-Lab%0ACompany%3A%20Harvard%20Medical%20School%0ALocation%3A%20Boston%2C%20MA%0ALink%3A%20https%3A//www.linkedin.com/jobs/view/4492013756/%0A%0AJob%20description%3A%0ACompany%20Description%0A%20By%20working%20at%20Harvard%20University%2C%20you%20join%20a%20vibrant%20community%20that%20advances%20Harvard%27s%20world-changing%20mission%20in%20meaningful%20ways%2C%20inspires%20innovation%20and%20collaboration%2C%20and%20builds%20skills%20and%20expertise.%20We%20are%20dedicated%20to%20creating%20a%20diverse%20and%20welcoming%20environment%20where%20everyone%20can%20thrive.%0A%20Why%20join%20Harvard%20Medical%20School%3F%0A%20Harvard%20Medical%20School%27s%20mission%20is%20to%20nurture%20a%20diverse%2C%20inclusive%20community%20dedicated%20to%20alleviating%20suffering%20and%20improving%20health%20and%20well-being%20for%20all%20through%20excellence%20in%20teaching%20and%20learning%2C%20discovery%20and%20scholarship%2C%20and%20service%20and%20leadership.%0AYou%E2%80%99ll%20be%20at%20the%20heart%20of%20biomedical%20discovery%2C%20education%2C%20and%20innovation%2C%20working%20alongside%20world-renowned%20faculty%20and%20a%20community%20dedicated%20to%20improving%20human%20health.%20This%20is%20more%20than%20a%20job%20-%20it%E2%80%99s%20an%20opportunity%20to%20shape%20the%20future%20of%20medicine.%0A%20Job%20Description%0A%20The%20Research%20Assistant%20will%20support%20two%20senior%20faculty%20members%2C%20Dr.%20Bruce%20Landon%20and%20Dr.%20Michael%20McWilliams%2C%20who%20are%20professors%20in%20the%20Department%20of%20Health%20Care%20Policy%20at%20Harvard%20Medical%20School%2C%20on%20daily%20operations%20of%20research%20projects%20in%20the%20field%20of%20health%20services%20research%2C%20including%20topics%20that%20are%20highly%20relevant%20to%20U.S.%20health%20care%20policy.%20Current%20projects%20focus%20on%20the%20economics%20of%20the%20Medicare%20program%2C%20including%20the%20role%20of%20private%20Medicare%20plans%20and%20Accountable%20Care%20Organizations%2C%20payment%20system%20design%2C%20risk%20adjustment%2C%20quality%20of%20care%20including%20the%20provision%20of%20low%20value%20care%2C%20and%20international%20comparisons%20of%20medical%20care.%0A%20Job-Specific%20Responsibilities%3A%0A%20%20%20The%20most%20important%20tasks%20of%20the%20Research%20Assistant%20will%20be%20to%20assist%20with%20carrying%20out%20and%20coordinating%20research%20projects%2C%20with%20a%20primary%20emphasis%20on%20working%20with%20large%20databases%20such%20as%20Medicare%20claims%20to%20execute%20analyses.%20%0A%20This%20work%20will%20involve%20developing%20data%20files%20that%20can%20be%20analyzed%20%28i.e.%2C%20%E2%80%9Ccleaning%20the%20data%E2%80%9D%29%20as%20well%20as%20using%20statistical%20programming%20to%20analyze%20the%20data%20%28with%20supervision%20from%20the%20PIs%29.%20Thus%2C%20a%20strong%20background%20in%20statistical%20programming%20is%20preferred.%20%0A%20The%20Research%20Assistant%20is%20expected%20to%20have%20strong%20critical%20thinking%20and%20excellent%20writing%20skills%20to%20assist%20with%20drafting%20of%20manuscripts%2C%20presentations%2C%20and%20grant%20proposals.%20%0A%20The%20Research%20Assistant%20will%20also%20participate%20in%20team%20meetings%2C%20conduct%20literature%20reviews%2C%20and%20assist%20with%20IRB%2C%20data%20use%20applications%2C%20and%20progress%20reports.%20%0A%20This%20position%20is%20ideal%20for%20candidates%20with%20an%20interest%20in%20economics%20and/or%20health%20policy%20and%20who%20have%20plans%20for%20future%20doctoral%20studies.%20%0A%20%20Please%20include%20a%20cover%20letter%20describing%20your%20interest%20in%20the%20position%2C%20your%20familiarity%20with%20statistical%20programming%20software%20such%20as%20Stata%2C%20R%2C%20Python%2C%20or%20SAS%2C%20and%20any%20prior%20experience%20as%20a%20research%20assistant%20or%20with%20independent%20research%20projects%20%28such%20as%20a%20thesis%29.%20Be%20sure%20to%20highlight%20the%20quantitative%20analysis%20tasks%20you%20performed%20in%20these%20roles.%0A%20%20Qualifications%0A%20%20Basic%20Qualifications%3A%20%0A%20%20%20Two%20or%20more%20years%20of%20related%20research%20experience.%20Higher%20education%20may%20count%20towards%20years%20of%20experience.%20%0A%20Applicants%20should%20have%20proficiency%20in%20using%20statistical%20software%20packages%20such%20as%20Stata%2C%20R%2C%20Python%20and/or%20SAS.%20%0A%20%20Additional%20Qualifications%20and%20Skills%3A%20%0A%20%20%20BA%20or%20BS%20in%20economics%2C%20statistics%2C%20public%20policy%20with%20a%20quantitative%20focus%2C%20or%20related%20field.%20%0A%20Must%20demonstrate%20interest%2C%20experience%2C%20or%20background%20in%20the%20areas%20of%20health%20services%20research.%20%0A%20Must%20be%20proficient%20with%20standard%20computer%20software%20such%20as%20Word%2C%20Excel%2C%20and%20PowerPoint.%20%0A%20Proficiency%20in%20LaTeX%20encouraged.%20%0A%20Must%20be%20willing%20to%20learn%20other%20software%20as%20needed.%20%0A%20Independent%20judgment%2C%20patience%2C%20and%20excellent%20communication%20skills%20are%20required%20to%20respond%20efficiently%20to%20varied/complex%20tasks.%20%0A%20Organization%20and%20attention%20to%20detail%20is%20a%20must.%20%0A%20Flexibility%20and%20the%20ability%20to%20work%20with%20a%20team%20are%20essential.%20%0A%20Must%20be%20able%20to%20maintain%20a%20calm%20and%20cooperative%20attitude%20during%20periods%20of%20increased%20activity.%20%0A%20Additional%20Information%0A%20%20Term%3A%20This%20is%20a%201-year%20term%20position%20from%20the%20date%20of%20hire%2C%20with%20the%20possibility%20of%20extension%2C%20contingent%20upon%20work%20performance%20and%20continued%20funding%20to%20support%20the%20position.%20%0A%20Standard%20Hours/Schedule%3A%2035%20hrs.%20per%20week%20%7C%20Monday%20-%20Friday%20%7C%209%3A00%20am%20-%205%3A00%20pm.%20%0A%20Anticipated%20start%20date%3A%20July%2C%202027.%20%0A%20Visa%20Sponsorship%20Information%3A%20Harvard%20University%20is%20unable%20to%20provide%20visa%20sponsorship%20for%20this%20position.%20%0A%20Pre-Employment%20Screening%3A%20Identity%2C%20Criminal.%20%0A%20Interview%20Format%3A%20All%20interviews%20will%20be%20conducted%20remotely%20using%20a%20video%20conferencing%20platform.%20%0A%20Staying%20Informed%20About%20Your%20Application%3A%20Due%20to%20the%20high%20volume%20of%20applications%2C%20we%20may%20not%20always%20be%20able%20to%20reach%20out%20right%20away%2C%20but%20you%20can%20track%20your%20status%20anytime%20through%20the%20Careers%40Harvard%20portal.%20%0A%20%20Work%20Format%20Details%0A%20This%20position%20has%20been%20determined%20by%20school%20or%20unit%20leaders%20that%20some%20of%20the%20duties%20and%20responsibilities%20can%20be%20effectively%20performed%20at%20a%20non-Harvard%20location.%20The%20work%20schedule%20and%20location%20will%20be%20set%20by%20the%20department%20at%20its%20discretion%20and%20based%20upon%20operational%20needs.%20When%20not%20working%20at%20a%20Harvard%20or%20Harvard-designated%20location%2C%20employees%20in%20hybrid%20positions%20must%20work%20in%20a%20Harvard%20registered%20state%20in%20compliance%20with%20the%20University%E2%80%99s%20Policy%20on%20Employment%20Outside%20of%20Massachusetts.%20Additional%20details%20will%20be%20discussed%20during%20the%20interview%20process.%20Certain%20visa%20types%20and%20funding%20sources%20may%20limit%20work%20location.%20Individuals%20must%20meet%20work%20location%20sponsorship%20requirements%20prior%20to%20employment.%0A%20Salary%20Grade%20and%20Ranges%0A%20This%20position%20is%20salary%20grade%20level%20054.%20Please%20visit%E2%80%AF%20Harvard%27s%20Salary%20Ranges%E2%80%AF%20to%20view%20the%20corresponding%20salary%20range%20and%20related%20information.%0A%20Benefits%0A%20Harvard%20offers%20a%20comprehensive%20benefits%20package%0A%0A%5BDescription%20shortened.%20The%20full%20text%20is%20at%20the%20link%20above.%5D"};
+const PID = "f805d44a4a26";
+const DEFAULT_PROJECT = "";
+
+const KEY = 'claudeProjectUrl';
+function getProject() { return localStorage.getItem(KEY) || DEFAULT_PROJECT; }
+(function () {
+  const inp = document.getElementById('projurl'), msg = document.getElementById('projmsg'),
+        sum = document.getElementById('setsum');
+  const show = () => { const p = getProject(); inp.value = p; sum.textContent = p
+      ? 'Claude project set for this browser (change)' : 'Set my Claude project for this browser'; };
+  document.getElementById('saveproj').onclick = () => {
+    const v = inp.value.trim();
+    if (!/^https:\/\/claude\.ai\//.test(v)) { msg.textContent = 'That should be a claude.ai link.'; return; }
+    localStorage.setItem(KEY, v); msg.textContent = 'Saved for this browser.'; show();
+  };
+  document.getElementById('clearproj').onclick = () => { localStorage.removeItem(KEY); msg.textContent = 'Cleared.'; show(); };
+  show();
+})();
+
+
+// Applied jobs: {pid: {on, t}} in localStorage, optionally synced through a secret GitHub gist
+// so both laptops share one list. Per job, the newest change wins.
+const AKEY = 'appliedJobs', TKEY = 'appliedSyncToken', GKEY = 'appliedGistId', GFILE = 'job-alerts-applied.json';
+let onAppliedChange = () => {};
+function rawApplied() {
+  try {
+    const a = JSON.parse(localStorage.getItem(AKEY)) || {};
+    for (const k in a) if (typeof a[k] === 'number') a[k] = {on: true, t: a[k]};
+    return a;
+  } catch (e) { return {}; }
+}
+function getApplied() { const a = rawApplied(), o = {}; for (const k in a) if (a[k].on) o[k] = a[k].t; return o; }
+function mergeApplied(x, y) { const o = Object.assign({}, x); for (const k in y) if (!o[k] || y[k].t > o[k].t) o[k] = y[k]; return o; }
+function setApplied(pid, on) {
+  const a = rawApplied(); a[pid] = {on: on, t: Date.now()};
+  localStorage.setItem(AKEY, JSON.stringify(a)); syncApplied();
+}
+function appliedDate(ts) { return new Date(ts).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}); }
+function syncOn() { return !!localStorage.getItem(TKEY); }
+async function gh(path, opts) {
+  opts = opts || {};
+  const r = await fetch('https://api.github.com' + path, Object.assign({}, opts, {cache: 'no-store', headers: {
+    'Authorization': 'Bearer ' + localStorage.getItem(TKEY), 'Accept': 'application/vnd.github+json'}}));
+  if (!r.ok) { const e = new Error('GitHub error ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function gistId() {
+  let id = localStorage.getItem(GKEY); if (id) return id;
+  for (let page = 1; page <= 10; page++) {
+    const list = await gh('/gists?per_page=100&page=' + page);
+    const g = list.find(g => g.files && g.files[GFILE]);
+    if (g) { id = g.id; break; }
+    if (list.length < 100) break;
+  }
+  if (!id) id = (await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Job alerts: applied jobs',
+    public: false, files: {[GFILE]: {content: '{}'}}})})).id;
+  localStorage.setItem(GKEY, id); return id;
+}
+let syncMsg = '';
+async function syncApplied() {
+  if (!syncOn()) return;
+  try {
+    const id = await gistId(), g = await gh('/gists/' + id);
+    let remote = {}; try { remote = JSON.parse((g.files[GFILE] || {}).content || '{}'); } catch (e) {}
+    const merged = mergeApplied(remote, rawApplied());
+    localStorage.setItem(AKEY, JSON.stringify(merged));
+    if (JSON.stringify(merged) !== JSON.stringify(remote))
+      await gh('/gists/' + id, {method: 'PATCH', body: JSON.stringify({files: {[GFILE]: {content: JSON.stringify(merged)}}})});
+    syncMsg = '';
+  } catch (e) {
+    if (e.status === 404) localStorage.removeItem(GKEY);
+    syncMsg = e.status === 401 ? 'Sync key not accepted. Paste a new one below.' : 'Couldn\'t sync just now (' + e.message + '). Will retry next time.';
+  }
+  showSync(); onAppliedChange();
+}
+function showSync() {
+  const st = document.getElementById('syncstate'); if (!st) return;
+  st.textContent = syncMsg || (syncOn() ? 'Applied list is shared across your laptops.' : 'Applied list is saved only in this browser.');
+}
+(function () {
+  const inp = document.getElementById('synctoken'), msg = document.getElementById('syncmsg');
+  if (!inp) return;
+  document.getElementById('savesync').onclick = async () => {
+    const v = inp.value.trim();
+    if (!/^(ghp_|github_pat_)/.test(v)) { msg.textContent = 'That should start with ghp_.'; return; }
+    localStorage.setItem(TKEY, v); localStorage.removeItem(GKEY); inp.value = ''; msg.textContent = 'Syncing...';
+    await syncApplied(); msg.textContent = syncMsg ? '' : 'Saved. This browser now shares the applied list.';
+  };
+  document.getElementById('clearsync').onclick = () => {
+    localStorage.removeItem(TKEY); localStorage.removeItem(GKEY); msg.textContent = 'Sync turned off for this browser.'; showSync();
+  };
+  showSync();
+})();
+
+function showApplied() {
+  const ts = getApplied()[PID];
+  document.getElementById('appliedbar').style.display = ts ? 'flex' : 'none';
+  document.getElementById('markapplied').style.display = ts ? 'none' : 'inline-block';
+  if (ts) document.getElementById('appliedtext').textContent = '✓ Applied on ' + appliedDate(ts) + (syncOn() ? '' : ' (saved in this browser)');
+}
+onAppliedChange = showApplied;
+document.getElementById('apply').addEventListener('click', () => { if (!getApplied()[PID]) setApplied(PID, true); showApplied(); });
+document.getElementById('markapplied').onclick = () => { setApplied(PID, true); showApplied(); };
+document.getElementById('undoapplied').onclick = () => { setApplied(PID, false); showApplied(); };
+showApplied(); syncApplied();
+const hint = document.getElementById('hint');
+async function copy() {
+  try { await navigator.clipboard.writeText(D.prompt); return true; } catch (e) { return false; }
+}
+hint.textContent = getProject()
+  ? 'Copies the prompt, then shows you how to paste it into your Claude project.'
+  : 'Opens Claude with the prompt filled in. Set your Claude project below so your resume is always included.';
+const modal = document.getElementById('modal');
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
+document.getElementById('key').textContent = isMac ? 'Cmd+V' : 'Ctrl+V';
+document.getElementById('tailor').onclick = async () => {
+  const project = getProject();
+  if (!project) { copy(); window.open(D.quick, '_blank', 'noopener'); return; }
+  const ok = await copy();
+  document.getElementById('copyok').style.display = ok ? 'block' : 'none';
+  document.getElementById('copyfail').style.display = ok ? 'none' : 'block';
+  const ta = document.getElementById('prompttext'); ta.value = D.prompt;
+  if (!ok) setTimeout(() => { ta.focus(); ta.select(); }, 50);
+  modal.style.display = 'flex';
+};
+document.getElementById('goproj').onclick = () => {
+  window.open(getProject(), '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('goquick').onclick = () => {
+  window.open(D.quick, '_blank', 'noopener'); modal.style.display = 'none';
+};
+document.getElementById('closemodal').onclick = () => { modal.style.display = 'none'; };
+document.getElementById('copy').onclick = async () => {
+  hint.textContent = (await copy()) ? 'Prompt copied.' : 'Copy failed. Select the text manually.';
+};
+</script>
+</main></body></html>
